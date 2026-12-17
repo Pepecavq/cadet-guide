@@ -447,5 +447,19 @@
   "planner.likesEmpty": "Tap the heart on a class to save it here. Liked classes also go first inside each category.",
   "planner.likesAway": "{n} of your liked classes don't fit this square (another grade, semester, or already on your board).",
   "planner.descSrc": "Short summary written for this guide. The full description is in the Academic Guide (ask the Academic Office).",
-  "footer.legal": "Not affiliated with, endorsed by, or an official publication of St. John's Northwestern Academies. School names and terms belong to their owners and are used only to describe the school. Information is summarized from school documents for 2026–27 and may change; if something here differs from what the school tells you, the school is right."
+  "footer.legal": "Not affiliated with, endorsed by, or an official publication of St. John's Northwestern Academies. School names and terms belong to their owners and are used only to describe the school. Information is summarized from school documents for 2026–27 and may change; if something here differs from what the school tells you, the school is right.",
+  "home.now.title": "Right now at SJN",
+  "home.now.clock": "{t} · SJN time (Central)",
+  "home.now.left": "{n} min left",
+  "home.now.leftH": "{h} h {m} min left",
+  "home.now.between": "Between activities",
+  "home.now.next": "Next: {x} · {t}",
+  "home.now.nextTomorrow": "Tomorrow: {x} · {t}",
+  "home.now.note": "Regular week from the Daily Schedule. Breaks, holidays and special days are different.",
+  "home.count.title": "Countdown",
+  "home.count.days": "days",
+  "home.count.hours": "hours",
+  "home.count.min": "min",
+  "home.count.now": "Happening now",
+  "home.count.aria": "{d} days, {h} hours and {m} minutes to go"
 }

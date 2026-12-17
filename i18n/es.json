@@ -447,5 +447,19 @@
   "planner.likesEmpty": "Toca el corazón de una materia para guardarla aquí. Las que te gustan también salen primero en cada categoría.",
   "planner.likesAway": "{n} de tus me gusta no caben en este cuadro (otro grado, otro semestre o ya están en tu tablero).",
   "planner.descSrc": "Resumen corto hecho para esta guía. La descripción completa está en la Academic Guide (pídela en la Academic Office).",
-  "footer.legal": "No está afiliada, respaldada ni es una publicación oficial de St. John's Northwestern Academies. Los nombres y términos de la escuela pertenecen a sus dueños y se usan solo para describir la escuela. La información está resumida de documentos de la escuela para 2026–27 y puede cambiar; si algo aquí no coincide con lo que te dice la escuela, la escuela tiene la razón."
+  "footer.legal": "No está afiliada, respaldada ni es una publicación oficial de St. John's Northwestern Academies. Los nombres y términos de la escuela pertenecen a sus dueños y se usan solo para describir la escuela. La información está resumida de documentos de la escuela para 2026–27 y puede cambiar; si algo aquí no coincide con lo que te dice la escuela, la escuela tiene la razón.",
+  "home.now.title": "Ahora mismo en SJN",
+  "home.now.clock": "{t} · hora de SJN (Central)",
+  "home.now.left": "quedan {n} min",
+  "home.now.leftH": "quedan {h} h {m} min",
+  "home.now.between": "Entre actividades",
+  "home.now.next": "Sigue: {x} · {t}",
+  "home.now.nextTomorrow": "Mañana: {x} · {t}",
+  "home.now.note": "Semana normal según el Daily Schedule. Vacaciones, días festivos y días especiales son diferentes.",
+  "home.count.title": "Cuenta regresiva",
+  "home.count.days": "días",
+  "home.count.hours": "horas",
+  "home.count.min": "min",
+  "home.count.now": "Está pasando ahora",
+  "home.count.aria": "Faltan {d} días, {h} horas y {m} minutos"
 }
