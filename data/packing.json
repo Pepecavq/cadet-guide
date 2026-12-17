@@ -1,0 +1,660 @@
+{
+ "groups": [
+  {
+   "id": "room",
+   "icon": "bed",
+   "title": {
+    "en": "Bed & room",
+    "es": "Cama y cuarto"
+   },
+   "items": [
+    {
+     "id": "sheets",
+     "text": {
+      "en": "4 flat single bed sheets, white (twin; no contour, no fitted)",
+      "es": "4 sábanas planas individuales, blancas (twin; sin ajustables)"
+     }
+    },
+    {
+     "id": "mattress",
+     "text": {
+      "en": "1 mattress cover (fitted or flat)",
+      "es": "1 cubre-colchón (ajustable o plano)"
+     }
+    },
+    {
+     "id": "pillow",
+     "text": {
+      "en": "1 pillow",
+      "es": "1 almohada"
+     }
+    },
+    {
+     "id": "pillowcases",
+     "text": {
+      "en": "2 pillowcases",
+      "es": "2 fundas de almohada"
+     }
+    },
+    {
+     "id": "hangers",
+     "text": {
+      "en": "36 clothes hangers (plastic only)",
+      "es": "36 ganchos para ropa (solo de plástico)"
+     }
+    },
+    {
+     "id": "wastebasket",
+     "text": {
+      "en": "1 small wastebasket (any solid color)",
+      "es": "1 bote de basura pequeño (cualquier color liso)"
+     }
+    },
+    {
+     "id": "clock",
+     "text": {
+      "en": "1 alarm clock / clock radio (optional)",
+      "es": "1 despertador / radio reloj (opcional)"
+     },
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "cleaning",
+   "icon": "droplet",
+   "title": {
+    "en": "Cleaning",
+    "es": "Limpieza"
+   },
+   "items": [
+    {
+     "id": "dustcloth",
+     "text": {
+      "en": "1 dust cloth",
+      "es": "1 trapo para el polvo"
+     }
+    },
+    {
+     "id": "broom",
+     "text": {
+      "en": "1 broom (standard, long handle)",
+      "es": "1 escoba (normal, de palo largo)"
+     }
+    },
+    {
+     "id": "dustpan",
+     "text": {
+      "en": "1 dust pan",
+      "es": "1 recogedor"
+     }
+    },
+    {
+     "id": "supplies",
+     "text": {
+      "en": "Cleaning supplies: sponge, paper towel, glass cleaner, all-purpose cleaner",
+      "es": "Artículos de limpieza: esponja, toallas de papel, limpiavidrios, limpiador multiusos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bath",
+   "icon": "bath",
+   "title": {
+    "en": "Bath",
+    "es": "Baño"
+   },
+   "items": [
+    {
+     "id": "towels",
+     "text": {
+      "en": "2 bath towels (white)",
+      "es": "2 toallas de baño (blancas)"
+     }
+    },
+    {
+     "id": "washcloths",
+     "text": {
+      "en": "2 washcloths (white)",
+      "es": "2 toallitas (blancas)"
+     }
+    },
+    {
+     "id": "showershoes",
+     "text": {
+      "en": "1 pair of shower shoes",
+      "es": "1 par de chanclas para la regadera"
+     }
+    },
+    {
+     "id": "toiletries",
+     "text": {
+      "en": "Toiletry items (soap, toothbrush, etc.)",
+      "es": "Artículos de higiene (jabón, cepillo de dientes, etc.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "icon": "shirt",
+   "title": {
+    "en": "Clothing",
+    "es": "Ropa"
+   },
+   "items": [
+    {
+     "id": "whitesocks",
+     "text": {
+      "en": "8 pairs of white athletic socks (crew) *",
+      "es": "8 pares de calcetines deportivos blancos (crew) *"
+     }
+    },
+    {
+     "id": "underwear",
+     "text": {
+      "en": "8 underwear (and other undergarments for girls, including sports bras) *",
+      "es": "8 prendas de ropa interior (y para chicas otras prendas, incluidos sports bras) *"
+     }
+    },
+    {
+     "id": "tshirts",
+     "text": {
+      "en": "8 white crew-neck T-shirts *",
+      "es": "8 playeras blancas de cuello redondo *"
+     }
+    },
+    {
+     "id": "blacksocks",
+     "text": {
+      "en": "8 pairs of black dress socks",
+      "es": "8 pares de calcetines negros de vestir"
+     }
+    },
+    {
+     "id": "khakis",
+     "text": {
+      "en": "1 pair of khakis (traditional fit / plain front — NO cargo or elastic styles)",
+      "es": "1 pantalón khaki (corte tradicional / frente liso; NADA de estilo cargo ni elástico)"
+     }
+    },
+    {
+     "id": "shoes",
+     "text": {
+      "en": "1 pair of athletic shoes",
+      "es": "1 par de tenis"
+     }
+    },
+    {
+     "id": "swim",
+     "text": {
+      "en": "Swimsuit: swim trunks (boys) or full-piece swimsuit (girls)",
+      "es": "Traje de baño: short de baño (chicos) o traje completo (chicas)"
+     }
+    },
+    {
+     "id": "longunderwear",
+     "text": {
+      "en": "2 sets of long underwear, tops and bottoms (white or off-white)",
+      "es": "2 juegos de ropa térmica, arriba y abajo (blanca o color hueso)"
+     }
+    },
+    {
+     "id": "gloves",
+     "text": {
+      "en": "1 pair of black winter gloves (plain)",
+      "es": "1 par de guantes negros de invierno (lisos)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "icon": "school",
+   "title": {
+    "en": "School",
+    "es": "Escuela"
+   },
+   "items": [
+    {
+     "id": "backpack",
+     "text": {
+      "en": "1 backpack (black or gray)",
+      "es": "1 mochila (negra o gris)"
+     }
+    },
+    {
+     "id": "pens",
+     "text": {
+      "en": "1 box of pens",
+      "es": "1 caja de plumas"
+     }
+    },
+    {
+     "id": "pencils",
+     "text": {
+      "en": "1 box of pencils",
+      "es": "1 caja de lápices"
+     }
+    },
+    {
+     "id": "folders",
+     "text": {
+      "en": "8 pocket folders **",
+      "es": "8 folders con bolsillo **"
+     }
+    },
+    {
+     "id": "notebooks",
+     "text": {
+      "en": "8 spiral notebooks **",
+      "es": "8 cuadernos de espiral **"
+     }
+    },
+    {
+     "id": "calculator",
+     "text": {
+      "en": "1 TI-30XIIS calculator (grades 9–12)",
+      "es": "1 calculadora TI-30XIIS (grados 9–12)"
+     }
+    },
+    {
+     "id": "laptop",
+     "text": {
+      "en": "1 PC-based laptop running Microsoft Windows — see the requirements below",
+      "es": "1 laptop PC con Microsoft Windows; ve los requisitos abajo"
+     },
+     "link": "laptop"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "* You may bring more of these.",
+   "es": "* Puedes traer más de estos."
+  },
+  {
+   "en": "** Recommended amounts. Limited supplies may be available at the Campus Store.",
+   "es": "** Cantidades recomendadas. Puede haber algunos a la venta en la Campus Store."
+  },
+  {
+   "en": "Transportation is available on weekends to shop for supplies at local stores (Walmart, Target, etc.).",
+   "es": "Hay transporte los fines de semana para comprar en tiendas cercanas (Walmart, Target, etc.)."
+  },
+  {
+   "en": "Small refrigerators are allowed, but only 1 per room — best to wait for your room assignment.",
+   "es": "Se permiten refrigeradores pequeños, pero solo 1 por cuarto; mejor espera a que te asignen cuarto."
+  }
+ ],
+ "listSrc": "2026-27 Cadet Clothing & Supply List (as of 2 July 2026)",
+ "laptop": {
+  "general": [
+   [
+    "CPU",
+    {
+     "en": "2 GHz (2.5 GHz recommended), at least 4 cores — Intel i5 (7th gen or later) or AMD equivalent",
+     "es": "2 GHz (2.5 GHz recomendado), al menos 4 núcleos; Intel i5 (7.ª gen o más nueva) o equivalente AMD"
+    }
+   ],
+   [
+    "RAM",
+    {
+     "en": "8 GB DDR4",
+     "es": "8 GB DDR4"
+    }
+   ],
+   [
+    "Storage",
+    {
+     "en": "512 GB SSD",
+     "es": "512 GB SSD"
+    }
+   ]
+  ],
+  "advanced": [
+   [
+    "CPU",
+    {
+     "en": "3 GHz or faster, at least 6 cores (or 4 cores with hyperthreading / 8 threads) — Intel i5 (7th gen or later) or AMD equivalent",
+     "es": "3 GHz o más, al menos 6 núcleos (o 4 con hyperthreading / 8 threads); Intel i5 (7.ª gen o más nueva) o equivalente AMD"
+    }
+   ],
+   [
+    "RAM",
+    {
+     "en": "16 GB DDR4",
+     "es": "16 GB DDR4"
+    }
+   ],
+   [
+    "Storage",
+    {
+     "en": "512 GB or larger SSD",
+     "es": "512 GB o más, SSD"
+    }
+   ]
+  ],
+  "also": [
+   {
+    "en": "Windows 10 or later (PC-based — not a Mac).",
+    "es": "Windows 10 o más nuevo (PC, no Mac)."
+   },
+   {
+    "en": "Virus protection installed (Avast, AVG, Microsoft Security Essentials, etc.).",
+    "es": "Antivirus instalado (Avast, AVG, Microsoft Security Essentials, etc.)."
+   },
+   {
+    "en": "MS Office recommended, not required. Google Chrome strongly encouraged.",
+    "es": "MS Office recomendado, no obligatorio. Google Chrome muy recomendado."
+   },
+   {
+    "en": "A flash drive for backups — you're responsible for backing up your work.",
+    "es": "Una memoria USB para respaldos; tú eres responsable de respaldar tu trabajo."
+   },
+   {
+    "en": "Register your laptop with the IT Department when you arrive — only registered devices get on the SJN network. One computer for academics; more devices need staff approval.",
+    "es": "Registra tu laptop con el IT Department al llegar; solo los aparatos registrados entran a la red de SJN. Una computadora para lo académico; más aparatos necesitan aprobación del staff."
+   },
+   {
+    "en": "IT doesn't sell or supply laptops. It does free basic repairs and setup, except on Apple products.",
+    "es": "IT no vende ni presta laptops. Hace reparaciones básicas y configuración gratis, excepto en productos Apple."
+   }
+  ]
+ },
+ "prohibited": [
+  {
+   "id": "electronic",
+   "title": {
+    "en": "Electronics",
+    "es": "Aparatos eléctricos"
+   },
+   "items": [
+    {
+     "icon": "temperature",
+     "text": {
+      "en": "Electric blankets, comforters or heating pads without automatic shut-off",
+      "es": "Cobijas, edredones o almohadillas eléctricas sin apagado automático"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "flame",
+     "text": {
+      "en": "Space heaters",
+      "es": "Calentadores"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "plug",
+     "text": {
+      "en": "Extension cords",
+      "es": "Extensiones eléctricas"
+     },
+     "src": "Unauthorized List · Student Handbook",
+     "mixed": "extension-cords"
+    },
+    {
+     "icon": "bolt",
+     "text": {
+      "en": "Amplifiers for instruments (unless approved by the Dean of Students)",
+      "es": "Amplificadores para instrumentos (salvo permiso del Dean of Students)"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "drone",
+     "text": {
+      "en": "Drones (unless approved by the Dean of Students)",
+      "es": "Drones (salvo permiso del Dean of Students)"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "skateboarding",
+     "text": {
+      "en": "Hoverboards",
+      "es": "Hoverboards"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "target",
+     "text": {
+      "en": "Laser pointers",
+      "es": "Apuntadores láser"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "temperature",
+     "text": {
+      "en": "Air conditioners",
+      "es": "Aires acondicionados"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "tools-kitchen-2",
+     "text": {
+      "en": "Microwaves",
+      "es": "Microondas"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "wifi",
+     "text": {
+      "en": "Unauthorized networking devices",
+      "es": "Aparatos de red no autorizados"
+     },
+     "src": "Unauthorized List"
+    },
+    {
+     "icon": "bulb",
+     "text": {
+      "en": "LED light strips",
+      "es": "Tiras de luz LED"
+     },
+     "src": "Unauthorized List · Student Handbook",
+     "mixed": "led-strips"
+    }
+   ]
+  },
+  {
+   "id": "household",
+   "title": {
+    "en": "Household & other",
+    "es": "Casa y otros"
+   },
+   "items": [
+    {
+     "icon": "bottle",
+     "text": {
+      "en": "Energy drinks",
+      "es": "Bebidas energéticas"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "tools-kitchen-2",
+     "text": {
+      "en": "Cooking appliances and cookware: coffee makers, kettles, hot pots, skillets, air fryers, toasters, corn poppers, pots, pans, silverware",
+      "es": "Aparatos y utensilios de cocina: cafeteras, teteras, hot pots, sartenes eléctricas, freidoras de aire, tostadores, palomeras, ollas, sartenes, cubiertos"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "glass",
+     "text": {
+      "en": "Glass containers (plastic only)",
+      "es": "Recipientes de vidrio (solo plástico)"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "flame",
+     "text": {
+      "en": "Candles, incense, oil diffusers, wax melters — anything with an open flame or heating element",
+      "es": "Velas, incienso, difusores, wax melters: nada con flama o resistencia"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "window",
+     "text": {
+      "en": "Wall adhesive other than 3M Command strips; window coverings other than SJN blinds",
+      "es": "Adhesivos de pared que no sean 3M Command; cortinas que no sean las persianas de SJN"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "target",
+     "text": {
+      "en": "Darts, dartboards, archery equipment",
+      "es": "Dardos, tableros de dardos, equipo de arquería"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "spray",
+     "text": {
+      "en": "Aerosol sprays",
+      "es": "Aerosoles"
+     },
+     "src": "Unauthorized List · Student Handbook",
+     "mixed": "aerosols"
+    },
+    {
+     "icon": "paw",
+     "text": {
+      "en": "Pets of any kind, including fish",
+      "es": "Mascotas de cualquier tipo, incluso peces"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "skateboarding",
+     "text": {
+      "en": "Rollerblades, skateboards, bicycles (unless approved by the Dean of Students)",
+      "es": "Patines, patinetas, bicicletas (salvo permiso del Dean of Students)"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "photo-off",
+     "text": {
+      "en": "Alcohol containers or inappropriate posters/decorations; pornographic material",
+      "es": "Envases de alcohol o pósters/decoración inapropiados; material pornográfico"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "ban",
+     "text": {
+      "en": "Activated charcoal of any type",
+      "es": "Carbón activado de cualquier tipo"
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "dangerous",
+   "title": {
+    "en": "Dangerous items",
+    "es": "Artículos peligrosos"
+   },
+   "items": [
+    {
+     "icon": "sword",
+     "text": {
+      "en": "Weapons of any kind — real, imitation, paintball, Airsoft, Orbeez; knives, axes, swords",
+      "es": "Armas de cualquier tipo (reales, de imitación, paintball, Airsoft, Orbeez); cuchillos, hachas, espadas"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "pill",
+     "text": {
+      "en": "Drugs and paraphernalia",
+      "es": "Drogas y parafernalia"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "bomb",
+     "text": {
+      "en": "Fireworks and explosives",
+      "es": "Fuegos artificiales y explosivos"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "bottle",
+     "text": {
+      "en": "Alcohol",
+      "es": "Alcohol"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "target",
+     "text": {
+      "en": "Ammunition of any kind, including NERF and Orbeez",
+      "es": "Munición de cualquier tipo, incluso NERF y Orbeez"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "ban",
+     "text": {
+      "en": "Body-piercing devices",
+      "es": "Aparatos para hacer piercings"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "dice",
+     "text": {
+      "en": "Gambling items (poker chips, dice)",
+      "es": "Artículos de apuestas (fichas de póker, dados)"
+     },
+     "src": "Unauthorized List · Student Handbook"
+    },
+    {
+     "icon": "smoking-no",
+     "text": {
+      "en": "Vapes, cigars, cigarettes",
+      "es": "Vapes, puros, cigarros"
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "icon": "flame",
+     "text": {
+      "en": "Lighters and matches",
+      "es": "Encendedores y cerillos"
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "en": "Unauthorized items are confiscated, and SJN isn't responsible for keeping them safe. When in doubt, ask an RFO/TAC or the Community Lead.",
+   "es": "Los artículos no autorizados se decomisan y SJN no se hace responsable de guardarlos. Si tienes dudas, pregunta a un RFO/TAC o al Community Lead."
+  },
+  {
+   "en": "No excessive amounts of food in your room, and never sell food to other students.",
+   "es": "Nada de cantidades excesivas de comida en tu cuarto, y nunca le vendas comida a otros estudiantes."
+  },
+  {
+   "en": "Returning students may leave 2 suitcase-type containers in campus storage over breaks.",
+   "es": "Los que regresan pueden dejar 2 maletas en la bodega del campus durante los recesos."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "events": [
+  {
+   "id": "leaders",
+   "start": "2026-08-19",
+   "title": {
+    "en": "Cadet Leaders arrive",
+    "es": "Llegan los Cadet Leaders"
+   },
+   "time": "12:00 pm",
+   "items": [
+    {
+     "en": "Up to 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO and First Captain) arrive no later than 12:00 pm. They were notified individually.",
+     "es": "Hasta 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO y First Captain) llegan a más tardar a las 12:00 pm. Se les avisó personalmente."
+    },
+    {
+     "en": "They set up in Scott Johnston and prepare briefings and rehearsals to receive the Corps.",
+     "es": "Se instalan en Scott Johnston y preparan briefings y ensayos para recibir al Corps."
+    }
+   ],
+   "src": "Arrival Guide",
+   "tag": "leaders"
+  },
+  {
+   "id": "arrival",
+   "start": "2026-08-21",
+   "title": {
+    "en": "Arrival day — all cadets",
+    "es": "Día de llegada: todos los cadetes"
+   },
+   "time": "1:00–3:00 pm",
+   "items": [
+    {
+     "en": "All new and returning cadets arrive between 1:00 and 3:00 pm.",
+     "es": "Todos los cadetes nuevos y de regreso llegan entre 1:00 y 3:00 pm."
+    },
+    {
+     "en": "Register at the processing stations (medical, academic, finance), move into your barracks room, get your initial uniform issue and welcome briefs.",
+     "es": "Registro en las estaciones (médica, académica, finanzas), mudanza a tu cuarto, primera entrega de uniformes y briefings de bienvenida."
+    },
+    {
+     "en": "Arriving after August 21? Your family should keep the Senior Army Instructor informed.",
+     "es": "¿Llegas después del 21 de agosto? Tu familia debe avisar al Senior Army Instructor."
+    }
+   ],
+   "src": "Arrival Guide",
+   "link": "new"
+  },
+  {
+   "id": "orientation",
+   "start": "2026-08-21",
+   "end": "2026-08-24",
+   "title": {
+    "en": "Cadet orientation",
+    "es": "Orientación de cadetes"
+   },
+   "items": [
+    {
+     "en": "Four days on expectations and standards: uniform wear, room inspection standard, customs and courtesies, close order drill, the Honor Code, physical fitness and team building.",
+     "es": "Cuatro días sobre expectativas y estándares: uso del uniforme, estándar de inspección del cuarto, costumbres y cortesías, close order drill, el Honor Code, ejercicio y trabajo en equipo."
+    },
+    {
+     "en": "Returning cadets serve as leaders and mentor new cadets.",
+     "es": "Los cadetes que regresan sirven como líderes y guían a los nuevos."
+    }
+   ],
+   "src": "Arrival Guide"
+  },
+  {
+   "id": "aug24",
+   "start": "2026-08-24",
+   "title": {
+    "en": "ISO closing & new student registration",
+    "es": "Cierre de ISO y registro de nuevos"
+   },
+   "items": [
+    {
+     "en": "8:30 am — International Student Orientation Week Closing Ceremony, Chapel.",
+     "es": "8:30 am: ceremonia de cierre de la International Student Orientation Week, en la Chapel."
+    },
+    {
+     "en": "10:00 am — New student registration.",
+     "es": "10:00 am: registro de estudiantes nuevos."
+    }
+   ],
+   "src": "Arrival Guide"
+  },
+  {
+   "id": "opening",
+   "start": "2026-08-25",
+   "title": {
+    "en": "Opening Ceremony",
+    "es": "Opening Ceremony"
+   },
+   "items": [
+    {
+     "en": "8:15 am — 26-27 Opening Ceremony (outdoor).",
+     "es": "8:15 am: Opening Ceremony 26-27 (al aire libre)."
+    },
+    {
+     "en": "10:00 am — All-student orientation, Dining Hall.",
+     "es": "10:00 am: orientación para todos, en el Dining Hall."
+    },
+    {
+     "en": "11:30 am — Community picnic, Mouso.",
+     "es": "11:30 am: picnic de la comunidad, en Mouso."
+    },
+    {
+     "en": "1:00 pm — Residence Life meetings (report to your dorm); activities and sports.",
+     "es": "1:00 pm: juntas de Residence Life (preséntate en tu dorm); actividades y deportes."
+    }
+   ],
+   "src": "Arrival Guide"
+  },
+  {
+   "id": "firstday",
+   "start": "2026-08-26",
+   "title": {
+    "en": "First day of school",
+    "es": "Primer día de clases"
+   },
+   "items": [
+    {
+     "en": "B-Schedule, Chapel, Academy Time.",
+     "es": "B-Schedule, Chapel, Academy Time."
+    }
+   ],
+   "src": "Arrival Guide",
+   "tag": "school"
+  },
+  {
+   "id": "laborday",
+   "start": "2026-09-07",
+   "title": {
+    "en": "Labor Day",
+    "es": "Labor Day"
+   },
+   "items": [
+    {
+     "en": "C-Schedule: half day of classes and a community event.",
+     "es": "C-Schedule: medio día de clases y evento de la comunidad."
+    },
+    {
+     "en": "12:15 pm — Cook-out on Guard Path. 2:00 pm — Club sign-up.",
+     "es": "12:15 pm: cook-out en Guard Path. 2:00 pm: inscripción a clubes."
+    }
+   ],
+   "src": "Arrival Guide"
+  },
+  {
+   "id": "studyoct",
+   "month": "2026-10",
+   "title": {
+    "en": "Study hours move to 7:00–9:00 pm",
+    "es": "Study hours pasan a 7:00–9:00 pm"
+   },
+   "items": [
+    {
+     "en": "Starting in October, Monday–Thursday.",
+     "es": "A partir de octubre, de lunes a jueves."
+    }
+   ],
+   "src": "Student Handbook",
+   "mixed": "study-hours"
+  },
+  {
+   "id": "fallfam",
+   "start": "2026-10-02",
+   "end": "2026-10-05",
+   "title": {
+    "en": "Fall Families Weekend",
+    "es": "Fall Families Weekend"
+   },
+   "items": [
+    {
+     "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
+     "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
+    }
+   ],
+   "src": "Arrival Guide",
+   "tag": "family"
+  },
+  {
+   "id": "springfam",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "title": {
+    "en": "Spring Families Weekend",
+    "es": "Spring Families Weekend"
+   },
+   "items": [
+    {
+     "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
+     "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
+    }
+   ],
+   "src": "Arrival Guide",
+   "tag": "family"
+  }
+ ],
+ "tbd": [
+  {
+   "id": "thanksgiving",
+   "title": {
+    "en": "Thanksgiving break",
+    "es": "Thanksgiving break"
+   },
+   "note": {
+    "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
+    "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "id": "winter",
+   "title": {
+    "en": "Winter Break / Christmas",
+    "es": "Winter Break / Christmas"
+   },
+   "note": {
+    "en": "All students must leave campus.",
+    "es": "Todos los estudiantes deben salir del campus."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "id": "exams",
+   "title": {
+    "en": "Semester exams",
+    "es": "Exámenes semestrales"
+   },
+   "note": {
+    "en": "Exams can't be taken early or late; missing one for an early departure without communication can mean a 0.",
+    "es": "No se pueden presentar antes ni después; faltar por irte antes sin avisar puede significar un 0."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "id": "spring",
+   "title": {
+    "en": "Spring Break",
+    "es": "Spring Break"
+   },
+   "note": {
+    "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
+    "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "id": "end",
+   "title": {
+    "en": "End of the school year / Summer Vacation",
+    "es": "Fin del año escolar / vacaciones de verano"
+   },
+   "note": {
+    "en": "All students must leave campus for Summer Vacation.",
+    "es": "Todos los estudiantes deben salir del campus en las vacaciones de verano."
+   },
+   "src": "Student Handbook"
+  }
+ ],
+ "breakRule": {
+  "text": {
+   "en": "For every major break (Thanksgiving, Christmas, Spring Break and the end of the year), families must submit departure and return travel details at least two weeks before the break starts.",
+   "es": "Para cada receso largo (Thanksgiving, Christmas, Spring Break y fin de año), las familias deben enviar los datos del viaje de ida y de regreso al menos dos semanas antes de que empiece el receso."
+  },
+  "src": "Transportation Details",
+  "mixed": "break-notice"
+ }
+}

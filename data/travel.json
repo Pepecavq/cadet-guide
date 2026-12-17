@@ -1,0 +1,331 @@
+{
+ "rules": [
+  {
+   "text": {
+    "en": "Every trip off campus is requested in REACH and must be approved before you leave. Sign yourself out in REACH before leaving and back in as soon as you return.",
+    "es": "Toda salida del campus se pide en REACH y debe estar aprobada antes de irte. Fírmate de salida en REACH antes de irte y de regreso en cuanto vuelvas."
+   },
+   "src": "Transportation Details (4 DEC 26) · Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Doctor appointments and non-major leaves: at least 48 hours' notice.",
+    "es": "Citas médicas y salidas que no son vacaciones: al menos 48 horas de aviso."
+   },
+   "src": "Transportation Details (4 DEC 26)"
+  },
+  {
+   "text": {
+    "en": "Major breaks (Thanksgiving, Christmas, Spring Break, end of year): departure and return details are due well in advance — see the mixed-information box.",
+    "es": "Vacaciones largas (Thanksgiving, Christmas, Spring Break, fin de año): los datos de ida y regreso se entregan con mucha anticipación; mira el cuadro de información mixta."
+   },
+   "src": "Transportation Details (4 DEC 26) · Student Handbook",
+   "mixed": "break-notice"
+  },
+  {
+   "text": {
+    "en": "Late travel details cost a late fee.",
+    "es": "Entregar tarde los datos del viaje tiene un recargo."
+   },
+   "src": "Arrival Guide · Transportation Details (4 DEC 26)",
+   "mixed": "late-fee"
+  },
+  {
+   "text": {
+    "en": "Leave campus within 24 hours after the last class. Return the day before classes resume: campus opens at 10 AM and you must be back before Taps (9:30 pm).",
+    "es": "Sal del campus dentro de las 24 horas después de la última clase. Regresa el día antes de que vuelvan las clases: el campus abre a las 10 AM y debes estar de vuelta antes de Taps (9:30 pm)."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Staying on campus outside those times must be communicated two weeks in advance and has an overnight fee.",
+    "es": "Quedarte en el campus fuera de esos horarios se avisa con dos semanas de anticipación y tiene un cargo por noche."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Everyone leaves for Winter Break and Summer Vacation. International and out-of-state students may be able to stay for Thanksgiving or Spring Break for a nominal fee.",
+    "es": "Todos salen en Winter Break y en las vacaciones de verano. Los estudiantes internacionales y de otros estados pueden quedarse en Thanksgiving o Spring Break pagando una cuota."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Missing class? Turn in the Pre-Arranged Absence Form to the Academic Office before the absence starts.",
+    "es": "¿Vas a faltar a clases? Entrega el Pre-Arranged Absence Form en la Academic Office antes de que empiece la falta."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Before you leave, your room and common areas must be clean; RFO/TACs inspect rooms before you go.",
+    "es": "Antes de irte, tu cuarto y las áreas comunes deben quedar limpios; los RFO/TAC revisan los cuartos antes de que salgas."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "On closed weekends, leave requests must be approved by the Dean of Students.",
+    "es": "En los closed weekends, las salidas las tiene que aprobar el Dean of Students."
+   },
+   "src": "Student Handbook"
+  }
+ ],
+ "exams": {
+  "text": {
+   "en": "Plan travel by the 26-27 school calendar. Exams can't be taken early or late, and missing one because you left early without communication can mean a \"0\". Leaving early or coming back late for leisure? You still meet every due date.",
+   "es": "Planea los viajes según el calendario escolar 26-27. Los exámenes no se pueden presentar antes ni después, y faltar a uno por irte antes sin avisar puede significar un \"0\". ¿Te vas antes o regresas tarde por gusto? Igual debes cumplir todas las fechas de entrega."
+  },
+  "src": "Student Handbook"
+ },
+ "sjn": {
+  "title": {
+   "en": "SJN drivers",
+   "es": "Choferes de SJN"
+  },
+  "note": {
+   "en": "Charged to the student's account. Costs are split among students sharing a ride when possible.",
+   "es": "Se carga a la cuenta del estudiante. El costo se divide entre los estudiantes que comparten viaje cuando se puede."
+  },
+  "rows": [
+   [
+    {
+     "en": "Within 10 miles of campus",
+     "es": "Hasta 10 millas del campus"
+    },
+    {
+     "en": "$12 round trip",
+     "es": "$12 ida y vuelta"
+    }
+   ],
+   [
+    {
+     "en": "Milwaukee Intermodal Train Station",
+     "es": "Milwaukee Intermodal Train Station"
+    },
+    {
+     "en": "$60 round trip · $30 drop-off or pick-up",
+     "es": "$60 ida y vuelta · $30 solo dejar o recoger"
+    }
+   ],
+   [
+    {
+     "en": "Milwaukee Airport (MKE)",
+     "es": "Aeropuerto de Milwaukee (MKE)"
+    },
+    {
+     "en": "$72 round trip · $36 drop-off or pick-up",
+     "es": "$72 ida y vuelta · $36 solo dejar o recoger"
+    }
+   ],
+   [
+    {
+     "en": "Unaccompanied minor (MKE)",
+     "es": "Menor no acompañado (MKE)"
+    },
+    {
+     "en": "+$25 round trip",
+     "es": "+$25 ida y vuelta"
+    }
+   ],
+   [
+    {
+     "en": "After 10:00 pm or before 5:30 am",
+     "es": "Después de 10:00 pm o antes de 5:30 am"
+    },
+    {
+     "en": "+$30 one way",
+     "es": "+$30 por trayecto"
+    }
+   ],
+   [
+    {
+     "en": "Other destinations",
+     "es": "Otros destinos"
+    },
+    {
+     "en": "$1.80 per round-trip mile (subject to change)",
+     "es": "$1.80 por milla, ida y vuelta (puede cambiar)"
+    }
+   ]
+  ],
+  "foot": {
+   "en": "No-show without canceling 24 hours ahead? Your account may be partly or fully charged.",
+   "es": "¿No te presentas y no cancelaste con 24 horas? Te pueden cobrar parte o todo el viaje."
+  }
+ },
+ "chicago": {
+  "title": {
+   "en": "O'Hare & Midway (outside vendors)",
+   "es": "O'Hare y Midway (proveedores externos)"
+  },
+  "note": {
+   "en": "SJN drivers don't go to Chicago airports. Pay the driver directly, cash or card, at the time of service. Prices are per trip, each way.",
+   "es": "Los choferes de SJN no van a los aeropuertos de Chicago. Se paga directo al chofer, en efectivo o tarjeta, al momento del servicio. Los precios son por trayecto."
+  },
+  "rows": [
+   [
+    {
+     "en": "1 student",
+     "es": "1 estudiante"
+    },
+    {
+     "en": "$300",
+     "es": "$300"
+    }
+   ],
+   [
+    {
+     "en": "2 students",
+     "es": "2 estudiantes"
+    },
+    {
+     "en": "$150 per person",
+     "es": "$150 por persona"
+    }
+   ],
+   [
+    {
+     "en": "3 students",
+     "es": "3 estudiantes"
+    },
+    {
+     "en": "$110 per person",
+     "es": "$110 por persona"
+    }
+   ],
+   [
+    {
+     "en": "4 or more students",
+     "es": "4 o más estudiantes"
+    },
+    {
+     "en": "$85 per person",
+     "es": "$85 por persona"
+    }
+   ],
+   [
+    {
+     "en": "Unaccompanied minor",
+     "es": "Menor no acompañado"
+    },
+    {
+     "en": "+$100 departure · +$45 international / +$75 domestic pick-up",
+     "es": "+$100 salida · +$45 internacional / +$75 nacional al recoger"
+    }
+   ],
+   [
+    {
+     "en": "After 10:00 pm or before 5:30 am",
+     "es": "Después de 10:00 pm o antes de 5:30 am"
+    },
+    {
+     "en": "+$75 per car",
+     "es": "+$75 por carro"
+    }
+   ],
+   [
+    {
+     "en": "Midway Airport",
+     "es": "Aeropuerto Midway"
+    },
+    {
+     "en": "+$85 per car",
+     "es": "+$85 por carro"
+    }
+   ]
+  ]
+ },
+ "coach": {
+  "title": {
+   "en": "Coach USA to O'Hare (cheaper option)",
+   "es": "Coach USA a O'Hare (opción más económica)"
+  },
+  "items": [
+   {
+    "en": "Bus between Goerke's Corners (Waukesha) and all five O'Hare terminals: $46, cash to the driver or a ticket at coachusa.com.",
+    "es": "Autobús entre Goerke's Corners (Waukesha) y las cinco terminales de O'Hare: $46, en efectivo al chofer o boleto en coachusa.com."
+   },
+   {
+    "en": "SJN drives you to or from Goerke's Corners for $20, charged to your account.",
+    "es": "SJN te lleva o te recoge en Goerke's Corners por $20, cargado a tu cuenta."
+   },
+   {
+    "en": "Not available if your flight departs before 11:00 am or arrives after 6:00 pm.",
+    "es": "No disponible si tu vuelo sale antes de las 11:00 am o llega después de las 6:00 pm."
+   }
+  ]
+ },
+ "airports": [
+  {
+   "id": "mke",
+   "title": {
+    "en": "Milwaukee (MKE) — all flights",
+    "es": "Milwaukee (MKE): todos los vuelos"
+   },
+   "alt": {
+    "en": "Lower level, outside baggage claim, near Door 1.",
+    "es": "Nivel inferior, afuera de baggage claim, cerca de la Door 1."
+   },
+   "note": {
+    "en": "Pick-up is ALWAYS outside Door 1 (lower level, baggage claim).",
+    "es": "La recogida es SIEMPRE afuera de la Door 1 (nivel inferior, baggage claim)."
+   },
+   "src": "Airport Drop and Pick Up Locations · Transportation Details (4 DEC 26)"
+  },
+  {
+   "id": "ohare",
+   "title": {
+    "en": "O'Hare (ORD) — international flights",
+    "es": "O'Hare (ORD): vuelos internacionales"
+   },
+   "alt": {
+    "en": "Terminal 5, lower level, next to the Terminal 5 parking lot.",
+    "es": "Terminal 5, nivel inferior, junto al estacionamiento de la Terminal 5."
+   },
+   "note": {
+    "en": "Terminal 5, lower level. The document only shows the spot for international flights — for a domestic flight, confirm with Transportation.",
+    "es": "Terminal 5, nivel inferior. El documento solo muestra el punto para vuelos internacionales; para un vuelo nacional, confirma con Transportation."
+   },
+   "src": "Airport Drop and Pick Up Locations"
+  }
+ ],
+ "um": [
+  {
+   "en": "Parents check the airline's Unaccompanied Minor (UM) policy. Airlines require an escort to the gate who stays until the plane is \"wheels off the ground.\"",
+   "es": "Los papás revisan la política de Unaccompanied Minor (UM) de la aerolínea. Las aerolíneas piden un acompañante hasta la puerta que se quede hasta que el avión despegue."
+  },
+  {
+   "en": "At check-in the airline needs the name, address and phone of the person meeting the student at the final gate.",
+   "es": "Al documentar, la aerolínea pide nombre, dirección y teléfono de quien recibe al estudiante en la puerta final."
+  },
+  {
+   "en": "Airline UM fee: $100–$150, preferably paid before departure; otherwise the family contacts the Finance Office to release funds for the escort.",
+   "es": "Cuota de UM de la aerolínea: $100–$150, de preferencia pagada antes; si no, la familia contacta a la Finance Office para liberar fondos para el acompañante."
+  },
+  {
+   "en": "Families must tell the school the student flies as a UM so an escort is arranged — otherwise the school isn't responsible if the airline refuses check-in.",
+   "es": "La familia debe avisar a la escuela que el estudiante viaja como UM para conseguir acompañante; si no, la escuela no se hace responsable si la aerolínea no lo deja documentar."
+  }
+ ],
+ "ride": [
+  {
+   "en": "Use school transportation for all travel, unless an approved adult, guardian or parent-approved person takes you.",
+   "es": "Usa el transporte de la escuela para todo, a menos que te lleve un adulto aprobado, tu tutor o alguien aprobado por tus papás."
+  },
+  {
+   "en": "Only if school transportation isn't available: taxi, livery or rideshare (Uber, Lyft) with prior written approval from both parents and school staff.",
+   "es": "Solo si no hay transporte escolar: taxi, servicio de auto o rideshare (Uber, Lyft) con aprobación previa por escrito de tus papás y del staff."
+  },
+  {
+   "en": "Only for essential travel — medical appointments, athletic events, school functions, educational opportunities and airport trips. Never for recreational or personal outings.",
+   "es": "Solo para viajes esenciales: citas médicas, eventos deportivos, actividades escolares, oportunidades educativas y aeropuerto. Nunca para paseos o salidas personales."
+  }
+ ],
+ "contact": {
+  "email": "transportation@stjohnsnorthwestern.org",
+  "phone": "262-646-7230"
+ }
+}

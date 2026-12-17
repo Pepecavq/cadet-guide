@@ -1,0 +1,17 @@
+{
+  "name": "Cadet Guide 2026–27 (unofficial)",
+  "short_name": "Cadet Guide",
+  "description": "Unofficial student-made guide for high school cadets of the St. John's Northwestern Corps of Cadets. Guía no oficial hecha por estudiantes.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1b36",
+  "theme_color": "#0f1b36",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

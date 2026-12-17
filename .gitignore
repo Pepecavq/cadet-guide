@@ -1,0 +1,12 @@
+# Working files: notes, scripts, screenshots, page renders
+work/
+# The school's original PDFs are not republished
+docs/
+content-notes.md
+# Local editor / tool settings
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

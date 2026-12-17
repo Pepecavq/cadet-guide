@@ -1,0 +1,450 @@
+{
+ "uniforms": [
+  {
+   "id": "classa",
+   "name": {
+    "en": "Class A",
+    "es": "Class A"
+   },
+   "aka": {
+    "en": "Dress Grey",
+    "es": "Dress Grey (gris de gala)"
+   },
+   "art": "classa",
+   "facts": [
+    {
+     "text": {
+      "en": "One of the five daily uniforms of the Corps of Cadets.",
+      "es": "Uno de los cinco uniformes diarios del Corps of Cadets."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "classb",
+   "name": {
+    "en": "Class B",
+    "es": "Class B"
+   },
+   "aka": {
+    "en": "Class Uniform",
+    "es": "Class Uniform (uniforme de clase)"
+   },
+   "art": "classb",
+   "facts": [
+    {
+     "text": {
+      "en": "One of the five daily uniforms of the Corps of Cadets.",
+      "es": "Uno de los cinco uniformes diarios del Corps of Cadets."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "khaki",
+   "name": {
+    "en": "Khaki & Polo",
+    "es": "Khaki & Polo"
+   },
+   "aka": {
+    "en": "SJN Khaki Polo",
+    "es": "SJN Khaki Polo"
+   },
+   "art": "khaki",
+   "facts": [
+    {
+     "text": {
+      "en": "Wear it for a Town Pass.",
+      "es": "Se usa para el Town Pass."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "SJN Khaki Polo or approved civilian attire is acceptable for most leaves and permits.",
+      "es": "SJN Khaki Polo o ropa civil aprobada sirve para la mayoría de las salidas y permisos."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Athletes with a game that week may wear their game-day jersey with khaki pants — on Fridays only.",
+      "es": "Los deportistas con partido esa semana pueden usar su jersey con pantalón khaki, solo los viernes."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "ocp",
+   "name": {
+    "en": "OCP",
+    "es": "OCP"
+   },
+   "aka": {
+    "en": "Operational Camouflage Pattern",
+    "es": "Operational Camouflage Pattern (camuflaje)"
+   },
+   "art": "ocp",
+   "facts": [
+    {
+     "text": {
+      "en": "One of the five daily uniforms of the Corps of Cadets.",
+      "es": "Uno de los cinco uniformes diarios del Corps of Cadets."
+     },
+     "src": "Student Handbook · Beacon Notes"
+    }
+   ]
+  },
+  {
+   "id": "ptu",
+   "name": {
+    "en": "PTU",
+    "es": "PTU"
+   },
+   "aka": {
+    "en": "Physical Training Uniform",
+    "es": "Physical Training Uniform (ropa de ejercicio)"
+   },
+   "art": "ptu",
+   "facts": [
+    {
+     "text": {
+      "en": "During the academic day, only on Fridays, with an \"earned\" PTU pass. Other days only in special circumstances.",
+      "es": "En el día académico, solo los viernes, con un PTU pass \"ganado\". Otros días solo en casos especiales."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "After the academic day, SJN athletic attire (PTU) is allowed campus-wide — change back into uniform when an activity requires it, like study hours.",
+      "es": "Después del día académico se permite la ropa deportiva SJN (PTU) en todo el campus; cámbiate al uniforme cuando la actividad lo pida, como en study hours."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Your PTU t-shirt and sweatshirt carry your name. Don't wear clothing with other students' names.",
+      "es": "Tu playera y sudadera PTU llevan tu nombre. No uses ropa con el nombre de otro estudiante."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Allowed for medical appointments with movement restrictions.",
+      "es": "Se permite para citas médicas con restricciones de movimiento."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  }
+ ],
+ "store": [
+  {
+   "group": {
+    "en": "Shirts & trousers",
+    "es": "Camisas y pantalones"
+   },
+   "items": [
+    {
+     "en": "5 short-sleeve uniform shirts (white)",
+     "es": "5 camisas de uniforme manga corta (blancas)"
+    },
+    {
+     "en": "4 long-sleeve uniform shirts (white)",
+     "es": "4 camisas de uniforme manga larga (blancas)"
+    },
+    {
+     "en": "3 uniform pants (gray)",
+     "es": "3 pantalones de uniforme (grises)"
+    },
+    {
+     "en": "1 uniform pants (white) — \"White Ducs\"",
+     "es": "1 pantalón de uniforme (blanco), los \"White Ducs\""
+    },
+    {
+     "en": "1 black sweater",
+     "es": "1 suéter negro"
+    },
+    {
+     "en": "1 SJNA black short-sleeve polo",
+     "es": "1 polo negro SJNA manga corta"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Belts, ties & accessories",
+    "es": "Cinturones, corbatas y accesorios"
+   },
+   "items": [
+    {
+     "en": "1 uniform belt (blue) + 1 belt buckle",
+     "es": "1 cinturón de uniforme (azul) + 1 hebilla"
+    },
+    {
+     "en": "1 pair of suspenders",
+     "es": "1 par de tirantes"
+    },
+    {
+     "en": "1 black neck tab (females) / 1 black tie (males)",
+     "es": "1 neck tab negro (mujeres) / 1 corbata negra (hombres)"
+    },
+    {
+     "en": "1 SJNA tie bar",
+     "es": "1 pisacorbata SJNA"
+    },
+    {
+     "en": "1 pair of white gloves",
+     "es": "1 par de guantes blancos"
+    },
+    {
+     "en": "1 breast plate, 1 waist plate, 1 roll of cross webbing",
+     "es": "1 breast plate, 1 waist plate, 1 rollo de cross webbing"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Headwear",
+    "es": "Gorras"
+   },
+   "items": [
+    {
+     "en": "1 service cap (gray) + cap device + rain cap cover",
+     "es": "1 service cap (gris) + cap device + rain cap cover"
+    },
+    {
+     "en": "1 garrison cap (gray)",
+     "es": "1 garrison cap (gris)"
+    },
+    {
+     "en": "1 winter beanie (black)",
+     "es": "1 gorro de invierno (negro)"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Shoes & boots",
+    "es": "Zapatos y botas"
+   },
+   "items": [
+    {
+     "en": "2 pairs of Corfram shoes (high gloss)",
+     "es": "2 pares de zapatos Corfram (alto brillo)"
+    },
+    {
+     "en": "1 pair of combat boots (coyote brown)",
+     "es": "1 par de botas de combate (coyote brown)"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "OCP",
+    "es": "OCP"
+   },
+   "items": [
+    {
+     "en": "2 OCP coats + 2 OCP trousers",
+     "es": "2 sacos OCP + 2 pantalones OCP"
+    },
+    {
+     "en": "1 OCP patrol cap + 1 OCP belt",
+     "es": "1 OCP patrol cap + 1 cinturón OCP"
+    },
+    {
+     "en": "4 OCP name tapes + 4 OCP SJNA name tapes",
+     "es": "4 name tapes OCP + 4 name tapes OCP SJNA"
+    },
+    {
+     "en": "1 JROTC OCP patch + 1 company patch OCP (A, B, K or HQ)",
+     "es": "1 parche JROTC OCP + 1 parche de compañía OCP (A, B, K o HQ)"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "PT",
+    "es": "PT"
+   },
+   "items": [
+    {
+     "en": "6 PT short-sleeve shirts (gray or black)",
+     "es": "6 playeras PT manga corta (grises o negras)"
+    },
+    {
+     "en": "6 PT mesh shorts (black)",
+     "es": "6 shorts PT de malla (negros)"
+    },
+    {
+     "en": "1 long black PT nylon jacket + pants",
+     "es": "1 chamarra y 1 pants PT de nylon negros"
+    },
+    {
+     "en": "1 SJNA sweatshirt + sweatpants (gray)",
+     "es": "1 sudadera y 1 pants SJNA (grises)"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Outerwear & campus jacket",
+    "es": "Abrigos y campus jacket"
+   },
+   "items": [
+    {
+     "en": "1 winter parka",
+     "es": "1 parka de invierno"
+    },
+    {
+     "en": "1 campus jacket + JROTC, company, name and commencement-year patches",
+     "es": "1 campus jacket + parches de JROTC, compañía, nombre y año de graduación"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Insignia & name",
+    "es": "Insignias y nombre"
+   },
+   "items": [
+    {
+     "en": "1 SJNA crest",
+     "es": "1 escudo SJNA"
+    },
+    {
+     "en": "1 Honor Star",
+     "es": "1 Honor Star"
+    },
+    {
+     "en": "2 hard name plates",
+     "es": "2 placas de nombre"
+    },
+    {
+     "en": "1 set of epaulettes (red board ranks)",
+     "es": "1 juego de hombreras (red board ranks)"
+    }
+   ]
+  },
+  {
+   "group": {
+    "en": "Non-uniform",
+    "es": "Otros"
+   },
+   "items": [
+    {
+     "en": "2 SJNA laundry bags",
+     "es": "2 bolsas de lavandería SJNA"
+    },
+    {
+     "en": "1 SJNA fleece blanket",
+     "es": "1 cobija de fleece SJNA"
+    }
+   ]
+  }
+ ],
+ "storeSrc": "2026-27 Corps of Cadets Clothing Issue List",
+ "habits": {
+  "uniform": [
+   {
+    "text": {
+     "en": "Keep uniforms neat and clean, leather equipment polished and brass shined. Wear only authorized items.",
+     "es": "Uniformes limpios y en orden, piezas de piel bien cuidadas y metales brillantes. Usa solo piezas autorizadas."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "Your name must be displayed on your uniforms. No decals or stickers on uniforms or issued equipment — only authorized nameplates.",
+     "es": "Tu nombre debe verse en tus uniformes. Nada de calcomanías en uniformes ni en el equipo entregado; solo las placas de nombre autorizadas."
+    },
+    "src": "Student Handbook · Clothing Issue List"
+   },
+   {
+    "text": {
+     "en": "Have every issued item at all times. Replacing lost or damaged items is your responsibility — no substitutions.",
+     "es": "Ten siempre todas las piezas entregadas. Reponer lo que se pierda o dañe es tu responsabilidad, sin sustituciones."
+    },
+    "src": "Clothing Issue List"
+   },
+   {
+    "text": {
+     "en": "Laundry service: full-time boarders drop off laundry twice a week. Label everything.",
+     "es": "Lavandería: los internos de tiempo completo entregan su ropa dos veces por semana. Ponle nombre a todo."
+    },
+    "src": "Arrival Guide"
+   },
+   {
+    "text": {
+     "en": "Check Reveille every Friday for next week's uniform.",
+     "es": "Revisa el Reveille cada viernes para saber el uniforme de la siguiente semana."
+    },
+    "src": "Student Handbook"
+   }
+  ],
+  "room": [
+   {
+    "text": {
+     "en": "Make your bed every day, store personal items neatly, and take out trash and laundry regularly.",
+     "es": "Tiende tu cama diario, guarda tus cosas en orden y saca la basura y la ropa sucia seguido."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "Don't cover the door window unless you are changing.",
+     "es": "No tapes la ventana de la puerta, salvo cuando te estés cambiando."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "Don't move or rearrange furniture without RFO/TAC permission, and don't attach anything that could damage walls, ceilings or furniture.",
+     "es": "No muevas los muebles sin permiso de tu RFO/TAC y no pegues nada que pueda dañar paredes, techo o muebles."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "The only wall adhesive allowed is 3M Command strips, properly installed.",
+     "es": "El único adhesivo permitido en la pared son las tiras 3M Command, bien instaladas."
+    },
+    "src": "Unauthorized List"
+   },
+   {
+    "text": {
+     "en": "Never enter another student's room without permission.",
+     "es": "Nunca entres al cuarto de otro estudiante sin permiso."
+    },
+    "src": "Student Handbook"
+   }
+  ],
+  "dorm": [
+   {
+    "text": {
+     "en": "In the dorm, personal clothing in good taste is fine. Leaving the dorm for any reason? Wear SJN attire.",
+     "es": "En el dorm puedes usar ropa personal de buen gusto. ¿Sales del dorm por cualquier motivo? Usa ropa SJN."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "To and from the shower: robe or t-shirt, shorts or pants, and shower shoes. No walking the halls in just a towel.",
+     "es": "De ida y vuelta a la regadera: bata o playera, shorts o pants y chanclas. No andes en los pasillos solo con toalla."
+    },
+    "src": "Student Handbook"
+   },
+   {
+    "text": {
+     "en": "After classes: no pajama pants, denim or cut-offs; sneakers in the gym; hoods down in common areas.",
+     "es": "Después de clases: nada de pantalón de pijama, mezclilla ni shorts deshilachados; tenis en el gimnasio; gorro de la sudadera abajo en áreas comunes."
+    },
+    "src": "Student Handbook"
+   }
+  ]
+ }
+}

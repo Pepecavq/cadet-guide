@@ -1,0 +1,811 @@
+{
+ "source": "2026-2027 Daily Schedule (6/15/2026)",
+ "days": [
+  {
+   "id": "mtt",
+   "label": {
+    "en": "Mon · Tue · Thu",
+    "es": "Lun · Mar · Jue"
+   },
+   "short": {
+    "en": "Mon/Tue/Thu",
+    "es": "L/M/J"
+   },
+   "js": [
+    1,
+    2,
+    4
+   ],
+   "items": [
+    {
+     "start": "6:30 AM",
+     "end": null,
+     "label": {
+      "en": "Wake up",
+      "es": "Despertar"
+     },
+     "kind": "wake"
+    },
+    {
+     "start": "6:50 AM",
+     "end": null,
+     "label": {
+      "en": "Morning Formation",
+      "es": "Morning Formation"
+     },
+     "kind": "formation"
+    },
+    {
+     "start": "6:55 AM",
+     "end": "7:25 AM",
+     "label": {
+      "en": "Breakfast",
+      "es": "Desayuno"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "7:30 AM",
+     "end": "8:00 AM",
+     "label": {
+      "en": "Period 1 — Homeroom",
+      "es": "Periodo 1 — Homeroom"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:05 AM",
+     "end": "8:50 AM",
+     "label": {
+      "en": "Period 2",
+      "es": "Periodo 2"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:55 AM",
+     "end": "9:40 AM",
+     "label": {
+      "en": "Period 3",
+      "es": "Periodo 3"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "9:45 AM",
+     "end": "10:30 AM",
+     "label": {
+      "en": "Period 4",
+      "es": "Periodo 4"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "10:35 AM",
+     "end": "11:20 AM",
+     "label": {
+      "en": "Period 5",
+      "es": "Periodo 5"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "11:25 AM",
+     "end": "12:10 PM",
+     "label": {
+      "en": "Period 6",
+      "es": "Periodo 6"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "12:15 PM",
+     "end": "1:10 PM",
+     "label": {
+      "en": "Lunch / Formation",
+      "es": "Lunch / Formation (comida y formación)"
+     },
+     "kind": "formation"
+    },
+    {
+     "start": "1:15 PM",
+     "end": "2:00 PM",
+     "label": {
+      "en": "Period 7",
+      "es": "Periodo 7"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "2:05 PM",
+     "end": "2:50 PM",
+     "label": {
+      "en": "Period 8",
+      "es": "Periodo 8"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "3:00 PM",
+     "end": "3:45 PM",
+     "label": {
+      "en": "Clubs & Activities",
+      "es": "Clubs y actividades"
+     },
+     "kind": "activity"
+    },
+    {
+     "start": "3:50 PM",
+     "end": null,
+     "label": {
+      "en": "Sports Accountability",
+      "es": "Sports Accountability"
+     },
+     "kind": "accountability",
+     "note": {
+      "en": "Report to your coach at the Beacon.",
+      "es": "Repórtate con tu coach en el Beacon."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "start": "4:00 PM",
+     "end": "6:00 PM",
+     "label": {
+      "en": "Sports",
+      "es": "Deportes"
+     },
+     "kind": "sport"
+    },
+    {
+     "start": "6:00 PM",
+     "end": "6:45 PM",
+     "label": {
+      "en": "Dinner",
+      "es": "Cena"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "6:45 PM",
+     "end": "7:30 PM",
+     "label": {
+      "en": "Residence Time",
+      "es": "Residence Time (tiempo en la barraca)"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "7:30 PM",
+     "end": "9:30 PM",
+     "label": {
+      "en": "Study Hours",
+      "es": "Study Hours (horas de estudio)"
+     },
+     "kind": "study",
+     "mixed": "study-hours"
+    },
+    {
+     "start": "9:30 PM",
+     "end": "10:00 PM",
+     "label": {
+      "en": "Hygiene",
+      "es": "Higiene"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "10:00 PM",
+     "end": null,
+     "label": {
+      "en": "Lights Out",
+      "es": "Lights Out (luces fuera)"
+     },
+     "kind": "lights"
+    }
+   ]
+  },
+  {
+   "id": "wed",
+   "label": {
+    "en": "Wednesday",
+    "es": "Miércoles"
+   },
+   "short": {
+    "en": "Wed",
+    "es": "Mié"
+   },
+   "js": [
+    3
+   ],
+   "items": [
+    {
+     "start": "6:30 AM",
+     "end": null,
+     "label": {
+      "en": "Wake up",
+      "es": "Despertar"
+     },
+     "kind": "wake"
+    },
+    {
+     "start": "6:50 AM",
+     "end": null,
+     "label": {
+      "en": "Morning Formation",
+      "es": "Morning Formation"
+     },
+     "kind": "formation"
+    },
+    {
+     "start": "6:55 AM",
+     "end": "7:25 AM",
+     "label": {
+      "en": "Breakfast",
+      "es": "Desayuno"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "7:30 AM",
+     "end": "8:00 AM",
+     "label": {
+      "en": "Period 1 — Advisory",
+      "es": "Periodo 1 — Advisory"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:05 AM",
+     "end": "8:35 AM",
+     "label": {
+      "en": "Period 2",
+      "es": "Periodo 2"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:40 AM",
+     "end": "9:10 AM",
+     "label": {
+      "en": "Period 3",
+      "es": "Periodo 3"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "9:15 AM",
+     "end": "9:45 AM",
+     "label": {
+      "en": "Period 4",
+      "es": "Periodo 4"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "9:50 AM",
+     "end": "10:20 AM",
+     "label": {
+      "en": "Period 5",
+      "es": "Periodo 5"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "10:25 AM",
+     "end": "10:55 AM",
+     "label": {
+      "en": "Period 6",
+      "es": "Periodo 6"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "11:00 AM",
+     "end": "11:30 AM",
+     "label": {
+      "en": "Period 7",
+      "es": "Periodo 7"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "11:35 AM",
+     "end": "12:05 PM",
+     "label": {
+      "en": "Period 8",
+      "es": "Periodo 8"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "12:10 PM",
+     "end": "12:55 PM",
+     "label": {
+      "en": "Lunch",
+      "es": "Comida"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "1:00 PM",
+     "end": "1:30 PM",
+     "label": {
+      "en": "Chapel",
+      "es": "Chapel (capilla)"
+     },
+     "kind": "chapel"
+    },
+    {
+     "start": "1:45 PM",
+     "end": "3:30 PM",
+     "label": {
+      "en": "Academy Time",
+      "es": "Academy Time"
+     },
+     "kind": "activity"
+    },
+    {
+     "start": "3:50 PM",
+     "end": null,
+     "label": {
+      "en": "Sports Accountability",
+      "es": "Sports Accountability"
+     },
+     "kind": "accountability",
+     "note": {
+      "en": "Report to your coach at the Beacon.",
+      "es": "Repórtate con tu coach en el Beacon."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "start": "4:00 PM",
+     "end": "6:00 PM",
+     "label": {
+      "en": "Sports",
+      "es": "Deportes"
+     },
+     "kind": "sport"
+    },
+    {
+     "start": "6:00 PM",
+     "end": "6:45 PM",
+     "label": {
+      "en": "Dinner",
+      "es": "Cena"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "6:45 PM",
+     "end": "7:30 PM",
+     "label": {
+      "en": "Residence Time",
+      "es": "Residence Time (tiempo en la barraca)"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "7:30 PM",
+     "end": "9:30 PM",
+     "label": {
+      "en": "Study Hours",
+      "es": "Study Hours (horas de estudio)"
+     },
+     "kind": "study",
+     "mixed": "study-hours"
+    },
+    {
+     "start": "9:30 PM",
+     "end": "10:00 PM",
+     "label": {
+      "en": "Hygiene",
+      "es": "Higiene"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "10:00 PM",
+     "end": null,
+     "label": {
+      "en": "Lights Out",
+      "es": "Lights Out (luces fuera)"
+     },
+     "kind": "lights"
+    }
+   ]
+  },
+  {
+   "id": "fri",
+   "label": {
+    "en": "Friday",
+    "es": "Viernes"
+   },
+   "short": {
+    "en": "Fri",
+    "es": "Vie"
+   },
+   "js": [
+    5
+   ],
+   "items": [
+    {
+     "start": "6:30 AM",
+     "end": null,
+     "label": {
+      "en": "Wake up",
+      "es": "Despertar"
+     },
+     "kind": "wake"
+    },
+    {
+     "start": "6:50 AM",
+     "end": null,
+     "label": {
+      "en": "Morning Formation",
+      "es": "Morning Formation"
+     },
+     "kind": "formation"
+    },
+    {
+     "start": "6:55 AM",
+     "end": "7:25 AM",
+     "label": {
+      "en": "Breakfast",
+      "es": "Desayuno"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "7:30 AM",
+     "end": "8:00 AM",
+     "label": {
+      "en": "Period 1 — Homeroom",
+      "es": "Periodo 1 — Homeroom"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:05 AM",
+     "end": "8:50 AM",
+     "label": {
+      "en": "Period 2",
+      "es": "Periodo 2"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "8:55 AM",
+     "end": "9:40 AM",
+     "label": {
+      "en": "Period 3",
+      "es": "Periodo 3"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "9:45 AM",
+     "end": "10:30 AM",
+     "label": {
+      "en": "Period 4",
+      "es": "Periodo 4"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "10:35 AM",
+     "end": "11:20 AM",
+     "label": {
+      "en": "Period 5",
+      "es": "Periodo 5"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "11:25 AM",
+     "end": "12:10 PM",
+     "label": {
+      "en": "Period 6",
+      "es": "Periodo 6"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "12:15 PM",
+     "end": "1:10 PM",
+     "label": {
+      "en": "Lunch / Formation",
+      "es": "Lunch / Formation (comida y formación)"
+     },
+     "kind": "formation"
+    },
+    {
+     "start": "1:15 PM",
+     "end": "2:00 PM",
+     "label": {
+      "en": "Period 7",
+      "es": "Periodo 7"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "2:05 PM",
+     "end": "2:50 PM",
+     "label": {
+      "en": "Period 8",
+      "es": "Periodo 8"
+     },
+     "kind": "class"
+    },
+    {
+     "start": "3:00 PM",
+     "end": "3:45 PM",
+     "label": {
+      "en": "Clubs & Activities",
+      "es": "Clubs y actividades"
+     },
+     "kind": "activity"
+    },
+    {
+     "start": "3:50 PM",
+     "end": null,
+     "label": {
+      "en": "Sports Accountability",
+      "es": "Sports Accountability"
+     },
+     "kind": "accountability",
+     "note": {
+      "en": "Report to your coach at the Beacon.",
+      "es": "Repórtate con tu coach en el Beacon."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "start": "4:00 PM",
+     "end": "6:00 PM",
+     "label": {
+      "en": "Sports",
+      "es": "Deportes"
+     },
+     "kind": "sport"
+    },
+    {
+     "start": "6:00 PM",
+     "end": "6:45 PM",
+     "label": {
+      "en": "Dinner",
+      "es": "Cena"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "6:45 PM",
+     "end": "10:00 PM",
+     "label": {
+      "en": "Activity Time / Personal Time",
+      "es": "Activity Time / Personal Time (actividades y tiempo libre)"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "10:00 PM",
+     "end": null,
+     "label": {
+      "en": "Lights Out",
+      "es": "Lights Out (luces fuera)"
+     },
+     "kind": "lights",
+     "mixed": "friday-lights"
+    }
+   ]
+  },
+  {
+   "id": "sat",
+   "label": {
+    "en": "Saturday",
+    "es": "Sábado"
+   },
+   "short": {
+    "en": "Sat",
+    "es": "Sáb"
+   },
+   "js": [
+    6
+   ],
+   "items": [
+    {
+     "start": "8:00 AM",
+     "end": "9:00 AM",
+     "label": {
+      "en": "Optional light continental breakfast",
+      "es": "Desayuno continental ligero (opcional)"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "11:00 AM",
+     "end": "12:00 PM",
+     "label": {
+      "en": "Brunch",
+      "es": "Brunch"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "12:00 PM",
+     "end": "5:00 PM",
+     "label": {
+      "en": "Academy Time / Activity Time / Personal Time",
+      "es": "Academy Time / actividades / tiempo libre"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "5:00 PM",
+     "end": "6:00 PM",
+     "label": {
+      "en": "Dinner (optional)",
+      "es": "Cena (opcional)"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "6:00 PM",
+     "end": "10:00 PM",
+     "label": {
+      "en": "Academy Time / Activity Time / Personal Time",
+      "es": "Academy Time / actividades / tiempo libre"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "10:00 PM",
+     "end": "12:00 AM",
+     "label": {
+      "en": "Quiet Hours",
+      "es": "Quiet Hours (silencio)"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "12:00 AM",
+     "end": null,
+     "label": {
+      "en": "Lights Out",
+      "es": "Lights Out (luces fuera)"
+     },
+     "kind": "lights"
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "label": {
+    "en": "Sunday",
+    "es": "Domingo"
+   },
+   "short": {
+    "en": "Sun",
+    "es": "Dom"
+   },
+   "js": [
+    0
+   ],
+   "items": [
+    {
+     "start": "8:00 AM",
+     "end": "9:00 AM",
+     "label": {
+      "en": "Optional light continental breakfast",
+      "es": "Desayuno continental ligero (opcional)"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "11:00 AM",
+     "end": "12:00 PM",
+     "label": {
+      "en": "Brunch",
+      "es": "Brunch"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "12:00 PM",
+     "end": "5:00 PM",
+     "label": {
+      "en": "Academy Time / Activity Time / Personal Time",
+      "es": "Academy Time / actividades / tiempo libre"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "5:00 PM",
+     "end": "6:00 PM",
+     "label": {
+      "en": "Dinner (optional)",
+      "es": "Cena (opcional)"
+     },
+     "kind": "meal"
+    },
+    {
+     "start": "7:00 PM",
+     "end": null,
+     "label": {
+      "en": "Return to Campus",
+      "es": "Regreso al campus"
+     },
+     "kind": "accountability"
+    },
+    {
+     "start": "7:00 PM",
+     "end": "7:30 PM",
+     "label": {
+      "en": "Residence Time",
+      "es": "Residence Time (tiempo en la barraca)"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "7:30 PM",
+     "end": "9:30 PM",
+     "label": {
+      "en": "Study Hours",
+      "es": "Study Hours (horas de estudio)"
+     },
+     "kind": "study",
+     "mixed": "sunday-study"
+    },
+    {
+     "start": "9:30 PM",
+     "end": "10:00 PM",
+     "label": {
+      "en": "Hygiene",
+      "es": "Higiene"
+     },
+     "kind": "personal"
+    },
+    {
+     "start": "10:00 PM",
+     "end": null,
+     "label": {
+      "en": "Lights Out",
+      "es": "Lights Out (luces fuera)"
+     },
+     "kind": "lights"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "text": {
+    "en": "School nights: Accountability at 9:30 PM, Lights Out at 10:00 PM. Weekends: accountability time is set by Res Life staff.",
+    "es": "Noches de escuela: Accountability a las 9:30 PM y Lights Out a las 10:00 PM. Fines de semana: la hora de accountability la decide el staff de Res Life."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Some weekends that require all-school participation follow a weeknight schedule.",
+    "es": "Algunos fines de semana con participación de toda la escuela siguen el horario de entre semana."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "Late lights (GPA privilege): request before 9:30 PM, hygiene done, lights out by 11:30 PM. No late lights on Sunday.",
+    "es": "Late lights (privilegio por GPA): pídelo antes de las 9:30 PM, con la higiene hecha, y luces fuera a más tardar 11:30 PM. No hay late lights el domingo."
+   },
+   "src": "Student Handbook"
+  },
+  {
+   "text": {
+    "en": "After classes: academic clubs 3:00–3:45 PM; intramurals and weight room 4:00–5:30 PM (Mon, Tue, Thu); Mouso Hall 4:00–5:30 PM (Mon, Tue, Thu) and 7:00–10:00 PM (Fri).",
+    "es": "Después de clases: clubs académicos 3:00–3:45 PM; intramurales y weight room 4:00–5:30 PM (lun, mar, jue); Mouso Hall 4:00–5:30 PM (lun, mar, jue) y 7:00–10:00 PM (vie)."
+   },
+   "src": "Student Handbook"
+  }
+ ]
+}

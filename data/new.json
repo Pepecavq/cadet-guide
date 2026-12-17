@@ -1,0 +1,423 @@
+{
+  "steps": [
+    {
+      "id": "before",
+      "icon": "backpack",
+      "title": {
+        "en": "Before you arrive",
+        "es": "Antes de llegar"
+      },
+      "when": {
+        "en": "Summer, or the weeks before a mid-year start",
+        "es": "En verano, o las semanas antes de entrar a mitad de año"
+      },
+      "items": [
+        {
+          "id": "magnus-meds",
+          "text": {
+            "en": "Medication forms submitted in Magnus Health. Prescription medications need a signed doctor's authorization.",
+            "es": "Formularios de medicinas entregados en Magnus Health. Las recetas necesitan autorización firmada del doctor."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "meds-bottles",
+          "text": {
+            "en": "All medications packed in their original bottles, ready to check into the Infirmary.",
+            "es": "Todas las medicinas empacadas en su frasco original, listas para entregarse en la enfermería."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "supply-list",
+          "text": {
+            "en": "Everything on the families' supply list bought and packed — it must be in your possession to begin the year.",
+            "es": "Todo lo de la lista de las familias comprado y empacado: debes tenerlo para empezar el año."
+          },
+          "src": "Clothing & Supply List",
+          "link": {
+            "href": "#packing",
+            "en": "Packing checklist",
+            "es": "Checklist de empaque"
+          }
+        },
+        {
+          "id": "laptop",
+          "text": {
+            "en": "A PC laptop running Windows 10 or later that meets the minimum specs. The IT Department does not sell or supply laptops.",
+            "es": "Una laptop PC con Windows 10 o más nuevo que cumpla los requisitos mínimos. El departamento de IT no vende ni presta laptops."
+          },
+          "src": "Student Handbook",
+          "link": {
+            "href": "#packing/laptop",
+            "en": "Laptop specs",
+            "es": "Requisitos de la laptop"
+          }
+        },
+        {
+          "id": "athlete-docs",
+          "text": {
+            "en": "Athletes: WIAA Athlete Agreement, up-to-date physical and concussion agreement completed before any practice or competition. The documents are in Magnus Health.",
+            "es": "Deportistas: WIAA Athlete Agreement, examen físico vigente y acuerdo de conmociones completos antes de cualquier entrenamiento o competencia. Los documentos están en Magnus Health."
+          },
+          "src": "Student Handbook"
+        },
+        {
+          "id": "fridge-wait",
+          "text": {
+            "en": "Thinking about a mini fridge? Wait for your room assignment — only one per room.",
+            "es": "¿Piensas llevar un mini refri? Espera a saber tu cuarto: solo se permite uno por cuarto."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "beacon-start",
+          "text": {
+            "en": "Start studying Beacon Notes. A digital copy is on the Parent Portal.",
+            "es": "Empieza a estudiar Beacon Notes. Hay una copia digital en el Parent Portal."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#beacon",
+            "en": "Study Beacon Notes",
+            "es": "Estudiar Beacon Notes"
+          }
+        },
+        {
+          "id": "handbook",
+          "text": {
+            "en": "Read the Student Handbook with your family.",
+            "es": "Lee el Student Handbook con tu familia."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "late-arrival",
+          "text": {
+            "en": "Arriving after August 21? Your family keeps the Senior Army Instructor informed.",
+            "es": "¿Llegas después del 21 de agosto? Tu familia debe avisar al Senior Army Instructor."
+          },
+          "src": "Arrival Guide"
+        }
+      ]
+    },
+    {
+      "id": "day1",
+      "icon": "flag",
+      "title": {
+        "en": "First day",
+        "es": "Primer día"
+      },
+      "when": {
+        "en": "Friday, August 21 · arrive 1:00–3:00 PM",
+        "es": "Viernes 21 de agosto · llegada de 1:00 a 3:00 PM"
+      },
+      "items": [
+        {
+          "id": "arrive",
+          "text": {
+            "en": "Arrive on campus between 1:00 and 3:00 PM.",
+            "es": "Llega al campus entre la 1:00 y las 3:00 PM."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "stations",
+          "text": {
+            "en": "Register at the processing stations: medical, academic and finance.",
+            "es": "Regístrate en las estaciones: médica, académica y de finanzas."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "meds-in",
+          "text": {
+            "en": "Check all medications into the Infirmary in their original bottles.",
+            "es": "Entrega todas tus medicinas en la enfermería en su frasco original."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "room",
+          "text": {
+            "en": "Move into your barracks room.",
+            "es": "Instálate en tu cuarto de la barraca."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "uniform-issue",
+          "text": {
+            "en": "Receive your initial uniform issue.",
+            "es": "Recibe tu primera entrega de uniforme."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#uniforms",
+            "en": "What the Campus Store issues",
+            "es": "Qué entrega la Campus Store"
+          }
+        },
+        {
+          "id": "briefs",
+          "text": {
+            "en": "Attend the welcome briefs from the Cadet Chain of Command and the Senior Army Instructor.",
+            "es": "Asiste a los briefings de bienvenida de la Cadet Chain of Command y del Senior Army Instructor."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "meet",
+          "text": {
+            "en": "Meet your squad, platoon, company and your TAC (Trainer / Advisor / Coach).",
+            "es": "Conoce a tu squad, platoon, company y a tu TAC (Trainer / Advisor / Coach)."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "phone",
+          "text": {
+            "en": "Save your barracks' 24/7 duty phone number in your phone.",
+            "es": "Guarda en tu celular el teléfono de guardia 24/7 de tu barraca."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#essentials/contacts",
+            "en": "Duty phones",
+            "es": "Teléfonos de guardia"
+          }
+        }
+      ],
+      "note": {
+        "en": "New cadets start with red epaulettes: Initial Training, days 1–30.",
+        "es": "Los cadetes nuevos empiezan con hombreras rojas: Initial Training, días 1 a 30."
+      },
+      "noteSrc": "Beacon Notes"
+    },
+    {
+      "id": "week1",
+      "icon": "calendar-event",
+      "title": {
+        "en": "First week",
+        "es": "Primera semana"
+      },
+      "when": {
+        "en": "August 21–26 · orientation, then classes start",
+        "es": "21 al 26 de agosto · orientación y luego empiezan las clases"
+      },
+      "items": [
+        {
+          "id": "training",
+          "text": {
+            "en": "Orientation training (Aug 21–24): proper wear of uniform, room inspection standard, customs and courtesies, close order drill, the honor code, some PT and team building.",
+            "es": "Entrenamiento de orientación (21 al 24 de agosto): uso correcto del uniforme, estándar de inspección del cuarto, customs and courtesies, close order drill, el honor code, algo de PT y team building."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "beacon-learn",
+          "text": {
+            "en": "Learn as much of Beacon Notes as you can — it is much of what is expected of new cadets on Aug 21–24.",
+            "es": "Aprende lo más que puedas de Beacon Notes: es gran parte de lo que se espera de los nuevos del 21 al 24 de agosto."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#beacon",
+            "en": "Flashcards and quizzes",
+            "es": "Tarjetas y quizzes"
+          }
+        },
+        {
+          "id": "reach",
+          "text": {
+            "en": "Learn REACH: sign up for activities and check in and out of buildings. A member of Resident Life will help you.",
+            "es": "Aprende a usar REACH: inscribirte en actividades y registrar entradas y salidas de los edificios. Alguien de Resident Life te ayuda."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "laptop-reg",
+          "text": {
+            "en": "Register your laptop with the IT Department — only registered devices get network access.",
+            "es": "Registra tu laptop con el departamento de IT: solo los equipos registrados tienen acceso a la red."
+          },
+          "src": "Student Handbook"
+        },
+        {
+          "id": "aug25",
+          "text": {
+            "en": "Tuesday, Aug 25: 8:15 AM Opening Ceremony (outdoors) · 10:00 AM all-student orientation (Dining Hall) · 11:30 AM community picnic (Mouso) · 1:00 PM Residence Life meetings, then activities and sports.",
+            "es": "Martes 25 de agosto: 8:15 AM Opening Ceremony (al aire libre) · 10:00 AM orientación para todos (Dining Hall) · 11:30 AM picnic (Mouso) · 1:00 PM reuniones de Residence Life, luego actividades y deportes."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "aug26",
+          "text": {
+            "en": "Wednesday, Aug 26: first day of school — B-Schedule, Chapel, Academy Time.",
+            "es": "Miércoles 26 de agosto: primer día de clases — B-Schedule, Chapel, Academy Time."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#schedule",
+            "en": "Daily schedule",
+            "es": "Horario diario"
+          }
+        },
+        {
+          "id": "tour",
+          "text": {
+            "en": "Take the campus tour and learn where each building is.",
+            "es": "Haz el recorrido del campus y aprende dónde está cada edificio."
+          },
+          "src": "Arrival Guide",
+          "link": {
+            "href": "#map",
+            "en": "Campus map",
+            "es": "Mapa del campus"
+          }
+        },
+        {
+          "id": "reveille",
+          "text": {
+            "en": "Read the Reveille email every Friday — it announces next week's uniform.",
+            "es": "Lee el correo Reveille cada viernes: ahí sale el uniforme de la siguiente semana."
+          },
+          "src": "Arrival Guide · Student Handbook"
+        }
+      ]
+    },
+    {
+      "id": "month1",
+      "icon": "school",
+      "title": {
+        "en": "First month",
+        "es": "Primer mes"
+      },
+      "when": {
+        "en": "Late August to October",
+        "es": "De finales de agosto a octubre"
+      },
+      "items": [
+        {
+          "id": "phases",
+          "text": {
+            "en": "Know your epaulettes for the first 90 days: red = Initial Training (days 1–30), blue = Testing Phase (31–60), black = Provision A L Private (61–90).",
+            "es": "Conoce tus hombreras de los primeros 90 días: roja = Initial Training (días 1–30), azul = Testing Phase (31–60), negra = Provision A L Private (61–90)."
+          },
+          "src": "Beacon Notes",
+          "link": {
+            "href": "#ranks",
+            "en": "Ranks & structure",
+            "es": "Rangos y estructura"
+          }
+        },
+        {
+          "id": "study",
+          "text": {
+            "en": "Be on time for study hours, Monday to Thursday evenings — quiet, no phone calls, gaming or showers.",
+            "es": "Llega a tiempo a las horas de estudio, de lunes a jueves en la noche: silencio, sin llamadas, videojuegos ni regaderazos."
+          },
+          "src": "Student Handbook",
+          "mixed": "study-hours"
+        },
+        {
+          "id": "sports",
+          "text": {
+            "en": "Join a sport, club or activity — you must take part in at least two sports during the school year.",
+            "es": "Entra a un deporte, club o actividad: debes participar en al menos dos deportes durante el año."
+          },
+          "src": "Student Handbook"
+        },
+        {
+          "id": "veracross",
+          "text": {
+            "en": "Check your grades in Veracross — they are updated weekly.",
+            "es": "Revisa tus calificaciones en Veracross: se actualizan cada semana."
+          },
+          "src": "Student Handbook"
+        },
+        {
+          "id": "demerits",
+          "text": {
+            "en": "Know the demerit system: 15 demerits in one semester means a Student Review Board (SRB).",
+            "es": "Conoce el sistema de deméritos: con 15 deméritos en un semestre vas a un Student Review Board (SRB)."
+          },
+          "src": "Student Handbook",
+          "link": {
+            "href": "#rules",
+            "en": "Rules",
+            "es": "Reglas"
+          }
+        },
+        {
+          "id": "laborday",
+          "text": {
+            "en": "Monday, Sept 7 (Labor Day): half day of classes, cook-out on Guard Path at 12:15 PM, club sign-up at 2:00 PM.",
+            "es": "Lunes 7 de septiembre (Labor Day): medio día de clases, cook-out en Guard Path a las 12:15 PM, inscripción a clubs a las 2:00 PM."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "families",
+          "text": {
+            "en": "Fall Families Weekend: October 2–5. Watch Reveille for the schedule.",
+            "es": "Fall Families Weekend: 2 al 5 de octubre. El horario sale en el Reveille."
+          },
+          "src": "Arrival Guide"
+        },
+        {
+          "id": "help",
+          "text": {
+            "en": "Homesick or struggling? Counseling, peer mentoring and faculty support are available. Your TAC is a good first stop.",
+            "es": "¿Extrañas tu casa o te está costando? Hay consejería, mentores entre compañeros y apoyo de los maestros. Tu TAC es un buen primer paso."
+          },
+          "src": "Arrival Guide"
+        }
+      ]
+    }
+  ],
+  "midyear": {
+    "title": {
+      "en": "Arriving mid-year?",
+      "es": "¿Llegas a mitad de año?"
+    },
+    "items": [
+      {
+        "text": {
+          "en": "The \"Before you arrive\" and \"First week\" checklists still help you: medication forms, supply list, laptop registration and REACH.",
+          "es": "Los checklists de \"Antes de llegar\" y \"Primera semana\" también te sirven: formularios de medicinas, lista de útiles, registro de la laptop y REACH."
+        },
+        "src": null
+      },
+      {
+        "text": {
+          "en": "Ask your mentor to show you the campus buildings — the tour is given at the beginning of the year.",
+          "es": "Pide a tu mentor que te enseñe los edificios del campus: el recorrido se da al inicio del año."
+        },
+        "src": "Arrival Guide"
+      },
+      {
+        "text": {
+          "en": "New cadets receive the printed Beacon Notes pamphlet.",
+          "es": "Los cadetes nuevos reciben el folleto impreso de Beacon Notes."
+        },
+        "src": "Arrival Guide"
+      },
+      {
+        "text": {
+          "en": "Not sure about something? Ask your TAC — for example, the current study hours and which first-90-days phase you are in.",
+          "es": "¿Tienes dudas? Pregúntale a tu TAC; por ejemplo, el horario actual de estudio y en qué fase de tus primeros 90 días estás."
+        },
+        "src": null
+      },
+      {
+        "text": {
+          "en": "The email rfos@stjohnsnorthwestern.org reaches all of the TACs.",
+          "es": "El correo rfos@stjohnsnorthwestern.org le llega a todos los TAC."
+        },
+        "src": "Arrival Guide"
+      }
+    ]
+  }
+}

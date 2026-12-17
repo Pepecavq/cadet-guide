@@ -1,0 +1,15 @@
+[
+  { "id": "home",       "icon": "home",                 "theme": "home",       "bottomBar": true },
+  { "id": "new",        "icon": "user-plus",            "theme": "new",        "bottomBar": false },
+  { "id": "essentials", "icon": "info-square-rounded",  "theme": "essentials", "bottomBar": true },
+  { "id": "schedule",   "icon": "clock-hour-4",         "theme": "schedule",   "bottomBar": true },
+  { "id": "planner",    "icon": "calendar-stats",       "theme": "planner",    "bottomBar": false },
+  { "id": "rules",      "icon": "gavel",                "theme": "rules",      "bottomBar": false },
+  { "id": "uniforms",   "icon": "shirt",                "theme": "uniforms",   "bottomBar": false },
+  { "id": "ranks",      "icon": "military-rank",        "theme": "ranks",      "bottomBar": false },
+  { "id": "map",        "icon": "map-2",                "theme": "map",        "bottomBar": false },
+  { "id": "dates",      "icon": "calendar-event",       "theme": "dates",      "bottomBar": false },
+  { "id": "travel",     "icon": "plane",                "theme": "travel",     "bottomBar": false },
+  { "id": "packing",    "icon": "backpack",             "theme": "packing",    "bottomBar": true },
+  { "id": "beacon",     "icon": "building-lighthouse",  "theme": "beacon",     "bottomBar": true }
+]

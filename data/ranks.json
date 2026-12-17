@@ -1,0 +1,510 @@
+{
+ "phases": [
+  {
+   "id": "emerging",
+   "name": "Emerging Leader",
+   "range": "Red Board – Private First Class"
+  },
+  {
+   "id": "developing",
+   "name": "Developing Leader",
+   "range": "Corporal – Staff Sergeant"
+  },
+  {
+   "id": "supervising",
+   "name": "Supervising Leader",
+   "range": "Sergeant First Class – Command Sergeant Major"
+  },
+  {
+   "id": "managing",
+   "name": "Managing Leader",
+   "range": "2nd Lieutenant – Colonel"
+  }
+ ],
+ "officers": [
+  {
+   "id": "col",
+   "name": "Cadet Colonel",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "diamond",
+    "n": 3
+   },
+   "look": {
+    "en": "Black shoulder board with three diamonds.",
+    "es": "Hombrera negra con tres diamantes."
+   }
+  },
+  {
+   "id": "ltc",
+   "name": "Cadet Lieutenant Colonel",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "diamond",
+    "n": 2
+   },
+   "look": {
+    "en": "Black shoulder board with two diamonds.",
+    "es": "Hombrera negra con dos diamantes."
+   }
+  },
+  {
+   "id": "maj",
+   "name": "Cadet Major",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "diamond",
+    "n": 1
+   },
+   "look": {
+    "en": "Black shoulder board with one diamond.",
+    "es": "Hombrera negra con un diamante."
+   }
+  },
+  {
+   "id": "cpt",
+   "name": "Cadet Captain",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "circle",
+    "n": 3
+   },
+   "look": {
+    "en": "Black shoulder board with three circles.",
+    "es": "Hombrera negra con tres círculos."
+   }
+  },
+  {
+   "id": "1lt",
+   "name": "Cadet First Lieutenant",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "circle",
+    "n": 2
+   },
+   "look": {
+    "en": "Black shoulder board with two circles.",
+    "es": "Hombrera negra con dos círculos."
+   }
+  },
+  {
+   "id": "2lt",
+   "name": "Cadet Second Lieutenant",
+   "phase": "managing",
+   "art": {
+    "type": "officer",
+    "shape": "circle",
+    "n": 1
+   },
+   "look": {
+    "en": "Black shoulder board with one circle.",
+    "es": "Hombrera negra con un círculo."
+   }
+  }
+ ],
+ "enlisted": [
+  {
+   "id": "csm",
+   "name": "Cadet Command Sergeant Major",
+   "phase": "supervising",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 3,
+    "center": "emblem"
+   },
+   "look": {
+    "en": "Three chevrons with an emblem in the center, and three bars below.",
+    "es": "Tres chevrones con un emblema al centro, y tres barras abajo."
+   }
+  },
+  {
+   "id": "sgm",
+   "name": "Cadet Sergeant Major",
+   "phase": "supervising",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 3,
+    "center": "star"
+   },
+   "look": {
+    "en": "Three chevrons with a star in the center, and three bars below.",
+    "es": "Tres chevrones con una estrella al centro, y tres barras abajo."
+   }
+  },
+  {
+   "id": "1sg",
+   "name": "Cadet First Sergeant",
+   "phase": "supervising",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 3,
+    "center": "diamond"
+   },
+   "look": {
+    "en": "Three chevrons with a diamond in the center, and three bars below.",
+    "es": "Tres chevrones con un rombo al centro, y tres barras abajo."
+   }
+  },
+  {
+   "id": "msg",
+   "name": "Cadet Master Sergeant",
+   "phase": "supervising",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 3,
+    "center": null
+   },
+   "look": {
+    "en": "Three chevrons, and three bars below.",
+    "es": "Tres chevrones, y tres barras abajo."
+   }
+  },
+  {
+   "id": "sfc",
+   "name": "Cadet Sergeant First Class",
+   "phase": "supervising",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 2,
+    "center": null
+   },
+   "look": {
+    "en": "Three chevrons, and two bars below.",
+    "es": "Tres chevrones, y dos barras abajo."
+   }
+  },
+  {
+   "id": "ssg",
+   "name": "Cadet Staff Sergeant",
+   "phase": "developing",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 1,
+    "center": null
+   },
+   "look": {
+    "en": "Three chevrons, and one bar below.",
+    "es": "Tres chevrones, y una barra abajo."
+   }
+  },
+  {
+   "id": "sgt",
+   "name": "Cadet Sergeant",
+   "phase": "developing",
+   "art": {
+    "type": "enlisted",
+    "chev": 3,
+    "bars": 0,
+    "center": null
+   },
+   "look": {
+    "en": "Three chevrons.",
+    "es": "Tres chevrones."
+   }
+  },
+  {
+   "id": "cpl",
+   "name": "Cadet Corporal",
+   "phase": "developing",
+   "art": {
+    "type": "enlisted",
+    "chev": 2,
+    "bars": 0,
+    "center": null
+   },
+   "look": {
+    "en": "Two chevrons.",
+    "es": "Dos chevrones."
+   }
+  },
+  {
+   "id": "pfc",
+   "name": "Cadet Private First Class",
+   "phase": "emerging",
+   "art": {
+    "type": "enlisted",
+    "chev": 1,
+    "bars": 1,
+    "center": null
+   },
+   "look": {
+    "en": "One chevron, and one bar below.",
+    "es": "Un chevrón, y una barra abajo."
+   }
+  },
+  {
+   "id": "pvt",
+   "name": "Cadet Private",
+   "phase": "emerging",
+   "art": {
+    "type": "enlisted",
+    "chev": 1,
+    "bars": 0,
+    "center": null
+   },
+   "look": {
+    "en": "One chevron.",
+    "es": "Un chevrón."
+   }
+  }
+ ],
+ "boards": [
+  {
+   "id": "red",
+   "name": "Initial Training",
+   "days": "1–30",
+   "phase": "emerging",
+   "art": {
+    "type": "board",
+    "color": "#e0201b"
+   },
+   "look": {
+    "en": "Plain red board — days 1–30.",
+    "es": "Hombrera roja lisa: días 1 a 30."
+   }
+  },
+  {
+   "id": "blue",
+   "name": "Testing Phase",
+   "days": "31–60",
+   "phase": "emerging",
+   "art": {
+    "type": "board",
+    "color": "#8db3e2"
+   },
+   "look": {
+    "en": "Plain light-blue board — days 31–60.",
+    "es": "Hombrera azul claro lisa: días 31 a 60."
+   }
+  },
+  {
+   "id": "black",
+   "name": "Provision A L Private",
+   "days": "61–90",
+   "phase": "emerging",
+   "art": {
+    "type": "board",
+    "color": "#111111"
+   },
+   "look": {
+    "en": "Plain black board — days 61–90.",
+    "es": "Hombrera negra lisa: días 61 a 90."
+   }
+  }
+ ],
+ "roles": {
+  "1capt": {
+   "abbr": "1CAPT",
+   "name": "First Captain",
+   "duty": {
+    "en": "Responsible for the entire Battalion and Corps of Cadets; top-ranking cadet; responsible for all the Corps does or fails to do.",
+    "es": "Responsable de todo el Batallón y el Corps of Cadets; el cadete de mayor rango; responde por todo lo que el Corps hace o deja de hacer."
+   }
+  },
+  "xo": {
+   "abbr": "XO",
+   "name": "Executive Officer",
+   "duty": {
+    "en": "Chief of Staff and second in command of the Corps; supervises and coordinates the Battalion Staff.",
+    "es": "Jefe de Estado Mayor y segundo al mando del Corps; supervisa y coordina al Battalion Staff."
+   }
+  },
+  "csm": {
+   "abbr": "CSM",
+   "name": "Command Sergeant Major",
+   "duty": {
+    "en": "Overall responsible for the good order and discipline of the Corps; responsible for the training and proficiency of every NCO; the 1CAPT's \"right hand\" — finds friction in operations and fixes problems.",
+    "es": "Responsable general del orden y la disciplina del Corps y del entrenamiento de cada NCO; la \"mano derecha\" del 1CAPT: detecta fricciones en las operaciones y resuelve problemas."
+   }
+  },
+  "s1": {
+   "abbr": "S1",
+   "name": "S-1",
+   "duty": {
+    "en": "Administrative and Personnel Officer; facilitates the manning structure of the battalion; facilitates JUMS in accordance with JROTC record demands.",
+    "es": "Oficial de Administración y Personal; organiza la estructura de puestos del batallón y maneja JUMS según los registros que pide JROTC."
+   }
+  },
+  "s2": {
+   "abbr": "S2",
+   "name": "S-2",
+   "duty": {
+    "en": "Cadet Recruitment Team Officer in Charge; often narrates ceremonies; provides information that supports all operations (like weather updates).",
+    "es": "Oficial a cargo del equipo de reclutamiento de cadetes; a menudo narra las ceremonias; da información para todas las operaciones (como el clima)."
+   }
+  },
+  "s3": {
+   "abbr": "S3",
+   "name": "S-3",
+   "duty": {
+    "en": "Operations Officer; third in command of the Corps; develops the concept of operations for almost all operations; develops and manages training schedules.",
+    "es": "Oficial de Operaciones; tercero al mando del Corps; diseña el plan de casi todas las operaciones y maneja los calendarios de entrenamiento."
+   }
+  },
+  "s4": {
+   "abbr": "S4",
+   "name": "S-4",
+   "duty": {
+    "en": "Logistics and Sustainment Officer; works with the S3 so every operation has the supplies and equipment it needs.",
+    "es": "Oficial de Logística; trabaja con el S3 para que cada operación tenga los materiales y el equipo que necesita."
+   }
+  },
+  "s5": {
+   "abbr": "S5",
+   "name": "S-5",
+   "duty": {
+    "en": "Academics Officer; works with TACs and the Dean of Academics on systems that promote academic achievement in the Corps.",
+    "es": "Oficial Académico; trabaja con los TAC y el Dean of Academics en sistemas que impulsan el rendimiento académico del Corps."
+   }
+  },
+  "opssgm": {
+   "abbr": "OPS SGM",
+   "name": "Operations Sergeant Major (OSM)",
+   "duty": {
+    "en": "Works for the S3 but also supports operations as the CSM sees fit; may be detailed out for special project planning and execution.",
+    "es": "Trabaja para el S3, pero también apoya las operaciones como decida el CSM; puede encargarse de planear y ejecutar proyectos especiales."
+   }
+  },
+  "colorsgt": {
+   "abbr": "Color SGT",
+   "name": "Color Sergeant (CSGT)",
+   "duty": {
+    "en": "Responsible for the Battalion Color Guard.",
+    "es": "Responsable de la Color Guard del Batallón."
+   }
+  },
+  "cocdr": {
+   "abbr": "CO CDR",
+   "name": "Company Commander",
+   "duty": {
+    "en": "Responsible for their company and all it does or fails to do.",
+    "es": "Responsable de su compañía y de todo lo que hace o deja de hacer."
+   }
+  },
+  "1sg": {
+   "abbr": "1SG",
+   "name": "First Sergeant",
+   "duty": {
+    "en": "Overall responsible for the good order and discipline of the company; responsible for the training and proficiency of every NCO in it; the Company Commander's \"right hand.\"",
+    "es": "Responsable general del orden y la disciplina de la compañía y del entrenamiento de cada NCO; la \"mano derecha\" del Company Commander."
+   }
+  },
+  "opsnco": {
+   "abbr": "OPS NCO",
+   "name": "Company Operations NCO",
+   "duty": {
+    "en": "Handles administrative and planning requirements as delegated by the Company Commander and 1SG.",
+    "es": "Se encarga de lo administrativo y la planeación que le deleguen el Company Commander y el 1SG."
+   }
+  },
+  "acdnco": {
+   "abbr": "ACD NCO",
+   "name": "Company Academic NCO",
+   "duty": {
+    "en": "Coordinates with the S5 to carry out battalion guidance that promotes academic excellence in the company.",
+    "es": "Coordina con el S5 para aplicar en la compañía las indicaciones del batallón sobre excelencia académica."
+   }
+  },
+  "pl": {
+   "abbr": "PL",
+   "name": "Platoon Leader",
+   "duty": {
+    "en": "Responsible for their platoon and all it does or fails to do.",
+    "es": "Responsable de su pelotón y de todo lo que hace o deja de hacer."
+   }
+  },
+  "psg": {
+   "abbr": "1PSG",
+   "name": "Platoon Sergeant",
+   "duty": {
+    "en": "Overall responsible for the good order and discipline of the platoon; responsible for the training and proficiency of every member; supervises squad leaders.",
+    "es": "Responsable general del orden y la disciplina del pelotón y del entrenamiento de cada miembro; supervisa a los squad leaders."
+   }
+  },
+  "sl": {
+   "abbr": "SL",
+   "name": "Squad Leader",
+   "duty": {
+    "en": "Overall responsible for all their squad does or fails to do; leads from the front and by example; knows their cadets well and motivates them to succeed. The most impactful leadership role in the Corps.",
+    "es": "Responsable de todo lo que su escuadra hace o deja de hacer; dirige desde el frente y con el ejemplo; conoce bien a sus cadetes y los motiva. El puesto de liderazgo con más impacto en el Corps."
+   }
+  }
+ },
+ "cups": [
+  {
+   "name": "Ivanhoe Cup",
+   "text": {
+    "en": "Highest total points from all drill competition events, from the individual level up through the company level.",
+    "es": "Más puntos en todas las competencias de drill, desde el nivel individual hasta el de compañía."
+   },
+   "id": "drill"
+  },
+  {
+   "name": "Melcher/Elton Combs N1925 Cup",
+   "text": {
+    "en": "Highest overall points for uniform and room inspections.",
+    "es": "Más puntos en inspecciones de uniforme y cuarto."
+   },
+   "id": "inspect"
+  },
+  {
+   "name": "John W. Kirsch S1945 Cup",
+   "text": {
+    "en": "Highest overall scores on the Presidential Physical Fitness Test.",
+    "es": "Mejores resultados en el Presidential Physical Fitness Test."
+   },
+   "id": "fitness"
+  },
+  {
+   "name": "Maj. Edison B. Lerch S1919 Cup",
+   "text": {
+    "en": "Best overall parade lines, based on daily march-in standings and all parades of the school year.",
+    "es": "Mejores líneas de desfile, según el march-in diario y todos los desfiles del año."
+   },
+   "id": "parade"
+  },
+  {
+   "name": "Charles T. Smythe/Harlan P. Davidson Cup",
+   "text": {
+    "en": "Highest company composite GPA, most NHS members, highest average ACT/SAT scores.",
+    "es": "Mejor GPA combinado de la compañía, más miembros de NHS y mejor promedio de ACT/SAT."
+   },
+   "id": "academic"
+  },
+  {
+   "name": "Edgar A. Schroeder S1910/Roger E. Stangeland S1947 Cup",
+   "text": {
+    "en": "Best overall record of success; the biggest criteria are behavior and academics.",
+    "es": "Mejor récord general; lo que más cuenta es la conducta y lo académico."
+   },
+   "id": "overall"
+  }
+ ],
+ "individual": {
+  "sjna": [
+   "Cadet of the Month",
+   "Leader of the Month",
+   "Best NCO",
+   "Best Set-Up challenge",
+   "Best Drilled New/Returning Cadet"
+  ],
+  "jrotc": [
+   "Adventure/Raider Team Member",
+   "Community Service",
+   "JROTC Orienteering",
+   "Color/Honor Guard Member",
+   "Rifle Team Member"
+  ]
+ }
+}

@@ -1,0 +1,2693 @@
+{
+ "src": "2026-2027 Academic Guide",
+ "areas": {
+  "english": {
+   "en": "English",
+   "es": "Inglés"
+  },
+  "esl": {
+   "en": "ESL",
+   "es": "ESL"
+  },
+  "math": {
+   "en": "Mathematics",
+   "es": "Matemáticas"
+  },
+  "social": {
+   "en": "Social Studies",
+   "es": "Ciencias Sociales"
+  },
+  "science": {
+   "en": "Science",
+   "es": "Ciencias"
+  },
+  "tech": {
+   "en": "Technology & Engineering",
+   "es": "Tecnología e Ingeniería"
+  },
+  "lang": {
+   "en": "World Languages",
+   "es": "Idiomas"
+  },
+  "arts": {
+   "en": "Fine Arts",
+   "es": "Arte"
+  },
+  "pe": {
+   "en": "Physical Education",
+   "es": "Educación Física"
+  },
+  "business": {
+   "en": "Business",
+   "es": "Negocios"
+  },
+  "elective": {
+   "en": "General Electives",
+   "es": "Optativas generales"
+  },
+  "jrotc": {
+   "en": "JROTC",
+   "es": "JROTC"
+  }
+ },
+ "fees": {
+  "ap": {
+   "en": "AP exam fee (the AP exam at the end of semester 2 is required)",
+   "es": "Cuota del examen AP (el examen AP al final del semestre 2 es obligatorio)"
+  },
+  "college": {
+   "en": "University tuition fee for the college credit (families can decline the college credit in writing before the course starts)",
+   "es": "Cuota universitaria por el crédito college (la familia puede rechazar el crédito college por escrito antes de que empiece)"
+  },
+  "flight": {
+   "en": "Additional fees",
+   "es": "Costos adicionales"
+  },
+  "drone": {
+   "en": "Additional fees for the course and the FAA exam",
+   "es": "Costos adicionales del curso y del examen FAA"
+  },
+  "arts": {
+   "en": "Uniform and instrument rental fees probable",
+   "es": "Probable costo de uniforme y renta de instrumento"
+  },
+  "emt": {
+   "en": "Additional fees",
+   "es": "Costos adicionales"
+  }
+ },
+ "courses": [
+  {
+   "id": "eng9",
+   "n": "English 9",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "d": {
+    "en": "Grammar, sentence, paragraph and essay structure, plus vocabulary and reading comprehension. Focuses on writing mechanics and an introduction to literature.",
+    "es": "Gramática, estructura de oraciones, párrafos y ensayos, más vocabulario y comprensión de lectura. Se enfoca en la mecánica de la escritura y en una introducción a la literatura."
+   }
+  },
+  {
+   "id": "eng9h",
+   "n": "English 9 Honors",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "lv": "h",
+   "hon": true,
+   "min": {
+    "en": "Maintain a 3.0 course GPA",
+    "es": "Mantener GPA de 3.0 en la materia"
+   },
+   "d": {
+    "en": "For students who already do well in vocabulary, reading and writing: you read, analyze and write at a faster pace. Poetry, short stories, novels and drama (including a Shakespeare play), with thesis essays and college-level vocabulary.",
+    "es": "Para quien ya destaca en vocabulario, lectura y escritura: se lee, analiza y escribe a ritmo acelerado. Poesía, cuentos, novelas y teatro (incluye una obra de Shakespeare), con ensayos de tesis y vocabulario para la universidad."
+   }
+  },
+  {
+   "id": "eng10",
+   "n": "English 10",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10
+   ],
+   "d": {
+    "en": "Builds reading, writing and speaking: narrative, descriptive, persuasive, compare-and-contrast and expository essays. Short stories, a Shakespeare play, poetry, at least two novels, and an MLA research paper with a 7–10 minute oral presentation.",
+    "es": "Desarrolla lectura, escritura y presentaciones orales: ensayos narrativos, descriptivos, persuasivos, de comparación y expositivos. Cuentos, una obra de Shakespeare, poesía, al menos dos novelas y un trabajo de investigación en formato MLA con presentación oral de 7–10 minutos."
+   }
+  },
+  {
+   "id": "apsem",
+   "n": "AP Seminar",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10,
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "min": {
+    "en": "Maintain a 3.0 course GPA",
+    "es": "Mantener GPA de 3.0 en la materia"
+   },
+   "notes": [
+    {
+     "en": "English 10 Honors equivalent. Juniors and seniors can take it as an elective (AP Capstone).",
+     "es": "Equivale a English 10 Honors. Juniors y seniors la pueden llevar como optativa (AP Capstone)."
+    }
+   ],
+   "d": {
+    "en": "First course of AP Capstone (counts as English 10 Honors). You look at academic and real-world issues from several perspectives, research, write evidence-based essays and give solo and team presentations.",
+    "es": "Curso base de AP Capstone (equivale a English 10 Honors). Analizas temas académicos y del mundo real desde varias perspectivas, investigas, escribes ensayos con evidencia y haces presentaciones solo y en equipo."
+   }
+  },
+  {
+   "id": "eng11",
+   "n": "English 11",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11
+   ],
+   "d": {
+    "en": "Literature and informational texts about American identity: short stories, essays and novels in their historical context. Expository and analytical essays, grammar and on-the-spot writing.",
+    "es": "Literatura y textos informativos sobre la identidad estadounidense: cuentos, ensayos y novelas en su contexto histórico. Ensayos expositivos y analíticos, gramática y escritura sin preparación."
+   }
+  },
+  {
+   "id": "aplang",
+   "n": "AP Language & Composition",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "English 9 and 10 · instructor approval",
+    "es": "English 9 y 10 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "eng10",
+     "apsem"
+    ]
+   ],
+   "min": {
+    "en": "Min. 3.0 cumulative GPA",
+    "es": "GPA acumulado mínimo 3.0"
+   },
+   "d": {
+    "en": "Evidence-based analytical and argumentative writing, and rhetorical analysis of nonfiction (including images). You research, combine and cite sources. The AP exam at the end of semester 2 is required and has its own fee.",
+    "es": "Escritura analítica y argumentativa basada en evidencia, y análisis retórico de textos de no ficción (incluidas imágenes). Investigas, sintetizas y citas fuentes. Examen AP obligatorio al final del semestre 2, con costo aparte."
+   }
+  },
+  {
+   "id": "eng12",
+   "n": "English 12",
+   "a": "english",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    12
+   ],
+   "d": {
+    "en": "Reading, writing, speaking and listening with a focus on world and modern literature, and on how local issues connect to the world. Prepares you for the Senior Speech with public-speaking lessons.",
+    "es": "Lectura, escritura, expresión oral y escucha con enfoque en literatura mundial y moderna, y en cómo los temas locales tienen impacto internacional. Prepara el Senior Speech con lecciones de hablar en público."
+   }
+  },
+  {
+   "id": "ccomm",
+   "n": "College Communication",
+   "a": "english",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "English 9 and 10 · instructor approval",
+    "es": "English 9 y 10 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "eng10",
+     "apsem"
+    ]
+   ],
+   "min": {
+    "en": "Min. 3.0 cumulative GPA",
+    "es": "GPA acumulado mínimo 3.0"
+   },
+   "d": {
+    "en": "College class on human communication and personal branding: informative speaking, critical listening, persuasive messages, interpersonal and digital communication. Earns 0.5 high school credit and 3.0 college credits (with a fee).",
+    "es": "Clase universitaria de comunicación humana y marca personal: discurso informativo, escucha crítica, mensajes persuasivos, comunicación interpersonal y digital. Da 0.5 crédito de high school y 3.0 créditos universitarios (con costo)."
+   }
+  },
+  {
+   "id": "ccomp",
+   "n": "College Composition",
+   "a": "english",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "English 9 and 10 · instructor approval",
+    "es": "English 9 y 10 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "eng10",
+     "apsem"
+    ]
+   ],
+   "min": {
+    "en": "Min. 3.0 cumulative GPA",
+    "es": "GPA acumulado mínimo 3.0"
+   },
+   "d": {
+    "en": "College writing class: writing as a process (plan, draft, revise, edit). Reflective essay, compare-and-contrast, research paper, rhetorical analysis and a persuasive speech. Earns 0.5 high school credit and 3.0 college credits (with a fee).",
+    "es": "Clase universitaria de redacción: escribir como proceso (idear, borrador, revisar, editar). Ensayo reflexivo, de comparación, trabajo de investigación, análisis retórico y discurso persuasivo. Da 0.5 crédito de high school y 3.0 universitarios (con costo)."
+   }
+  },
+  {
+   "id": "eslb1",
+   "n": "ESL Beginning Literacy 1",
+   "a": "esl",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "notes": [
+    {
+     "en": "For new international students who don't meet the English proficiency minimum (placement by the academic department).",
+     "es": "Para estudiantes internacionales nuevos que no alcanzan el mínimo de inglés (lo decide el departamento académico)."
+    },
+    {
+     "en": "The guide doesn't say if ESL counts toward the English requirement.",
+     "es": "La guía no dice si ESL cuenta para el requisito de inglés."
+    }
+   ],
+   "d": {
+    "en": "English literacy for new international students at the beginning levels (WIDA levels 1–2) who may be just starting to read and write in English.",
+    "es": "Alfabetización en inglés para estudiantes internacionales nuevos en nivel inicial (WIDA niveles 1–2) que pueden estar empezando a leer y escribir en inglés."
+   }
+  },
+  {
+   "id": "eslb2",
+   "n": "ESL Beginning Literacy 2",
+   "a": "esl",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "notes": [
+    {
+     "en": "For new international students who don't meet the English proficiency minimum (placement by the academic department).",
+     "es": "Para estudiantes internacionales nuevos que no alcanzan el mínimo de inglés (lo decide el departamento académico)."
+    },
+    {
+     "en": "The guide doesn't say if ESL counts toward the English requirement.",
+     "es": "La guía no dice si ESL cuenta para el requisito de inglés."
+    }
+   ],
+   "d": {
+    "en": "Continues ESL Beginning Literacy: English literacy for international students at the beginning levels (WIDA levels 1–2).",
+    "es": "Continuación de ESL Beginning Literacy: alfabetización en inglés para estudiantes internacionales en nivel inicial (WIDA niveles 1–2)."
+   }
+  },
+  {
+   "id": "esli1",
+   "n": "ESL Intermediate Literacy 1",
+   "a": "esl",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "notes": [
+    {
+     "en": "For new international students who don't meet the English proficiency minimum (placement by the academic department).",
+     "es": "Para estudiantes internacionales nuevos que no alcanzan el mínimo de inglés (lo decide el departamento académico)."
+    },
+    {
+     "en": "The guide doesn't say if ESL counts toward the English requirement.",
+     "es": "La guía no dice si ESL cuenta para el requisito de inglés."
+    }
+   ],
+   "d": {
+    "en": "English literacy for international students at the intermediate levels (WIDA levels 3–4) who already have a base in grammar, reading and writing.",
+    "es": "Alfabetización en inglés para estudiantes internacionales en nivel intermedio (WIDA niveles 3–4) que ya tienen bases de gramática, lectura y escritura."
+   }
+  },
+  {
+   "id": "esli2",
+   "n": "ESL Intermediate Literacy 2",
+   "a": "esl",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "notes": [
+    {
+     "en": "For new international students who don't meet the English proficiency minimum (placement by the academic department).",
+     "es": "Para estudiantes internacionales nuevos que no alcanzan el mínimo de inglés (lo decide el departamento académico)."
+    },
+    {
+     "en": "The guide doesn't say if ESL counts toward the English requirement.",
+     "es": "La guía no dice si ESL cuenta para el requisito de inglés."
+    }
+   ],
+   "d": {
+    "en": "Continues ESL Intermediate Literacy for international students at the intermediate levels (WIDA levels 3–4).",
+    "es": "Continuación de ESL Intermediate Literacy para estudiantes internacionales en nivel intermedio (WIDA niveles 3–4)."
+   }
+  },
+  {
+   "id": "foundalg",
+   "n": "Foundations of Algebra",
+   "a": "elective",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "pre": {
+    "en": "Teacher recommendation",
+    "es": "Recomendación del maestro"
+   },
+   "notes": [
+    {
+     "en": "Elective pass/fail credit each semester. Not in the department table, only in the descriptions.",
+     "es": "Crédito optativo aprobado/reprobado por semestre. No sale en la tabla del departamento, solo en las descripciones."
+    }
+   ],
+   "pf": true,
+   "d": {
+    "en": "For students not yet ready for Algebra 1 who need extra support: algebraic thinking, place value, computation, fractions, measurement and data. Earns a pass/fail elective credit each semester.",
+    "es": "Para quien todavía no está listo para Algebra 1 y necesita apoyo extra: pensamiento algebraico, valor posicional, cálculo, fracciones, medición y datos. Da crédito optativo de aprobado/reprobado por semestre."
+   }
+  },
+  {
+   "id": "alg1",
+   "n": "Algebra 1",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "d": {
+    "en": "First algebra course: expressions, inequalities, absolute value, word problems, functions, graphs, linear equations, systems, exponents, radicals, polynomials, factoring and an intro to quadratics. Uses a calculator.",
+    "es": "Primer curso de álgebra: expresiones, desigualdades, valor absoluto, problemas, funciones, gráficas, ecuaciones lineales, sistemas, exponentes, radicales, polinomios, factorización e introducción a cuadráticas. Se usa calculadora."
+   }
+  },
+  {
+   "id": "geo",
+   "n": "Geometry",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10
+   ],
+   "pre": {
+    "en": "Algebra 1",
+    "es": "Algebra 1"
+   },
+   "pids": [
+    [
+     "alg1"
+    ]
+   ],
+   "notes": [
+    {
+     "en": "In 9th grade only if you took Algebra 1 in 8th grade.",
+     "es": "En 9.º solo si llevaste Algebra 1 en 8.º."
+    }
+   ],
+   "d": {
+    "en": "Euclidean plane geometry with deductive reasoning and proofs, plus solid geometry, area, volume, surface area and basic trigonometry.",
+    "es": "Geometría euclidiana plana con razonamiento deductivo y demostraciones. También geometría sólida, área, volumen, superficie y bases de trigonometría."
+   }
+  },
+  {
+   "id": "geoh",
+   "n": "Geometry Honors",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10
+   ],
+   "lv": "h",
+   "hon": true,
+   "pre": {
+    "en": "Algebra 1 · instructor approval",
+    "es": "Algebra 1 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "alg1"
+    ]
+   ],
+   "min": {
+    "en": "B+ or better in Algebra 1",
+    "es": "B+ o más en Algebra 1"
+   },
+   "d": {
+    "en": "A harder alternative to Geometry for students with a B+ or better in Algebra 1 who like math: proofs, solid geometry, area, volume and trigonometry.",
+    "es": "Alternativa más retadora a Geometry para quien sacó B+ o más en Algebra 1 y le gustan las matemáticas: demostraciones, geometría sólida, área, volumen y trigonometría."
+   }
+  },
+  {
+   "id": "alg2",
+   "n": "Algebra 2",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Algebra 1",
+    "es": "Algebra 1"
+   },
+   "pids": [
+    [
+     "alg1"
+    ]
+   ],
+   "d": {
+    "en": "Second algebra course: linear functions and new ones (polynomial, rational, radical, exponential and logarithmic), with a strong focus on quadratics. Graphing, solving and modeling.",
+    "es": "Segundo curso de álgebra: funciones lineales y nuevas funciones (polinomiales, racionales, radicales, exponenciales y logarítmicas), con mucho énfasis en cuadráticas. Graficar, resolver y modelar."
+   }
+  },
+  {
+   "id": "alg2h",
+   "n": "Algebra 2 Honors",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10,
+    11,
+    12
+   ],
+   "lv": "h",
+   "hon": true,
+   "pre": {
+    "en": "Algebra 1 · instructor approval",
+    "es": "Algebra 1 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "alg1"
+    ]
+   ],
+   "min": {
+    "en": "B+ or better in Algebra 1",
+    "es": "B+ o más en Algebra 1"
+   },
+   "d": {
+    "en": "A deeper alternative to Algebra 2 for students with a B+ or better in Algebra 1, a strong interest in math and a solid base.",
+    "es": "Alternativa más profunda a Algebra 2 para quien sacó B+ o más en Algebra 1, con interés fuerte en matemáticas y buena base."
+   }
+  },
+  {
+   "id": "trig",
+   "n": "Trigonometry/Pre-Calculus",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Algebra 2",
+    "es": "Algebra 2"
+   },
+   "pids": [
+    [
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "Finishes the algebra/geometry sequence: functions in depth (exponential, logarithmic, polynomial, circular), graphing, sequences, probability, intro to calculus and analytic geometry.",
+    "es": "Cierra la secuencia de álgebra y geometría: estudio a fondo de funciones (exponenciales, logarítmicas, polinomiales, circulares), gráficas, sucesiones, probabilidad, introducción al cálculo y geometría analítica."
+   }
+  },
+  {
+   "id": "apprecalc",
+   "n": "AP Precalculus",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Algebra 2 · instructor approval",
+    "es": "Algebra 2 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "Prepares you for other college-level math and science: modeling and functions seen in several ways. A base for careers in math, physics, biology, health and more.",
+    "es": "Prepara para otras clases universitarias de matemáticas y ciencias: modelado y funciones vistas de varias formas. Es la base para carreras de matemáticas, física, biología, salud y más."
+   }
+  },
+  {
+   "id": "apcalc",
+   "n": "AP Calculus AB",
+   "a": "math",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Trig/Pre-Calc · instructor approval · placement test",
+    "es": "Trig/Pre-Calc · aprobación del instructor · examen de ubicación"
+   },
+   "pids": [
+    [
+     "trig",
+     "apprecalc"
+    ]
+   ],
+   "d": {
+    "en": "Calculus concepts, methods and applications (modeling change, approximation and limits, analyzing functions), using definitions and theorems to build arguments.",
+    "es": "Conceptos, métodos y aplicaciones del cálculo (modelar el cambio, aproximación y límites, análisis de funciones), usando definiciones y teoremas para construir argumentos."
+   }
+  },
+  {
+   "id": "cfinite",
+   "n": "College Finite Mathematics",
+   "a": "math",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Algebra 2 · instructor approval",
+    "es": "Algebra 2 · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "College math for everyday life: simple and compound interest, annuities, loan payoff schedules, matrices, systems of equations and more.",
+    "es": "Clase universitaria de matemáticas para la vida diaria: interés simple y compuesto, anualidades, amortización, matrices, sistemas de ecuaciones y más."
+   }
+  },
+  {
+   "id": "cstats",
+   "n": "College Statistics",
+   "a": "math",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Algebra 2, Geometry · instructor approval",
+    "es": "Algebra 2, Geometry · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "alg2",
+     "alg2h"
+    ],
+    [
+     "geo",
+     "geoh"
+    ]
+   ],
+   "d": {
+    "en": "A fourth year of math for students not taking trig/pre-calculus or calculus. Descriptive and inferential statistics: tables, graphs, averages and more. You can choose whether to take it for college credit.",
+    "es": "Cuarto año de matemáticas para quien no lleva trig/pre-cálculo ni cálculo. Estadística descriptiva e inferencial: tablas, gráficas, medidas de tendencia central y más. Puedes elegir si la tomas con crédito universitario."
+   }
+  },
+  {
+   "id": "worldhist",
+   "n": "World History",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "d": {
+    "en": "World history with a focus on Western civilization. Lectures, readings, a few films with worksheets and tests, and practice in essays and analysis.",
+    "es": "Historia mundial con enfoque en la civilización occidental. Clases, lecturas, algunas películas con hojas de trabajo y examen, y práctica de ensayos y análisis."
+   }
+  },
+  {
+   "id": "apworld",
+   "n": "AP World History: Modern",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "College-level world history from about 1200 CE to today: you analyze historical sources, make connections and build arguments about environment, culture, government, economics and more.",
+    "es": "Historia mundial nivel universitario desde c. 1200 d.C. hasta hoy: analizas fuentes históricas, haces conexiones y argumentos sobre medio ambiente, cultura, gobierno, economía y más."
+   }
+  },
+  {
+   "id": "ccg",
+   "n": "Comparative Cultures & Governments",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10
+   ],
+   "d": {
+    "en": "Today's global issues from several fields: world religions, cultures, governments, international relations and more.",
+    "es": "Temas globales actuales desde varias disciplinas: religiones del mundo, culturas, gobiernos, relaciones internacionales y más."
+   }
+  },
+  {
+   "id": "aphug",
+   "n": "AP Human Geography",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "How people have shaped, used and changed the Earth's surface, studied with spatial concepts and landscape analysis.",
+    "es": "Estudio sistemático de los patrones y procesos que han formado cómo los humanos entienden, usan y cambian la superficie de la Tierra, con conceptos espaciales y análisis del paisaje."
+   }
+  },
+  {
+   "id": "church1",
+   "n": "Church History: Ancient Christianity",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "History of the Christian Church with a focus on the early Church, the creeds, and the first thousand years of growth from Jerusalem into Asia, Africa and Europe.",
+    "es": "Historia de la Iglesia cristiana con énfasis en la Iglesia primitiva, los credos y los primeros mil años de expansión desde Jerusalén hacia Asia, África y Europa."
+   }
+  },
+  {
+   "id": "church2",
+   "n": "Church History: Medieval Ages",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "Christianity in medieval Europe, especially Britain: beliefs, practices and institutions, and the Church's role in politics, society, education and daily life.",
+    "es": "Historia del cristianismo en la Europa medieval, sobre todo en Gran Bretaña: creencias, prácticas e instituciones, y el papel de la Iglesia en la política, la sociedad, la educación y la vida diaria."
+   }
+  },
+  {
+   "id": "wciv1",
+   "n": "College Growth of Western Civ. to 1715",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "College class: how Western civilization developed from its origins to about 1715, with its political, social, cultural, intellectual and religious changes.",
+    "es": "Clase universitaria: desarrollo de la civilización occidental desde sus orígenes hasta cerca de 1715, con sus cambios políticos, sociales, culturales, intelectuales y religiosos."
+   }
+  },
+  {
+   "id": "wciv2",
+   "n": "College Growth of Western Civ. since 1715",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "College class: Western society, culture and politics from 1715 to today: the Enlightenment, the French Revolution, industrialization, nationalism and the conflicts of the 20th century.",
+    "es": "Clase universitaria: sociedad, cultura y política occidental desde 1715 hasta hoy: la Ilustración, la Revolución francesa, la industrialización, el nacionalismo y los conflictos del siglo XX."
+   }
+  },
+  {
+   "id": "his101",
+   "n": "College US History 101 (HIS 101: to 1865)",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "College class: US political, economic, social and intellectual history from European exploration and colonization to the Civil War, including the experiences of different groups.",
+    "es": "Clase universitaria: historia política, económica, social e intelectual de EE. UU. desde la exploración europea y la colonia hasta la Guerra Civil, integrando las experiencias de distintos grupos."
+   }
+  },
+  {
+   "id": "his102",
+   "n": "College US History 102 (HIS 102: since 1865)",
+   "a": "social",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "College class: US political, economic, social and intellectual history from the Civil War to today, including the experiences of different groups.",
+    "es": "Clase universitaria: historia política, económica, social e intelectual de EE. UU. desde la Guerra Civil hasta hoy, integrando las experiencias de distintos grupos."
+   }
+  },
+  {
+   "id": "ushist",
+   "n": "US History",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "notes": [
+    {
+     "en": "Required in junior year unless already completed and passed.",
+     "es": "Obligatoria en junior, salvo que ya la hayas aprobado."
+    }
+   ],
+   "d": {
+    "en": "Survey of US economic, social, political and military history from colonial times to the 1960s, with a focus on the Civil War, World War II and the Cold War.",
+    "es": "Panorama de la historia económica, social, política y militar de EE. UU. desde la época colonial hasta los años 60, con enfoque en la Guerra Civil, la Segunda Guerra Mundial y la Guerra Fría."
+   }
+  },
+  {
+   "id": "prelaw",
+   "n": "Introduction to Pre-Law Studies",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "d": {
+    "en": "Humanities within the social sciences: key legal cases, studies, public policy, philosophy, political science and criminal justice, and how decisions get made locally, nationally and globally.",
+    "es": "Humanidades dentro de las ciencias sociales: casos legales clave, estudios, políticas públicas, filosofía, ciencia política y justicia penal, y cómo se toman decisiones a nivel local, nacional y global."
+   }
+  },
+  {
+   "id": "appsych",
+   "n": "AP Psychology",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "The scientific study of behavior and mental processes: biological bases, thinking, development, learning, social psychology, personality and more.",
+    "es": "Estudio científico del comportamiento humano y los procesos mentales: bases biológicas, cognición, desarrollo, aprendizaje, psicología social, personalidad y más."
+   }
+  },
+  {
+   "id": "apaas",
+   "n": "AP African American Studies",
+   "a": "social",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "An interdisciplinary course on the many African American experiences, from early African kingdoms to today's challenges and achievements, working with varied sources.",
+    "es": "Curso interdisciplinario sobre la diversidad de las experiencias afroamericanas, desde los reinos africanos antiguos hasta los retos y logros de hoy, trabajando con fuentes variadas."
+   }
+  },
+  {
+   "id": "legacy",
+   "n": "Legacy & Leadership: SJNA and 20th Century History (Independent Study)",
+   "a": "social",
+   "cr": 0.5,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "notes": [
+    {
+     "en": "After-school independent study in the school archives: 0.25 credit each semester.",
+     "es": "Estudio independiente después de clases en el archivo de la escuela: 0.25 de crédito por semestre."
+    }
+   ],
+   "nop": true,
+   "d": {
+    "en": "After-school independent study: you research St. John's Northwestern history using the school archives (original documents, photos and objects).",
+    "es": "Estudio independiente después de clases: investigas la historia de St. John's Northwestern con los archivos de la escuela (documentos, fotos y objetos originales)."
+   }
+  },
+  {
+   "id": "bio",
+   "n": "Biology",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9
+   ],
+   "d": {
+    "en": "Three parts of life: basic processes (photosynthesis, cell respiration, protein synthesis), the cell (chromosomes, division, membrane, genetics) and a survey of organisms in the six kingdoms.",
+    "es": "Tres partes de la vida: procesos básicos (fotosíntesis, respiración celular, síntesis de proteínas), la célula (cromosomas, división, membrana, genética) y un repaso de los organismos de los 6 reinos."
+   }
+  },
+  {
+   "id": "bioh",
+   "n": "Biology Honors",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "lv": "h",
+   "hon": true,
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "min": {
+    "en": "Maintain a 3.0 course GPA",
+    "es": "Mantener GPA de 3.0 en la materia"
+   },
+   "notes": [
+    {
+     "en": "Advanced freshmen with teacher approval, or upperclassmen.",
+     "es": "Freshmen avanzados con aprobación del maestro, o grados superiores."
+    }
+   ],
+   "d": {
+    "en": "Covers Biology and adds cell and molecular biology, genetics, ecology, evolution, biodiversity and human physiology, with labs. Meets the biology requirement.",
+    "es": "Cubre lo de Biology y agrega biología celular y molecular, genética, ecología, evolución, biodiversidad y fisiología humana, con laboratorios. Cumple el requisito de biología."
+   }
+  },
+  {
+   "id": "chem",
+   "n": "Chemistry",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10
+   ],
+   "pre": {
+    "en": "Biology",
+    "es": "Biology"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ]
+   ],
+   "d": {
+    "en": "What substances are made of and how they change: lab safety, the periodic table, measurement, atomic structure, electron configuration, bonding, names and formulas, the mole and more.",
+    "es": "Composición de las sustancias y sus cambios: seguridad en el laboratorio, tabla periódica, medición, estructura atómica, configuración electrónica, enlaces, nombres y fórmulas, el mol y más."
+   }
+  },
+  {
+   "id": "chemh",
+   "n": "Chemistry Honors",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    10
+   ],
+   "lv": "h",
+   "hon": true,
+   "pre": {
+    "en": "Biology · instructor approval",
+    "es": "Biology · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ]
+   ],
+   "min": {
+    "en": "Min. 90% in prior-year math course",
+    "es": "Mínimo 90% en la materia de mate del año anterior"
+   },
+   "d": {
+    "en": "Chemistry in more depth: periodic table, measurement, problem solving, atoms and molecules, reactions, stoichiometry, gases, bonding, properties of water and more.",
+    "es": "Principios de química a más profundidad: tabla periódica, medición, resolución de problemas, átomos y moléculas, reacciones, estequiometría, gases, enlaces, propiedades del agua y más."
+   }
+  },
+  {
+   "id": "anat",
+   "n": "Human Anatomy",
+   "a": "science",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "For future medicine, health and exercise-science students: the human body, with a focus on the skeletal, muscular, nervous and cardiovascular systems.",
+    "es": "Para futuros estudiantes de medicina, salud y ciencias del ejercicio: el cuerpo humano con énfasis en los sistemas óseo, muscular, nervioso y cardiovascular."
+   }
+  },
+  {
+   "id": "forensic",
+   "n": "Forensic Science",
+   "a": "science",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "How police use chemistry, physics and biology to solve cases: fingerprints, fibers, ballistics, arson, trace evidence, poisons, blood spatter and more.",
+    "es": "Cómo la policía usa la química, la física y la biología para resolver casos: huellas, fibras, balística, incendios, evidencia, venenos, salpicaduras de sangre y más."
+   }
+  },
+  {
+   "id": "envsci",
+   "n": "Environmental Science",
+   "a": "science",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "pre": {
+    "en": "Biology and Chemistry or Physics",
+    "es": "Biology y Chemistry o Physics"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ],
+    [
+     "chem",
+     "chemh",
+     "physics"
+    ]
+   ],
+   "d": {
+    "en": "For juniors and seniors: local and global environmental issues and the basics of earth science and ecology, in nine units.",
+    "es": "Para juniors y seniors: problemas ambientales locales y globales, y principios de ciencias de la Tierra y ecología, en nueve unidades."
+   }
+  },
+  {
+   "id": "space",
+   "n": "Space Science and Meteorology",
+   "a": "science",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "pre": {
+    "en": "Biology and Chemistry or Physics",
+    "es": "Biology y Chemistry o Physics"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ],
+    [
+     "chem",
+     "chemh",
+     "physics"
+    ]
+   ],
+   "d": {
+    "en": "The Earth–Moon–Sun system, the solar system, the galaxy and the universe: how space works, how it is studied and how space technology affects us. Includes hands-on labs.",
+    "es": "El sistema Tierra-Luna-Sol, el sistema solar, la galaxia y el universo: cómo funcionan los procesos del espacio, cómo se estudian y cómo la tecnología espacial nos afecta. Incluye laboratorios prácticos."
+   }
+  },
+  {
+   "id": "physics",
+   "n": "Physics",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Biology, Chemistry, and Algebra 2 (or at the same time)",
+    "es": "Biology, Chemistry y Algebra 2 (o al mismo tiempo)"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ],
+    [
+     "chem",
+     "chemh"
+    ],
+    [
+     "c",
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "Classical mechanics plus fluids, sound, electricity and magnetism, using algebra, geometry and trigonometry to solve real problems. For students thinking about a science career.",
+    "es": "Mecánica clásica y temas de fluidos, sonido, electricidad y magnetismo, usando álgebra, geometría y trigonometría para resolver problemas reales. Para quien piensa estudiar una carrera de ciencias."
+   }
+  },
+  {
+   "id": "apphys1",
+   "n": "AP Physics 1",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Physics, Algebra 2 (can be at the same time) · instructor approval",
+    "es": "Physics, Algebra 2 (puede ser al mismo tiempo) · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "physics"
+    ],
+    [
+     "c",
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "Two-semester honors course: kinematics, forces, momentum, work and energy, circular motion, gravity, electricity and waves. Lots of lab work to build understanding.",
+    "es": "Curso honors de dos semestres: cinemática, fuerzas, momento, trabajo y energía, movimiento circular, gravitación, electricidad y ondas. Mucho laboratorio para entender los conceptos."
+   }
+  },
+  {
+   "id": "apchem",
+   "n": "AP Chemistry",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Chemistry or Chemistry Honors, Algebra 2 (can be at the same time) · instructor recommendation",
+    "es": "Chemistry o Chemistry Honors, Algebra 2 (puede ser al mismo tiempo) · recomendación del instructor"
+   },
+   "pids": [
+    [
+     "chem",
+     "chemh"
+    ],
+    [
+     "c",
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "A rigorous extension of Chemistry Honors with more lab work: a college-level foundation in chemistry.",
+    "es": "Extensión rigurosa de Chemistry Honors con más laboratorio: base de química nivel universitario."
+   }
+  },
+  {
+   "id": "cenv",
+   "n": "College Environmental Science",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Biology, Chemistry or Physics · instructor approval",
+    "es": "Biology, Chemistry o Physics · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ]
+   ],
+   "d": {
+    "en": "College class on how sustainable the relationship between people and the environment is, studying real environmental problems in depth.",
+    "es": "Clase universitaria sobre la sostenibilidad de la relación entre los humanos y el medio ambiente, estudiando problemas ambientales concretos a fondo."
+   }
+  },
+  {
+   "id": "cbio",
+   "n": "College Biology",
+   "a": "science",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Biology, Chemistry or Physics · instructor approval",
+    "es": "Biology, Chemistry o Physics · aprobación del instructor"
+   },
+   "pids": [
+    [
+     "bio",
+     "bioh"
+    ]
+   ],
+   "d": {
+    "en": "Introductory college biology: cell division and reproduction, genetic inheritance, genetic engineering and evolution.",
+    "es": "Clase universitaria introductoria de biología: división celular y reproducción, herencia genética, ingeniería genética y evolución."
+   }
+  },
+  {
+   "id": "introcs",
+   "n": "Intro to Computer Science",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "tag": "prog",
+   "d": {
+    "en": "Computer science basics: computer architecture, networks and the internet. You use programming languages and algorithms to solve problems and see how hardware and software work together.",
+    "es": "Conceptos de computación: arquitectura de computadoras, redes e internet. Usas lenguajes de programación y algoritmos para resolver problemas, y ves cómo funcionan juntos el hardware y el software."
+   }
+  },
+  {
+   "id": "cyber",
+   "n": "Cybersecurity",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "Intro to cybersecurity: security for devices, networks, the cloud and phones; kinds of threats, how attacks are built and how they are stopped, from personal and business points of view.",
+    "es": "Introducción a la ciberseguridad: seguridad en equipos, redes, la nube y celulares; tipos de amenazas, cómo se construyen los ataques y cómo se frenan, desde lo personal y lo empresarial."
+   }
+  },
+  {
+   "id": "aifound",
+   "n": "AI Foundations & Ethics",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "Artificial intelligence from a theory and ethics angle: how AI systems work inside (data, algorithms, machine learning, generative models) without coding them, where they fail, and why ethics and bias matter.",
+    "es": "La inteligencia artificial desde la teoría y la ética: cómo funcionan por dentro los sistemas de IA (datos, algoritmos, aprendizaje automático, modelos generativos) sin programarlos, dónde fallan y por qué importan la ética y el sesgo."
+   }
+  },
+  {
+   "id": "aieng",
+   "n": "AI Engineering & Machine Learning",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "pre": {
+    "en": "Intro to Computer Science or AI Foundations",
+    "es": "Intro to Computer Science o AI Foundations"
+   },
+   "pids": [
+    [
+     "introcs",
+     "aifound"
+    ]
+   ],
+   "tag": "prog",
+   "d": {
+    "en": "Machine learning and prompt engineering basics: designing, training and improving AI models, writing good prompts, and checking whether an AI is accurate and reliable.",
+    "es": "Principios del aprendizaje automático y la ingeniería de prompts: diseñar, entrenar y mejorar modelos de IA, escribir buenos prompts y evaluar si la IA es precisa y confiable."
+   }
+  },
+  {
+   "id": "robotics",
+   "n": "Competitive Robotics",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "tag": "eng",
+   "d": {
+    "en": "VEX robotics: you design, build, program and fix robots in teams and take part in competitions.",
+    "es": "Robótica VEX: diseñas, construyes, programas y reparas robots en equipo, y participas en competencias."
+   }
+  },
+  {
+   "id": "eng3d",
+   "n": "Engineering and 3D Design",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "tag": "eng",
+   "d": {
+    "en": "Engineering 101: the design process from idea to product, with sketches, technical drawings and CAD; much of the course is designing 3D models that can be made with a 3D printer.",
+    "es": "Ingeniería 101: el proceso de diseño de la idea a la creación, con bocetos, dibujos técnicos y modelado CAD; gran parte del curso es diseñar modelos 3D que se pueden fabricar."
+   }
+  },
+  {
+   "id": "apcsp",
+   "n": "AP Computer Science Principles",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "A prior coding course is recommended",
+    "es": "Se recomienda un curso previo de programación"
+   },
+   "tag": "apcs",
+   "d": {
+    "en": "College-level intro to computing: you design solutions with algorithms and programs, use abstraction and data, and look at computing's impact.",
+    "es": "Introducción a la computación nivel universitario: diseñas soluciones con algoritmos y programas, usas abstracción y datos, y ves el impacto de la computación."
+   }
+  },
+  {
+   "id": "atc",
+   "n": "Intro to Air Traffic Control",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "History and basics of air navigation: navigation, communication and surveillance systems, air traffic management, human factors, automation and legal rules.",
+    "es": "Historia y fundamentos de la navegación aérea: sistemas de navegación, comunicación y vigilancia, gestión del tráfico aéreo, factores humanos, automatización y reglas legales."
+   }
+  },
+  {
+   "id": "avfound",
+   "n": "Aviation & Flight Foundations",
+   "a": "tech",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "Knowledge for an aviation career and for working toward a private pilot certificate: aircraft systems, how flight works, navigation, weather, airspace, operations and FAA rules.",
+    "es": "Conocimientos para una carrera en aviación y para avanzar hacia la licencia de piloto privado: sistemas del avión, principios de vuelo, navegación, clima, espacio aéreo, operaciones y reglamentos de la FAA."
+   }
+  },
+  {
+   "id": "ground",
+   "n": "Aviation Ground School & Flight Training",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "h",
+   "hon": true,
+   "pre": {
+    "en": "16 years of age",
+    "es": "16 años de edad"
+   },
+   "notes": [
+    {
+     "en": "Trains toward the Private Pilot License; flight training at a local county airport. The guide says aviation \"is considered a STEM Honors course\".",
+     "es": "Prepara para la licencia de piloto privado; el vuelo es en un aeropuerto del condado. La guía dice que aviación \"se considera curso STEM Honors\"."
+    },
+    {
+     "en": "Additional requirements and endorsements for international students — ask the Aviation Department.",
+     "es": "Requisitos y permisos adicionales para estudiantes internacionales: pregunta al Aviation Department."
+    }
+   ],
+   "d": {
+    "en": "A program toward the private pilot license, taught by FAA-certified instructors: ground school on campus and flight training at a county airport.",
+    "es": "Programa hacia la licencia de piloto privado, con instructores certificados por la FAA: escuela de tierra en el campus y entrenamiento de vuelo en un aeropuerto del condado."
+   }
+  },
+  {
+   "id": "instrument",
+   "n": "Airplane Instrument Rating",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "fee": "flight",
+   "pre": {
+    "en": "Private Pilot License · 16 by September 1 · pass the FAA medical exam",
+    "es": "Licencia de piloto privado · 16 años al 1 de septiembre · pasar el examen médico de la FAA"
+   },
+   "pids": [
+    [
+     "ground"
+    ]
+   ],
+   "d": {
+    "en": "Prepares you for the instrument rating (IFR): navigation systems, instruments, approaches, weather and communication with air traffic control.",
+    "es": "Prepara para la habilitación de vuelo por instrumentos (IFR): sistemas de navegación, instrumentos, aproximaciones, clima y comunicación con control de tráfico aéreo."
+   }
+  },
+  {
+   "id": "aero",
+   "n": "Aerospace Engineering",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Algebra 2, a computer course (or at the same time), Engineering 101 — or instructor approval",
+    "es": "Algebra 2, un curso de computación (o al mismo tiempo), Engineering 101 — o aprobación del instructor"
+   },
+   "tag": "eng",
+   "d": {
+    "en": "Aerospace engineering and how flight works: aerodynamics, propulsion, materials and structural design. You design, test and analyze model aircraft, rockets and gliders.",
+    "es": "Ingeniería aeroespacial y principios de vuelo: aerodinámica, propulsión, materiales y diseño estructural. Diseñas, pruebas y analizas modelos de aviones, cohetes y planeadores."
+   }
+  },
+  {
+   "id": "biomed",
+   "n": "Biomedical Engineering",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Algebra 2, a computer course (or at the same time), Engineering 101 — or instructor approval",
+    "es": "Algebra 2, un curso de computación (o al mismo tiempo), Engineering 101 — o aprobación del instructor"
+   },
+   "tag": "eng",
+   "d": {
+    "en": "Basics of biology, anatomy and physiology, genetics, microbiology and epidemiology applied to real biomedical engineering cases, in individual and team projects.",
+    "es": "Bases de biología, anatomía y fisiología, genética, microbiología y epidemiología aplicadas a casos y problemas reales de la ingeniería biomédica, en proyectos individuales y en equipo."
+   }
+  },
+  {
+   "id": "apcyber",
+   "n": "AP Cybersecurity",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Algebra 2 completed · a prior coding course is recommended",
+    "es": "Algebra 2 aprobada · se recomienda un curso previo de programación"
+   },
+   "pids": [
+    [
+     "alg2",
+     "alg2h"
+    ]
+   ],
+   "d": {
+    "en": "A full-year course that matches an intro college cybersecurity class: threats, weaknesses, risk and how to reduce it with layered defense.",
+    "es": "Curso de un año que equivale a una introducción universitaria a la ciberseguridad: amenazas, vulnerabilidades, riesgo y cómo reducirlo con defensa en profundidad."
+   }
+  },
+  {
+   "id": "drone",
+   "n": "Drone Piloting",
+   "a": "tech",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "fee": "drone",
+   "pre": {
+    "en": "15 or older (16 before the FAA exam in semester 2)",
+    "es": "15 años o más (16 antes del examen FAA del semestre 2)"
+   },
+   "d": {
+    "en": "The world of drones: recreational and commercial uses, rules, flying and licensing. Taught by an FAA-certified instructor; drones are provided for class.",
+    "es": "El mundo de los drones: usos recreativos y comerciales, reglas, pilotaje y licencias. Lo enseña un instructor certificado por la FAA y se prestan drones para la clase."
+   }
+  },
+  {
+   "id": "ger1",
+   "n": "German 1",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "d": {
+    "en": "First level of German, focused on communication and culture: listening, speaking, reading and writing at a basic level, with all the beginning grammar and vocabulary in themed situations.",
+    "es": "Primer nivel de alemán, enfocado en comunicarte y en la cultura: escuchar, hablar, leer y escribir a nivel básico, con toda la gramática y vocabulario elementales en situaciones temáticas."
+   }
+  },
+  {
+   "id": "ger2",
+   "n": "German 2",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "German 1",
+    "es": "German 1"
+   },
+   "pids": [
+    [
+     "ger1"
+    ]
+   ],
+   "d": {
+    "en": "Reviews and builds on level 1 and moves your German to a developing level, with more vocabulary and grammar.",
+    "es": "Repasa y refuerza el nivel 1 y lleva la comunicación en alemán a un nivel en desarrollo, ampliando vocabulario y gramática."
+   }
+  },
+  {
+   "id": "ger3",
+   "n": "German 3",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "German 2",
+    "es": "German 2"
+   },
+   "pids": [
+    [
+     "ger2"
+    ]
+   ],
+   "d": {
+    "en": "New German grammar, vocabulary and culture, with a review of the first two levels and a focus on connections and comparisons with other communities.",
+    "es": "Nueva gramática, vocabulario y cultura en alemán, con repaso de los dos primeros niveles y énfasis en conexiones y comparaciones con otras comunidades."
+   }
+  },
+  {
+   "id": "spa1",
+   "n": "Spanish 1",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "d": {
+    "en": "First level of Spanish, focused on communication and culture: listening, speaking, reading and writing at a basic level, with all the beginning grammar and vocabulary in themed situations.",
+    "es": "Primer nivel de español, enfocado en comunicarte y en la cultura: escuchar, hablar, leer y escribir a nivel básico, con toda la gramática y vocabulario elementales en situaciones temáticas."
+   }
+  },
+  {
+   "id": "spa2",
+   "n": "Spanish 2",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Spanish 1",
+    "es": "Spanish 1"
+   },
+   "pids": [
+    [
+     "spa1"
+    ]
+   ],
+   "d": {
+    "en": "Reviews and builds on level 1 and moves your Spanish to a developing level, with more vocabulary and grammar.",
+    "es": "Repasa y refuerza el nivel 1 y lleva la comunicación en español a un nivel en desarrollo, ampliando vocabulario y gramática."
+   }
+  },
+  {
+   "id": "spa3",
+   "n": "Spanish 3",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Spanish 2",
+    "es": "Spanish 2"
+   },
+   "pids": [
+    [
+     "spa2"
+    ]
+   ],
+   "d": {
+    "en": "New Spanish grammar, vocabulary and culture, with a review of the first two levels and a focus on connections and comparisons with other communities.",
+    "es": "Nueva gramática, vocabulario y cultura en español, con repaso de los dos primeros niveles y énfasis en conexiones y comparaciones con otras comunidades."
+   }
+  },
+  {
+   "id": "apspa",
+   "n": "AP Spanish Language & Culture",
+   "a": "lang",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "Spanish 3",
+    "es": "Spanish 3"
+   },
+   "pids": [
+    [
+     "spa3"
+    ]
+   ],
+   "d": {
+    "en": "Like an intermediate college Spanish course: communicating with others, understanding and presenting in real situations, on family, identity, beauty, science and more.",
+    "es": "Equivale a un curso universitario de español intermedio: comunicación interpersonal, interpretativa y de presentación en situaciones reales, sobre familia, identidad, belleza, ciencia y más."
+   }
+  },
+  {
+   "id": "drawing",
+   "n": "Drawing & Painting",
+   "a": "arts",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "d": {
+    "en": "Visual art basics through drawing and painting: pencil, charcoal, ink, watercolor, acrylic and mixed media, building skill, creativity and your own style.",
+    "es": "Fundamentos del arte visual con dibujo y pintura: lápiz, carboncillo, tinta, acuarela, acrílico y técnica mixta, desarrollando técnica, creatividad y expresión personal."
+   }
+  },
+  {
+   "id": "photo",
+   "n": "Photography, Graphic Design, & Yearbook",
+   "a": "arts",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "notes": [
+    {
+     "en": "Can be taken one semester or the full year. This class produces the school yearbook.",
+     "es": "Se puede llevar un semestre o todo el año. Esta clase hace el yearbook de la escuela."
+    }
+   ],
+   "d": {
+    "en": "Can be taken for a full year or one semester: digital photography (composition, rule of thirds, framing), graphic design and making the yearbook.",
+    "es": "Se puede tomar todo el año o un semestre: fotografía digital (composición, regla de tercios, encuadre), diseño gráfico y producción del anuario."
+   }
+  },
+  {
+   "id": "ceramics",
+   "n": "Ceramics & 3D Sculpture",
+   "a": "arts",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "d": {
+    "en": "3D art: hand-built clay (pinch, coil, slab), an intro to the pottery wheel, and other sculpture materials.",
+    "es": "Arte en tres dimensiones: barro a mano (pellizco, churro, placa) e introducción al torno, más otros materiales de escultura 3D."
+   }
+  },
+  {
+   "id": "choir",
+   "n": "Academy Choir",
+   "a": "arts",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "fee": "arts",
+   "d": {
+    "en": "Vocal technique, inner hearing and performance using solfège, with classical, contemporary and multicultural songs in their original languages, sung as an ensemble.",
+    "es": "Técnica vocal, oído interno y presentación usando solfeo, con repertorio clásico, contemporáneo y multicultural en su idioma original, cantando en conjunto."
+   }
+  },
+  {
+   "id": "theater",
+   "n": "Theater Arts",
+   "a": "arts",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "fee": "arts",
+   "d": {
+    "en": "Analyzing and playing characters from scripts of different times and cultures: breaking down a scene from the character's view and holding the character in front of an audience. Includes some theater history and Shakespeare.",
+    "es": "Análisis y actuación de personajes con guiones de distintas épocas y culturas: romper una escena desde el punto de vista del personaje y sostenerlo frente al público. Incluye algo de historia del teatro y Shakespeare."
+   }
+  },
+  {
+   "id": "bandb",
+   "n": "Band: Beginning",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "d": {
+    "en": "Band for beginners of any level: you learn the basics of playing a band instrument.",
+    "es": "Clase de banda para principiantes de todos los niveles: aprendes los fundamentos para tocar un instrumento de banda."
+   }
+  },
+  {
+   "id": "banda",
+   "n": "Band: Advanced",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "pre": {
+    "en": "Beginning Band",
+    "es": "Beginning Band"
+   },
+   "pids": [
+    [
+     "bandb"
+    ]
+   ],
+   "d": {
+    "en": "Advanced band: you go past the basics to raise your musicianship, with a focus on performance and more advanced technique on your instrument.",
+    "es": "Banda avanzada: vas más allá de lo básico para subir tu nivel musical, con énfasis en la interpretación y en técnicas más avanzadas de tu instrumento."
+   }
+  },
+  {
+   "id": "drumb",
+   "n": "Scottish Highland Drumming: Beginning",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "d": {
+    "en": "Basics of Scottish Highland drumming: core rudiments, the percussion dynamics that go with bagpipe music, music theory and reading, and your first drum scores.",
+    "es": "Fundamentos del tambor escocés de las Highlands: rudimentos básicos, dinámica de percusión que acompaña a la gaita, teoría y lectura musical, y tus primeras partituras."
+   }
+  },
+  {
+   "id": "druma",
+   "n": "Scottish Highland Drumming: Advanced",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "pre": {
+    "en": "Beginning Drumming",
+    "es": "Beginning Drumming"
+   },
+   "pids": [
+    [
+     "drumb"
+    ]
+   ],
+   "d": {
+    "en": "Advanced Highland drumming: individual skill and confidence, a review of the SJNA Pipe & Drums repertoire and many more scores of your own.",
+    "es": "Tambor escocés avanzado: dominio individual y confianza, repaso del repertorio de SJNA Pipe & Drums y muchas más partituras propias."
+   }
+  },
+  {
+   "id": "pipesb",
+   "n": "Bagpipes: Beginning",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "d": {
+    "en": "Bagpipe basics on the practice chanter: the scale, basic embellishments, and music theory, reading and writing to start playing tunes.",
+    "es": "Fundamentos de la gaita escocesa con el practice chanter: la escala, los adornos básicos, teoría, lectura y escritura musical para empezar a tocar melodías."
+   }
+  },
+  {
+   "id": "pipesa",
+   "n": "Bagpipes: Advanced",
+   "a": "arts",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "fee": "arts",
+   "pre": {
+    "en": "Beginning Bagpipes",
+    "es": "Beginning Bagpipes"
+   },
+   "pids": [
+    [
+     "pipesb"
+    ]
+   ],
+   "d": {
+    "en": "Advanced bagpipes: individual skill on the Great Highland Bagpipe, more tunes, technique and musicality, and a review of the SJNA Pipe & Drums repertoire.",
+    "es": "Gaita avanzada: dominio individual de la Great Highland Bagpipe, más melodías, técnica y musicalidad, y repaso del repertorio de SJNA Pipe & Drums."
+   }
+  },
+  {
+   "id": "fitness",
+   "n": "Personal Fitness",
+   "a": "pe",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "Healthy habits and better fitness through gym activities: cardio, bodyweight training, team sports and challenges for endurance, strength, flexibility and coordination.",
+    "es": "Hábitos saludables y mejor condición física con actividades de gimnasio: cardio, ejercicios con tu peso, deportes de equipo y retos para resistencia, fuerza, flexibilidad y coordinación."
+   }
+  },
+  {
+   "id": "weights",
+   "n": "Weightlifting",
+   "a": "pe",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "Weightlifting basics: technique for the snatch and the clean & jerk to build power, strength and coordination, with safety and progressive training.",
+    "es": "Fundamentos de halterofilia: técnica del arranque y del envión para ganar potencia, fuerza y coordinación, con seguridad y entrenamiento progresivo."
+   }
+  },
+  {
+   "id": "health",
+   "n": "Health",
+   "a": "pe",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "d": {
+    "en": "A lifelong commitment to your health and well-being: personal decisions, self-esteem and useful information. May include fitness, nutrition, growth, risky behaviors, mental and social health, relationships and CPR.",
+    "es": "Compromiso de por vida con tu salud y bienestar: decisiones personales, autoestima e información útil. Puede incluir condición física, nutrición, desarrollo, conductas de riesgo, salud mental y social, relaciones y RCP."
+   }
+  },
+  {
+   "id": "pfin",
+   "n": "Personal Finance",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "d": {
+    "en": "How your choices affect your career and income: earning, managing money, spending and credit, saving and investing. You build personal and household budgets with checking and savings accounts.",
+    "es": "Cómo tus decisiones afectan tu carrera y tus ingresos: ingresos, manejo del dinero, gastos y crédito, ahorro e inversión. Haces presupuestos personales y del hogar con cuentas de cheques y de ahorro."
+   }
+  },
+  {
+   "id": "marketing",
+   "n": "Introduction to Marketing",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "d": {
+    "en": "How marketing works in for-profit and nonprofit organizations: consumers, regulation, target markets, segmentation and the marketing mix (product, promotion, price and distribution).",
+    "es": "El proceso de marketing en empresas con y sin fines de lucro: consumidores, regulación, mercado meta, segmentación y mezcla de marketing (producto, promoción, precio y distribución)."
+   }
+  },
+  {
+   "id": "sportsmkt",
+   "n": "Sports Marketing",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "d": {
+    "en": "Where sports and business meet: sponsorships, ticket sales, fan engagement, branding, digital marketing, event planning and sports law.",
+    "es": "Donde se cruzan el deporte y los negocios: patrocinios, venta de boletos, actividades con aficionados, marca, marketing digital, organización de eventos y derecho deportivo."
+   }
+  },
+  {
+   "id": "cbiz",
+   "n": "College Intro to Business",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Junior or senior status · approval required",
+    "es": "Ser junior o senior · requiere aprobación"
+   },
+   "d": {
+    "en": "Intro college business class: business's role in the economy, society and politics, management functions, terms and trends. Earns 0.5 high school credit and 3.0 college credits.",
+    "es": "Clase universitaria introductoria de negocios: su papel en la economía, la sociedad y la política, funciones de la administración, términos y tendencias. Da 0.5 crédito de high school y 3.0 universitarios."
+   }
+  },
+  {
+   "id": "cpfin",
+   "n": "College Personal Finance",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Junior or senior status · approval required",
+    "es": "Ser junior o senior · requiere aprobación"
+   },
+   "d": {
+    "en": "College personal finance class: budgeting, cash and credit, housing and transportation, insurance, investing, identity theft and retirement. Earns 0.5 high school credit and 3.0 college credits.",
+    "es": "Clase universitaria de finanzas personales: presupuesto, efectivo y crédito, vivienda y transporte, seguros, inversiones, robo de identidad y retiro. Da 0.5 crédito de high school y 3.0 universitarios."
+   }
+  },
+  {
+   "id": "cecon",
+   "n": "College General Economics",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Junior or senior status · approval required",
+    "es": "Ser junior o senior · requiere aprobación"
+   },
+   "d": {
+    "en": "College class on major current issues in the US economy, after a historical look at economic institutions: thinking critically about how resources are used.",
+    "es": "Clase universitaria sobre los grandes temas actuales de la economía de EE. UU., después de un repaso histórico de las instituciones económicas: pensar de forma crítica sobre cómo se usan los recursos."
+   }
+  },
+  {
+   "id": "cacct",
+   "n": "College Essentials of Financial Accounting",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Junior or senior status · approval required",
+    "es": "Ser junior o senior · requiere aprobación"
+   },
+   "d": {
+    "en": "College financial accounting class: preparing, reading and analyzing financial statements for people outside the organization.",
+    "es": "Clase universitaria de contabilidad financiera: preparar, interpretar y analizar estados financieros para personas fuera de la organización."
+   }
+  },
+  {
+   "id": "invest",
+   "n": "Investing & Trading",
+   "a": "business",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "notes": [
+    {
+     "en": "The table lists no credit for it; it is a 1-semester course (semester courses earn 0.5).",
+     "es": "La tabla no le pone créditos; es de 1 semestre (las de semestre valen 0.5)."
+    }
+   ],
+   "d": {
+    "en": "Upper-level business course on investing and trading: stocks, bonds, commodities and portfolios. You analyze trends and risk with trading simulations, case studies and real-time market analysis.",
+    "es": "Curso avanzado de negocios sobre inversión y trading: bolsa, bonos, materias primas y portafolios. Analizas tendencias y riesgos con simulaciones de trading, casos y análisis del mercado en tiempo real."
+   }
+  },
+  {
+   "id": "gsh",
+   "n": "Guided Study Hall",
+   "a": "elective",
+   "cr": 0,
+   "len": "s",
+   "g": [
+    9,
+    10
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "pre": {
+    "en": "Approval needed",
+    "es": "Requiere aprobación"
+   },
+   "nocr": true,
+   "d": {
+    "en": "Time with the TLC director to work on assignments or topics you find hard, with adult support, plus weekly check-ins on your grades and goals.",
+    "es": "Tiempo con el director del TLC para trabajar en las tareas o temas que se te dificultan, con apoyo de un adulto, y juntas semanales sobre tus calificaciones y metas."
+   }
+  },
+  {
+   "id": "ccp",
+   "n": "College & Career Planning",
+   "a": "elective",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    1,
+    2
+   ],
+   "notes": [
+    {
+     "en": "Graduation requirement (juniors).",
+     "es": "Requisito de graduación (juniors)."
+    }
+   ],
+   "d": {
+    "en": "Tools to apply to colleges and jobs based on your plans: you fill out most of your Common Application, write your personal essay and practice school-specific essays.",
+    "es": "Herramientas para aplicar a universidades y trabajos según tus planes: llenas la mayor parte de tu Common Application, escribes tu ensayo personal y practicas los ensayos de cada escuela."
+   }
+  },
+  {
+   "id": "ssh",
+   "n": "Senior Study Hall",
+   "a": "elective",
+   "cr": 0,
+   "len": "s",
+   "g": [
+    12
+   ],
+   "sem": [
+    1
+   ],
+   "pre": {
+    "en": "Approval needed · seniors only",
+    "es": "Requiere aprobación · solo seniors"
+   },
+   "nocr": true,
+   "d": {
+    "en": "A study hall with the College & Career Counselor to finish college applications and essays before deadlines. Senior year, semester 1 only.",
+    "es": "Study hall con el College & Career Counselor para terminar aplicaciones y ensayos de universidad antes de las fechas límite. Solo en el primer semestre de senior."
+   }
+  },
+  {
+   "id": "cedu",
+   "n": "College Introduction to Education",
+   "a": "elective",
+   "cr": 0.5,
+   "len": "s",
+   "g": [
+    11,
+    12
+   ],
+   "sem": [
+    2
+   ],
+   "lv": "c",
+   "fee": "college",
+   "pre": {
+    "en": "Junior or senior status · approval required",
+    "es": "Ser junior o senior · requiere aprobación"
+   },
+   "d": {
+    "en": "College class on the historical, philosophical and social foundations of education in the US: instructional design, the legal status of teachers and students, reforms and current issues.",
+    "es": "Clase universitaria sobre las bases históricas, filosóficas y sociales de la educación en EE. UU.: diseño de la enseñanza, situación legal de maestros y alumnos, reformas y temas actuales."
+   }
+  },
+  {
+   "id": "apresearch",
+   "n": "AP Research",
+   "a": "elective",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "lv": "ap",
+   "hon": true,
+   "fee": "ap",
+   "pre": {
+    "en": "AP Seminar",
+    "es": "AP Seminar"
+   },
+   "pids": [
+    [
+     "apsem"
+    ]
+   ],
+   "d": {
+    "en": "Second course of AP Capstone: you design and carry out a year-long research project on a topic you choose, using what you learned in AP Seminar.",
+    "es": "Segundo curso de AP Capstone: diseñas y haces durante todo el año una investigación sobre un tema que te interese, usando lo aprendido en AP Seminar."
+   }
+  },
+  {
+   "id": "emt",
+   "n": "Emergency Medical Technician (Initial EMT)",
+   "a": "elective",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    11,
+    12
+   ],
+   "fee": "emt",
+   "notes": [
+    {
+     "en": "Off campus (Lake Country Fire Rescue Training Center); requires a modified weekly schedule.",
+     "es": "Fuera del campus (Lake Country Fire Rescue Training Center); requiere un horario semanal modificado."
+    }
+   ],
+   "d": {
+    "en": "You become state-certified as an EMT: technical knowledge, first aid, CPR, life-support equipment, triage and what the job involves. Held off campus at the Lake Country Fire Rescue training center.",
+    "es": "Te certificas como EMT del estado: conocimientos técnicos, primeros auxilios, RCP, equipo de soporte vital, triage y todo sobre trabajar como EMT. Se da fuera del campus, en el centro de entrenamiento de Lake Country Fire Rescue."
+   }
+  },
+  {
+   "id": "lead1",
+   "n": "JROTC LEAD 1 – Emerging & Developing Leadership",
+   "a": "jrotc",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "d": {
+    "en": "Helps your inner leader come out and, later in the year, take on leadership roles: JROTC basics, codes of conduct, growth plans, teamwork, conflict resolution and leadership styles.",
+    "es": "Contenido para que el líder que llevas dentro empiece a salir y, más adelante, tomes roles de liderazgo: bases de JROTC, códigos de conducta, planes de crecimiento, trabajo en equipo, resolución de conflictos y estilos de liderazgo."
+   }
+  },
+  {
+   "id": "lead2",
+   "n": "JROTC LEAD 2 – Supervising & Managing Leadership",
+   "a": "jrotc",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "LEAD 1",
+    "es": "LEAD 1"
+   },
+   "pids": [
+    [
+     "lead1"
+    ]
+   ],
+   "d": {
+    "en": "Building on LEAD 1, you take on supervising and managing: planning and running projects in the JROTC program and the community, up to leading within the battalion.",
+    "es": "Sobre lo aprendido en LEAD 1, asumes responsabilidades de supervisión y gestión: planear y llevar a cabo proyectos en el programa de JROTC y en la comunidad, hasta dirigir dentro del batallón."
+   }
+  },
+  {
+   "id": "lead3",
+   "n": "JROTC LEAD 3 – Organizational Leadership",
+   "a": "jrotc",
+   "cr": 1.0,
+   "len": "y",
+   "g": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "pre": {
+    "en": "Instructor approval",
+    "es": "Aprobación del instructor"
+   },
+   "d": {
+    "en": "By invitation, as you move up in rank and responsibility: planning and teamwork across the whole JROTC department, seeing your ideas and decisions put into action on campus.",
+    "es": "Por invitación, conforme subes de rango y responsabilidades: planeación y colaboración en todo el departamento de JROTC, viendo tus ideas y decisiones aplicadas en el campus."
+   }
+  }
+ ],
+ "route": {
+  "9": [
+   "eng9",
+   "alg1",
+   "bio",
+   "worldhist"
+  ],
+  "10": [
+   "eng10",
+   "geo",
+   "chem",
+   "ccg"
+  ],
+  "11": [
+   "eng11",
+   "ushist",
+   "alg2",
+   "ccp:1"
+  ],
+  "12": [
+   "eng12"
+  ]
+ },
+ "swap": {
+  "eng9": [
+   "eng9h"
+  ],
+  "eng10": [
+   "apsem"
+  ],
+  "eng11": [
+   "aplang"
+  ],
+  "eng12": [
+   "ccomm+ccomp"
+  ],
+  "alg1": [
+   "geo",
+   "geoh"
+  ],
+  "geo": [
+   "geoh",
+   "alg2",
+   "alg2h"
+  ],
+  "alg2": [
+   "alg2h",
+   "trig",
+   "apprecalc"
+  ],
+  "bio": [
+   "bioh"
+  ],
+  "chem": [
+   "chemh"
+  ],
+  "worldhist": [
+   "apworld"
+  ],
+  "ccg": [
+   "aphug"
+  ],
+  "ushist": [
+   "his101+his102"
+  ]
+ },
+ "diplomas": {
+  "cp": {
+   "name": {
+    "en": "College Prep Diploma",
+    "es": "College Prep Diploma"
+   },
+   "gpa": "2.0",
+   "areas": {
+    "english": 4,
+    "math": 3,
+    "social": 3,
+    "science": 3,
+    "lang": 2,
+    "pe": 1.5,
+    "tech": 1,
+    "arts": 1
+   }
+  },
+  "stem": {
+   "name": {
+    "en": "STEM Honors Diploma",
+    "es": "STEM Honors Diploma"
+   },
+   "gpa": "3.0",
+   "areas": {
+    "english": 4,
+    "math": 4,
+    "social": 3,
+    "science": 4,
+    "lang": 2,
+    "pe": 1.5,
+    "tech": 2,
+    "arts": 1
+   },
+   "honors": {
+    "math": 2,
+    "science": 2
+   }
+  },
+  "hum": {
+   "name": {
+    "en": "Humanities Honors Diploma",
+    "es": "Humanities Honors Diploma"
+   },
+   "gpa": "3.0",
+   "areas": {
+    "english": 4,
+    "math": 3,
+    "social": 4,
+    "science": 3,
+    "lang": 3,
+    "pe": 1.5,
+    "tech": 1,
+    "arts": 1
+   },
+   "honors": {
+    "english": 2,
+    "social": 2
+   }
+  }
+ },
+ "total": 25,
+ "periods": 7
+}

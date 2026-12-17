@@ -1,0 +1,184 @@
+{
+  "demerits": {
+    "srb": 15,
+    "classes": [
+      {
+        "id": "III", "points": 1,
+        "name": { "en": "Class III", "es": "Clase III" },
+        "kind": { "en": "Common / minor offenses", "es": "Faltas comunes / menores" },
+        "handbook": [
+          { "en": "Not following directions from faculty or staff", "es": "No seguir indicaciones de maestros o staff" },
+          { "en": "Not following the schedule, like study hours", "es": "No seguir el horario, como las horas de estudio" },
+          { "en": "Awake past late lights", "es": "Despierto después de late lights" },
+          { "en": "Minor dress code or uniform violations", "es": "Faltas menores al código de vestir o al uniforme" },
+          { "en": "Minor disruptions in class", "es": "Interrupciones menores en clase" },
+          { "en": "Inappropriate language on school premises", "es": "Lenguaje inapropiado en la escuela" },
+          { "en": "Ordering food without permission", "es": "Pedir comida sin permiso" },
+          { "en": "Deliberately skipping required medication", "es": "Saltarse a propósito una medicina obligatoria" },
+          { "en": "Electronic devices at restricted times or in prohibited areas", "es": "Electrónicos en horarios o lugares prohibidos" },
+          { "en": "Not following study or quiet hours in the dorms", "es": "No respetar las horas de estudio o de silencio en el dorm" },
+          { "en": "Dorm duties not done, or not done well", "es": "Deberes del dorm sin hacer o mal hechos" }
+        ],
+        "beacon": [
+          { "en": "Uniform violations", "es": "Faltas de uniforme" },
+          { "en": "Disrespect (minor)", "es": "Falta de respeto (menor)" },
+          { "en": "Unprepared for room inspection", "es": "No estar listo para la inspección del cuarto" },
+          { "en": "Absent from required activities (formation, class, JROTC events)", "es": "Faltar a actividades obligatorias (formación, clase, eventos de JROTC)" }
+        ]
+      },
+      {
+        "id": "II", "points": 5,
+        "name": { "en": "Class II", "es": "Clase II" },
+        "kind": { "en": "Serious / major offenses", "es": "Faltas graves / mayores" },
+        "handbook": [
+          { "en": "Possession or use of tobacco, e-cigarettes or nicotine vaping devices", "es": "Tener o usar tabaco, cigarros electrónicos o vapes de nicotina" },
+          { "en": "Disrespect toward authority figures, including refusing directions", "es": "Faltar al respeto a figuras de autoridad, incluido negarse a seguir indicaciones" },
+          { "en": "Minor physical altercations or fights without significant harm", "es": "Peleas menores sin daño importante" },
+          { "en": "Theft, or taking others' property without permission", "es": "Robo o tomar cosas de otros sin permiso" },
+          { "en": "Intentionally damaging SJN property or someone else's", "es": "Dañar a propósito propiedad de SJN o de otra persona" },
+          { "en": "General bullying", "es": "Bullying en general" },
+          { "en": "Cheating or academic dishonesty, including plagiarism", "es": "Copiar o deshonestidad académica, incluido el plagio" },
+          { "en": "Inappropriate use of electronic devices during class or study hours", "es": "Uso inapropiado de electrónicos en clase o en horas de estudio" },
+          { "en": "Frequent dress code or uniform violations", "es": "Faltas frecuentes al código de vestir o al uniforme" }
+        ],
+        "beacon": [
+          { "en": "Possession, sale or use of e-cigarettes, vapes, nicotine or tobacco products", "es": "Tener, vender o usar cigarros electrónicos, vapes, nicotina o tabaco" },
+          { "en": "Absent Without Leave (AWOL)", "es": "Absent Without Leave (AWOL), ausencia sin permiso" },
+          { "en": "Fighting", "es": "Pelear" }
+        ],
+        "mixed": "vape-class"
+      },
+      {
+        "id": "I", "points": 10,
+        "name": { "en": "Class I", "es": "Clase I" },
+        "kind": { "en": "Most serious offenses", "es": "Faltas más graves" },
+        "handbook": [
+          { "en": "Repeated insubordination or gross disrespect toward faculty or staff", "es": "Insubordinación repetida o falta de respeto grave a maestros o staff" },
+          { "en": "Vandalism or deliberate destruction of school property over $100", "es": "Vandalismo o destrucción a propósito de propiedad de la escuela de más de $100" },
+          { "en": "Hazing", "es": "Hazing (novatadas)" },
+          { "en": "Unauthorized entry into restricted areas", "es": "Entrar sin permiso a áreas restringidas" },
+          { "en": "Selling, possessing or distributing illegal substances on campus", "es": "Vender, tener o distribuir sustancias ilegales en el campus" },
+          { "en": "Severe violence, including assault or fights causing injury", "es": "Violencia grave, incluida agresión o peleas con lesiones" },
+          { "en": "Weapons or dangerous objects on school grounds", "es": "Armas u objetos peligrosos en la escuela" },
+          { "en": "Criminal activity or police involvement", "es": "Actividad criminal o intervención de la policía" }
+        ],
+        "beacon": [
+          { "en": "Hazing / Bullying", "es": "Hazing / Bullying" },
+          { "en": "Illegal drugs: possession, purchase, distribution or use", "es": "Drogas ilegales: tener, comprar, distribuir o usar" },
+          { "en": "Alcohol: possession, purchase, distribution or use", "es": "Alcohol: tener, comprar, distribuir o usar" },
+          { "en": "Assault or battery", "es": "Agresión o golpes" },
+          { "en": "Immoral conduct or breaking local, state or federal law", "es": "Conducta inmoral o violar leyes locales, estatales o federales" },
+          { "en": "Vandalism", "es": "Vandalismo" },
+          { "en": "Gross violation of the Honor Code", "es": "Violación grave del Honor Code" }
+        ]
+      }
+    ],
+    "facts": [
+      { "text": { "en": "15 demerits in one semester starts a Student Review Board (SRB). Results can range from verbal counseling to expulsion. Attending is mandatory, and parents are invited.", "es": "Con 15 deméritos en un semestre se abre un Student Review Board (SRB). El resultado puede ir desde una plática hasta la expulsión. Asistir es obligatorio y se invita a tus papás." }, "src": "Student Handbook" },
+      { "text": { "en": "Demerits reset each semester.", "es": "Los deméritos se reinician cada semestre." }, "src": "Student Handbook" },
+      { "text": { "en": "Merits recognize good conduct, academic excellence, leadership and participation. Faculty share both merits and demerits with your parents.", "es": "Los méritos reconocen buena conducta, excelencia académica, liderazgo y participación. Los maestros comparten méritos y deméritos con tus papás." }, "src": "Student Handbook" }
+    ],
+    "corrective": {
+      "items": [
+        { "en": "Walking Tour: 40 minutes of marching, usually in the early evening (Corps of Cadets)", "es": "Walking Tour: 40 minutos marchando, casi siempre al inicio de la noche (Corps of Cadets)" },
+        { "en": "PT session: fitness activities overseen by staff (Corps of Cadets)", "es": "PT session: ejercicio supervisado por el staff (Corps of Cadets)" },
+        { "en": "Extra duties or kitchen duty, in your free time", "es": "Deberes extra o trabajo en cocina, en tu tiempo libre" },
+        { "en": "Restriction — Tier 1: campus · Tier 2: building (stay in dorm) · Tier 3: your room", "es": "Restricción — Tier 1: campus · Tier 2: edificio (quedarte en el dorm) · Tier 3: tu cuarto" },
+        { "en": "Weekend restriction, loss of phone/computer, loss of rank or leadership opportunity", "es": "Restricción de fin de semana, perder celular/computadora, perder rango u oportunidades de liderazgo" },
+        { "en": "Counseling, student contracts, writing assignments and other support", "es": "Pláticas, contratos de conducta, trabajos escritos y otros apoyos" }
+      ],
+      "src": "Student Handbook"
+    }
+  },
+  "gpa": {
+    "note": { "en": "These privileges apply during study hours, Monday–Thursday.", "es": "Estos privilegios aplican en las horas de estudio, de lunes a jueves." },
+    "src": "Student Handbook",
+    "tiers": [
+      { "range": "3.49 & below", "items": [
+        { "en": "Cell phone turned in to the RFO/TAC office", "es": "Celular entregado en la oficina de RFO/TAC" },
+        { "en": "Dress: SJN PTs", "es": "Ropa: SJN PTs" },
+        { "en": "Main room light on", "es": "Luz principal del cuarto encendida" } ] },
+      { "range": "3.50 – 3.79", "items": [
+        { "en": "First 1.5 hours of study hours mandatory", "es": "Primeras 1.5 horas de estudio obligatorias" },
+        { "en": "Dress: SJN PTs", "es": "Ropa: SJN PTs" },
+        { "en": "Last 30 minutes: electronics \"for fun\" allowed", "es": "Últimos 30 minutos: electrónicos \"for fun\" permitidos" } ] },
+      { "range": "3.80 – 3.99", "items": [
+        { "en": "First 30 minutes of study hours mandatory", "es": "Primeros 30 minutos de estudio obligatorios" },
+        { "en": "Dress: SJN PTs", "es": "Ropa: SJN PTs" },
+        { "en": "Nap time: 1 hour", "es": "Siesta: 1 hora" },
+        { "en": "Use of the floor lounge", "es": "Uso del lounge del piso" },
+        { "en": "Electronics \"for fun\" allowed", "es": "Electrónicos \"for fun\" permitidos" } ] },
+      { "range": "4.0 or higher", "items": [
+        { "en": "No mandatory study hours", "es": "Sin horas de estudio obligatorias" },
+        { "en": "Dress: SJN PTs", "es": "Ropa: SJN PTs" },
+        { "en": "Nap time: 1.5 hours — must attend Taps Accountability", "es": "Siesta: 1.5 horas; debes ir a Taps Accountability" },
+        { "en": "Use of the floor lounge", "es": "Uso del lounge del piso" },
+        { "en": "Electronics \"for fun\" allowed", "es": "Electrónicos \"for fun\" permitidos" },
+        { "en": "Town pass: 1 per week", "es": "Town pass: 1 por semana" },
+        { "en": "Food ordering: 1 time per week", "es": "Pedir comida: 1 vez por semana" } ] }
+    ]
+  },
+  "hair": {
+    "intro": { "en": "SJN follows Army JROTC guidelines (Army Regulation 670-1). Haircuts follow AR 670-1 and SJN Corps of Cadets Regulation #1.", "es": "SJN sigue los lineamientos de Army JROTC (Army Regulation 670-1). Los cortes siguen AR 670-1 y la SJN Corps of Cadets Regulation #1." },
+    "introSrc": "Arrival Guide · Student Handbook",
+    "groups": [
+      { "id": "general", "title": { "en": "Everyone", "es": "Todos" }, "src": "Arrival Guide", "items": [
+        { "en": "Clean, neat and professional; must not interfere with military headgear.", "es": "Limpio, ordenado y profesional; no debe estorbar al usar la gorra o el sombrero militar." },
+        { "en": "No extreme, eccentric or faddish hairstyles.", "es": "Nada de peinados extremos, excéntricos o de moda pasajera." },
+        { "en": "Natural colors only — no blue, green, purple, pink, orange or fluorescent colors.", "es": "Solo colores naturales: nada de azul, verde, morado, rosa, naranja o fluorescentes." },
+        { "en": "No designs, patterns or multiple cuts in the hair.", "es": "Nada de diseños, figuras o varios cortes en el pelo." } ] },
+      { "id": "male", "title": { "en": "Male standards", "es": "Estándares para hombres" }, "src": "Arrival Guide", "items": [
+        { "en": "Neatly groomed with a tapered appearance.", "es": "Bien arreglado y con apariencia rebajada (tapered)." },
+        { "en": "Hair does not touch the ears, eyebrows or collar.", "es": "El pelo no toca las orejas, las cejas ni el cuello de la camisa." },
+        { "en": "No mohawks or similar styles.", "es": "Nada de mohawks ni estilos parecidos." },
+        { "en": "Sideburns no lower than the bottom of the ear opening.", "es": "Patillas no más abajo de la parte baja del oído." },
+        { "en": "One straight part allowed; no shapes or designs cut into hair or scalp.", "es": "Se permite una raya recta; nada de figuras o diseños cortados en el pelo o el cuero cabelludo." },
+        { "en": "No braids, cornrows, twists, dreadlocks or locks — in uniform or civilian clothes.", "es": "Nada de trenzas, cornrows, twists, dreadlocks o locks, con uniforme o ropa civil." },
+        { "en": "Clean-shaven unless otherwise authorized.", "es": "Bien rasurado, salvo autorización." } ] },
+      { "id": "female", "title": { "en": "Female standards", "es": "Estándares para mujeres" }, "src": "Arrival Guide", "items": [
+        { "en": "Neat, professional, and allows proper wear of all headgear.", "es": "Ordenado, profesional y que permita usar bien cualquier gorra o sombrero." },
+        { "en": "Short, medium and long styles are allowed if they stay neat.", "es": "Se permite pelo corto, medio y largo si se mantiene ordenado." },
+        { "en": "Secured in a bun, single ponytail, two braids or a single braid — neat, conservative, no excessive bulk.", "es": "Recogido en chongo, una cola de caballo, dos trenzas o una trenza: ordenado, sobrio y sin demasiado volumen." },
+        { "en": "Multiple locs, braids, twists or cornrows may come together in one or two braids or a single ponytail.", "es": "Varios locs, trenzas, twists o cornrows pueden juntarse en una o dos trenzas o en una cola de caballo." },
+        { "en": "Braids and ponytails down the center of the back may not pass the bottom of the shoulder blades at attention.", "es": "Trenzas y colas por el centro de la espalda no pueden pasar la parte baja de los omóplatos en posición de firmes." },
+        { "en": "No unbalanced, exaggerated or decorative styles.", "es": "Nada de peinados disparejos, exagerados o decorativos." } ] },
+      { "id": "appearance", "title": { "en": "General appearance", "es": "Apariencia general" }, "src": "Student Handbook", "items": [
+        { "en": "No tongue, body, facial or other piercings.", "es": "Nada de piercings en lengua, cuerpo, cara u otros." },
+        { "en": "When authorized, one earring per ear, not past the earlobe.", "es": "Cuando se autoriza, un arete por oreja, sin pasar del lóbulo." },
+        { "en": "One single necklace and one bracelet may be worn.", "es": "Se puede usar un solo collar y una pulsera." },
+        { "en": "No sunglasses or hats indoors.", "es": "Nada de lentes de sol ni gorras adentro." } ] }
+    ]
+  },
+  "passes": {
+    "items": [
+      { "id": "town", "icon": "walk", "name": { "en": "Town Pass", "es": "Town Pass" },
+        "length": { "en": "Up to 2 hours", "es": "Hasta 2 horas" },
+        "when": { "en": "Friday, Saturday, Sunday (4.0 GPA: also Mon–Thu, with permission)", "es": "Viernes, sábado y domingo (con 4.0 de GPA: también lun–jue, con permiso)" },
+        "who": { "en": "Approved by your RFO/TAC (Resident Life)", "es": "Lo aprueba tu RFO/TAC (Resident Life)" },
+        "wear": { "en": "St. John's attire: Khaki and Polo", "es": "Ropa de St. John's: Khaki and Polo" } },
+      { "id": "day", "icon": "sun-high", "name": { "en": "Day Pass", "es": "Day Pass" },
+        "length": { "en": "Up to 6 hours", "es": "Hasta 6 horas" },
+        "when": { "en": "Saturday or Sunday, 12:00–9:00 PM", "es": "Sábado o domingo, 12:00–9:00 PM" },
+        "who": { "en": "Authorized by your parents; entered in Reach by your RFO/TAC", "es": "Lo autorizan tus papás; tu RFO/TAC lo registra en Reach" },
+        "wear": { "en": "St. John's attire or appropriate civilian clothes", "es": "Ropa de St. John's o ropa civil apropiada" } },
+      { "id": "weekend", "icon": "moon", "name": { "en": "Weekend Leave", "es": "Weekend Leave" },
+        "length": { "en": "Overnight", "es": "Con noche fuera" },
+        "when": { "en": "Friday 4:00 PM to Sunday 7:00 PM (times may change for mandatory events)", "es": "Viernes 4:00 PM a domingo 7:00 PM (puede cambiar por eventos obligatorios)" },
+        "who": { "en": "Authorized by your parents in Reach. Leaving with another student or their parent? Both sets of parents approve in Reach.", "es": "Lo autorizan tus papás en Reach. ¿Sales con otro estudiante o con sus papás? Los papás de ambos aprueban en Reach." },
+        "wear": { "en": "St. John's attire or appropriate civilian clothes", "es": "Ropa de St. John's o ropa civil apropiada" } }
+    ],
+    "rules": [
+      { "en": "Sign yourself out in Reach before leaving and sign back in as soon as you return.", "es": "Regístrate de salida en Reach antes de irte y de regreso en cuanto vuelvas." },
+      { "en": "Only family members (siblings 18+) or adults 21+ authorized in writing can sign you out.", "es": "Solo familiares (hermanos de 18+) o adultos de 21+ autorizados por escrito pueden sacarte." },
+      { "en": "Back on campus while on leave? Tell your RFO/TAC.", "es": "¿Regresas al campus estando de salida? Avísale a tu RFO/TAC." },
+      { "en": "Uber/Lyft only with written parent AND written staff approval, for essential trips. Use school transportation when available.", "es": "Uber/Lyft solo con aprobación por escrito de tus papás Y del staff, para viajes necesarios. Usa el transporte de la escuela cuando haya." },
+      { "en": "Closed weekends: leave only with approval from the Dean of Students.", "es": "Closed weekends: solo sales con aprobación del Dean of Students." },
+      { "en": "Don't leave if you volunteered for an event you must attend.", "es": "No salgas si te ofreciste para un evento al que debes ir." }
+    ],
+    "src": "Student Handbook"
+  },
+  "offlimits": {
+    "text": { "en": "Off-limits without staff supervision outside scheduled hours: classroom buildings, Welles Dining Hall, Mouso Hall, Armory/Rifle Range, Campus Store, athletic fields after dusk, Farrand Hall Gymnasium, Rappelling Tower, Obstacle Course, and all non-SJN properties around the Academy.", "es": "Prohibidos sin supervisión del staff fuera de horario: edificios de clases, Welles Dining Hall, Mouso Hall, Armory/Rifle Range, Campus Store, campos deportivos después del anochecer, Farrand Hall Gymnasium, Rappelling Tower, Obstacle Course y todas las propiedades que no son de SJN alrededor de la Academia." },
+    "src": "Student Handbook"
+  }
+}

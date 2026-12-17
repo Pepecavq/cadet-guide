@@ -1,0 +1,334 @@
+{
+ "buildings": [
+  {
+   "id": "dekoven",
+   "name": "DeKoven Hall",
+   "num": "4",
+   "kind": "barracks",
+   "icon": "building",
+   "pin": [
+    576,
+    488
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Barracks — living quarters.",
+      "es": "Barracas: dormitorios."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Reception is here on the campus map; the Command Post is the front desk by the west entrance.",
+      "es": "En el mapa la Reception está aquí; el Command Post es el escritorio de entrada junto a la puerta oeste."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "The mailroom is in DeKoven Hall.",
+      "es": "El mailroom está en DeKoven Hall."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "commandpost",
+   "name": "Command Post",
+   "kind": "service",
+   "icon": "map-pin-check",
+   "pin": [
+    555,
+    507
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Front desk in DeKoven by the west entrance.",
+      "es": "El escritorio de entrada de DeKoven, junto a la puerta oeste."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Visitors check in and out here.",
+      "es": "Las visitas se registran aquí al llegar y al irse."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Locked out of your barracks? Go to the Command Post and your RFO/TAC will be radioed.",
+      "es": "¿Te quedaste fuera de tu barraca? Ve al Command Post y llamarán por radio a tu RFO/TAC."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Food deliveries can arrive here, at the Beacon, or outside Scott Johnston on Exeter Street.",
+      "es": "Las entregas de comida pueden llegar aquí, al Beacon o afuera de Scott Johnston en Exeter Street."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "scottjohnston",
+   "name": "Scott Johnston / Hazelwood Hall",
+   "num": "7",
+   "kind": "barracks",
+   "icon": "building",
+   "pin": [
+    449,
+    547
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Barracks — living quarters.",
+      "es": "Barracas: dormitorios."
+     },
+     "src": "Arrival Guide"
+    }
+   ]
+  },
+  {
+   "id": "smythe",
+   "name": "Smythe Hall",
+   "num": "2",
+   "kind": "barracks",
+   "icon": "building",
+   "pin": [
+    556,
+    397
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Barracks — living quarters.",
+      "es": "Barracas: dormitorios."
+     },
+     "src": "Arrival Guide"
+    }
+   ]
+  },
+  {
+   "id": "mess",
+   "name": "Mess Hall — Welles Dining Hall",
+   "num": "4",
+   "kind": "service",
+   "icon": "soup",
+   "pin": [
+    548,
+    532
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Dining area. Boarding students get breakfast, lunch and dinner every day.",
+      "es": "Comedor. Los internos reciben desayuno, comida y cena todos los días."
+     },
+     "src": "Arrival Guide · Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Sit with your company, or as leadership or staff direct. Clear your own table and take dishes to the mess hall window.",
+      "es": "Siéntate con tu compañía o donde indiquen los líderes o el staff. Limpia tu mesa y lleva los platos a la ventana del mess hall."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "No phones, headphones or computers in the mess hall during meals.",
+      "es": "Nada de celulares, audífonos ni computadoras en el mess hall durante las comidas."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "chapel",
+   "name": "Noble Victory Memorial Chapel",
+   "num": "3",
+   "kind": "service",
+   "icon": "building-church",
+   "pin": [
+    536,
+    370
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Religious services and gatherings.",
+      "es": "Servicios religiosos y reuniones."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "No phone use in chapel.",
+      "es": "No se usa el celular en la capilla."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "farrand",
+   "name": "Farrand Hall Gymnasium",
+   "num": "1",
+   "kind": "service",
+   "icon": "ball-football",
+   "pin": [
+    611,
+    422
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Physical fitness and sports. Gerber Pool is next to it on the map.",
+      "es": "Ejercicio y deportes. En el mapa, Gerber Pool está junto al gimnasio."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Sneakers in the gym — no street shoes.",
+      "es": "Tenis en el gimnasio; nada de zapatos de calle."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Off-limits without supervision.",
+      "es": "Prohibido sin supervisión."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "tlc",
+   "name": "Library / TLC",
+   "kind": "service",
+   "icon": "book-2",
+   "pin": null,
+   "facts": [
+    {
+     "text": {
+      "en": "Study and research resources.",
+      "es": "Recursos para estudiar e investigar."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "The Learning Commons (TLC) is open for students to work during study hours; TLC staff and your TAC/RFO take accountability.",
+      "es": "El Learning Commons (TLC) está abierto para trabajar en study hours; el staff del TLC y tu TAC/RFO pasan lista."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Not marked on the campus map — ask during your campus tour.",
+      "es": "No aparece en el mapa del campus; pregunta en tu recorrido."
+     },
+     "src": null
+    }
+   ]
+  },
+  {
+   "id": "infirmary",
+   "name": "Birk Infirmary",
+   "num": "6",
+   "kind": "service",
+   "icon": "first-aid-kit",
+   "pin": [
+    463,
+    609
+   ],
+   "mixed": "infirmary-hours",
+   "facts": [
+    {
+     "text": {
+      "en": "Staffed by nurses to give medication and provide care.",
+      "es": "Con enfermeras que dan medicamentos y atienden."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Ill during the academic day? Report directly to infirmary staff.",
+      "es": "¿Te sientes mal en horario de clases? Ve directo con el staff de la enfermería."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "beacon",
+   "name": "The Beacon",
+   "kind": "landmark",
+   "icon": "building-lighthouse",
+   "pin": [
+    562,
+    464
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Central location used for meeting others. On the map it stands on Guard Path, between Smythe Hall and DeKoven Hall.",
+      "es": "Punto central para reunirse. En el mapa está en Guard Path, entre Smythe Hall y DeKoven Hall."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Athletes report to their coaches at the Beacon by 3:50 pm for accountability.",
+      "es": "Los deportistas se presentan con sus coaches en el Beacon a las 3:50 pm para pasar lista."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "store",
+   "name": "Campus Store",
+   "num": "8",
+   "kind": "service",
+   "icon": "package",
+   "pin": [
+    475,
+    634
+   ],
+   "facts": [
+    {
+     "text": {
+      "en": "Uniforms, laundry, supplies and SJN wear: (262) 646-7133.",
+      "es": "Uniformes, lavandería, materiales y ropa SJN: (262) 646-7133."
+     },
+     "src": "Arrival Guide"
+    }
+   ]
+  }
+ ],
+ "evac": [
+  {
+   "text": {
+    "en": "Fire: evacuate to the assembly area inside the track area.",
+    "es": "Incendio: evacuar al punto de reunión dentro del área de la pista."
+   },
+   "src": "Student Handbook (Emergency At-A-Glance)"
+  },
+  {
+   "text": {
+    "en": "Bomb threat: evacuate to the assembly area at the football field.",
+    "es": "Amenaza de bomba: evacuar al punto de reunión en el campo de football."
+   },
+   "src": "Student Handbook (Emergency At-A-Glance)"
+  }
+ ],
+ "address": "1101 Genesee Street, Delafield, WI 53018"
+}

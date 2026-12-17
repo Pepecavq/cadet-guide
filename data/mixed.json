@@ -1,0 +1,361 @@
+{
+  "infirmary-hours": {
+    "topic": {
+      "en": "Infirmary hours",
+      "es": "Horario de la enfermería"
+    },
+    "sources": [
+      {
+        "doc": "Infirmary Policies (rev. 8/10/26)",
+        "text": {
+          "en": "Monday–Thursday 8 AM–4 PM, Friday 8 AM–2:30 PM. Saturday and Sunday: closed — see a staff member for medical help.",
+          "es": "Lunes a jueves 8 AM–4 PM, viernes 8 AM–2:30 PM. Sábado y domingo: cerrada; busca a un miembro del staff si necesitas ayuda médica."
+        }
+      },
+      {
+        "doc": "Arrival Guide · Student Handbook",
+        "text": {
+          "en": "Weekdays 7:00 AM–4:00 PM, Saturday 10:00 AM–6:00 PM, Sunday 1:00 PM–6:00 PM.",
+          "es": "Entre semana 7:00 AM–4:00 PM, sábado 10:00 AM–6:00 PM, domingo 1:00 PM–6:00 PM."
+        }
+      }
+    ]
+  },
+  "late-fee": {
+    "topic": {
+      "en": "Late fee for break travel",
+      "es": "Recargo por avisar tarde un viaje de vacaciones"
+    },
+    "sources": [
+      {
+        "doc": "Arrival Guide",
+        "text": {
+          "en": "Requests made within seven days of a major leave incur a $30 late fee.",
+          "es": "Las solicitudes hechas dentro de los siete días antes de una salida mayor tienen un recargo de $30."
+        }
+      },
+      {
+        "doc": "Transportation Details (4 DEC 26)",
+        "text": {
+          "en": "Departure and return details are due two weeks before the break starts; missing that deadline means a $50 late arrangement fee.",
+          "es": "Los datos de ida y regreso se entregan dos semanas antes de que empiece la vacación; si no, hay un recargo de $50."
+        }
+      }
+    ]
+  },
+  "break-notice": {
+    "topic": {
+      "en": "How early to submit break travel plans",
+      "es": "Con cuánta anticipación entregar los planes de vacaciones"
+    },
+    "sources": [
+      {
+        "doc": "Transportation Details (4 DEC 26) · Arrival Guide",
+        "text": {
+          "en": "Two weeks before the start of the break.",
+          "es": "Dos semanas antes de que empiece la vacación."
+        }
+      },
+      {
+        "doc": "Student Handbook (Travel Forms)",
+        "text": {
+          "en": "Submit break plans in REACH at least three (3) weeks before the break starts.",
+          "es": "Entregar los planes en REACH al menos tres (3) semanas antes de que empiece la vacación."
+        }
+      }
+    ]
+  },
+  "friday-lights": {
+    "topic": {
+      "en": "Lights out on Friday",
+      "es": "Luces fuera el viernes"
+    },
+    "sources": [
+      {
+        "doc": "Daily Schedule (6/15/2026)",
+        "text": {
+          "en": "Friday lights out: 10:00 PM (high school).",
+          "es": "Luces fuera el viernes: 10:00 PM (high school)."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "Weekends (Friday–Saturday): lights out at 12:00 (midnight).",
+          "es": "Fines de semana (viernes y sábado): luces fuera a las 12:00 (medianoche)."
+        }
+      }
+    ]
+  },
+  "study-hours": {
+    "topic": {
+      "en": "Study hours times",
+      "es": "Horario de las horas de estudio"
+    },
+    "sources": [
+      {
+        "doc": "Daily Schedule (6/15/2026)",
+        "text": {
+          "en": "7:30–9:30 PM for high school, all year.",
+          "es": "7:30–9:30 PM para high school, todo el año."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "7:30–9:30 PM during the first month; starting in October, 7:00–9:00 PM.",
+          "es": "7:30–9:30 PM el primer mes; a partir de octubre, 7:00–9:00 PM."
+        }
+      }
+    ]
+  },
+  "sunday-study": {
+    "topic": {
+      "en": "Study hours on Sunday",
+      "es": "Horas de estudio el domingo"
+    },
+    "sources": [
+      {
+        "doc": "Daily Schedule (6/15/2026)",
+        "text": {
+          "en": "Sunday has study hours, 7:30–9:30 PM (high school).",
+          "es": "El domingo hay horas de estudio, 7:30–9:30 PM (high school)."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "Mandatory study hours are Monday through Thursday.",
+          "es": "Las horas de estudio obligatorias son de lunes a jueves."
+        }
+      }
+    ]
+  },
+  "extension-cords": {
+    "topic": {
+      "en": "Extension cords",
+      "es": "Extensiones eléctricas"
+    },
+    "sources": [
+      {
+        "doc": "Unauthorized List",
+        "text": {
+          "en": "Not allowed: extension cords not approved by the school.",
+          "es": "No se permiten: extensiones no aprobadas por la escuela."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "Not allowed: extension cords (no exception listed).",
+          "es": "No se permiten: extensiones (sin excepción)."
+        }
+      }
+    ]
+  },
+  "led-strips": {
+    "topic": {
+      "en": "LED light strips",
+      "es": "Tiras de luz LED"
+    },
+    "sources": [
+      {
+        "doc": "Unauthorized List",
+        "text": {
+          "en": "Not allowed: self-adhesive LED light strips.",
+          "es": "No se permiten: tiras LED autoadheribles."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "Not allowed: LED lighting strips (all).",
+          "es": "No se permiten: tiras de luz LED (todas)."
+        }
+      }
+    ]
+  },
+  "aerosols": {
+    "topic": {
+      "en": "Aerosol sprays",
+      "es": "Aerosoles"
+    },
+    "sources": [
+      {
+        "doc": "Unauthorized List",
+        "text": {
+          "en": "Not allowed: aerosol sprays not approved by the school.",
+          "es": "No se permiten: aerosoles no aprobados por la escuela."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "Not allowed: aerosol propellants or bug sprays (no exception listed).",
+          "es": "No se permiten: aerosoles o repelentes en spray (sin excepción)."
+        }
+      }
+    ]
+  },
+  "room-meds": {
+    "topic": {
+      "en": "Medications in your room",
+      "es": "Medicinas en el cuarto"
+    },
+    "sources": [
+      {
+        "doc": "Arrival Guide",
+        "text": {
+          "en": "No medications in dorm rooms except inhalers and acne skin creams.",
+          "es": "No se permiten medicinas en el cuarto, excepto inhaladores y cremas para el acné."
+        }
+      },
+      {
+        "doc": "Infirmary Policies (rev. 8/10/26)",
+        "text": {
+          "en": "No medications in your room unless approved. All medications, supplements and vitamins are stored in the Infirmary.",
+          "es": "No se permiten medicinas en el cuarto salvo aprobación. Todas las medicinas, suplementos y vitaminas se guardan en la enfermería."
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "No self-administering without permission, except emergency medications like asthma inhalers or epinephrine autoinjectors (EpiPen). Students with life-threatening allergies must carry their EpiPen.",
+          "es": "No se toman medicinas por cuenta propia sin permiso, excepto las de emergencia como inhaladores para asma o autoinyectores de epinefrina (EpiPen). Quien tenga alergias graves debe traer consigo su EpiPen."
+        }
+      }
+    ]
+  },
+  "vape-class": {
+    "topic": {
+      "en": "Vapes: Class II or Class I?",
+      "es": "Vapes: ¿Clase II o Clase I?"
+    },
+    "sources": [
+      {
+        "doc": "Beacon Notes · Student Handbook",
+        "text": {
+          "en": "Possession or use of e-cigarettes, vapes or nicotine products is a Class II offense (5 demerits).",
+          "es": "Tener o usar cigarros electrónicos, vapes o productos con nicotina es una falta Clase II (5 deméritos)."
+        }
+      },
+      {
+        "doc": "Student Handbook (same page)",
+        "text": {
+          "en": "Selling, possessing or distributing illegal substances, \"such as drugs or vape products\", on campus is a Class I offense (10 demerits).",
+          "es": "Vender, tener o distribuir sustancias ilegales, \"such as drugs or vape products\", en el campus es una falta Clase I (10 deméritos)."
+        }
+      }
+    ]
+  },
+  "athletic-eligibility": {
+    "topic": {
+      "en": "What makes you ineligible to compete",
+      "es": "Qué te deja sin poder competir"
+    },
+    "sources": [
+      {
+        "doc": "Student Handbook · Athletic Code of Conduct (first version)",
+        "text": {
+          "en": "A GPA below 2.0: ineligible to compete for 15 school days. Practice is still mandatory.",
+          "es": "GPA menor a 2.0: no puedes competir durante 15 días de clases. El entrenamiento sigue siendo obligatorio."
+        }
+      },
+      {
+        "doc": "Athletic Code of Conduct (second version, same PDF)",
+        "text": {
+          "en": "Any failing grade (F): immediately ineligible; eligibility can return after 15 school days.",
+          "es": "Cualquier F: quedas sin poder competir de inmediato; puedes volver después de 15 días de clases."
+        }
+      }
+    ]
+  },
+  "athletic-penalties": {
+    "topic": {
+      "en": "Sports suspensions for drug violations",
+      "es": "Suspensiones deportivas por drogas"
+    },
+    "sources": [
+      {
+        "doc": "Athletic Code of Conduct (6/30/2026)",
+        "text": {
+          "en": "1st violation 25% of scheduled contests, 2nd 40%, 3rd 75% (alcohol, tobacco, vapes, drugs).",
+          "es": "1.ª falta 25% de los partidos, 2.ª 40%, 3.ª 75% (alcohol, tabaco, vapes, drogas)."
+        }
+      },
+      {
+        "doc": "Student Handbook (THC violations)",
+        "text": {
+          "en": "1st offense 25% of competitions this season; 2nd offense 50% of remaining competitions plus one-week suspension; 3rd offense dismissal for the rest of the quarter or semester.",
+          "es": "1.ª falta 25% de las competencias de la temporada; 2.ª falta 50% de las restantes más una semana de suspensión; 3.ª falta expulsión por el resto del trimestre o semestre."
+        }
+      }
+    ]
+  },
+  "amici": {
+    "topic": {
+      "en": "Alma Mater lyrics",
+      "es": "Letra del Alma Mater"
+    },
+    "sources": [
+      {
+        "doc": "Beacon Notes",
+        "text": {
+          "en": "\"Our strong band can ne'er be broken\" … \"Shall be found unwavering true\" … \"Then let us prove in word and deed\"",
+          "es": "\"Our strong band can ne'er be broken\" … \"Shall be found unwavering true\" … \"Then let us prove in word and deed\""
+        }
+      },
+      {
+        "doc": "Student Handbook",
+        "text": {
+          "en": "\"Our strong bond can be ne'er be broken\" … \"Shall be found unway-ring true\" … \"Then let us prove in work and deed\"",
+          "es": "\"Our strong bond can be ne'er be broken\" … \"Shall be found unway-ring true\" … \"Then let us prove in work and deed\""
+        }
+      }
+    ]
+  },
+  "stem-math": {
+    "topic": {
+      "en": "STEM Honors math course",
+      "es": "Materia de mate para STEM Honors"
+    },
+    "sources": [
+      {
+        "doc": "Academic Guide · Graduation Requirements table (p.3)",
+        "text": {
+          "en": "Courses: AP Precalc or AP Calculus.",
+          "es": "Materias: AP Precalc o AP Calculus."
+        }
+      },
+      {
+        "doc": "Academic Guide · Mathematics page",
+        "text": {
+          "en": "Courses: AP Precalculus OR AP Calculus/College Maths.",
+          "es": "Materias: AP Precalculus O AP Calculus/College Maths."
+        }
+      }
+    ]
+  },
+  "honors-diplomas": {
+    "topic": {
+      "en": "How many honors diplomas",
+      "es": "Cuántos diplomas de honors hay"
+    },
+    "sources": [
+      {
+        "doc": "Student Handbook (p.7)",
+        "text": {
+          "en": "Three honors diplomas: the AP Capstone Diploma, SJNA STEM Honors and SJNA Humanities Honors.",
+          "es": "Tres diplomas de honors: AP Capstone Diploma, SJNA STEM Honors y SJNA Humanities Honors."
+        }
+      },
+      {
+        "doc": "Academic Guide (p.3)",
+        "text": {
+          "en": "Two honors diplomas: STEM Honors and Humanities Honors. AP Capstone is described separately as a College Board program.",
+          "es": "Dos diplomas de honors: STEM Honors y Humanities Honors. AP Capstone se describe aparte como programa del College Board."
+        }
+      }
+    ]
+  }
+}

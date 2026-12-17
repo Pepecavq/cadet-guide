@@ -1,0 +1,708 @@
+{
+ "cards": [
+  {
+   "id": "tac",
+   "icon": "user-star",
+   "title": {
+    "en": "Your TAC",
+    "es": "Tu TAC"
+   },
+   "big": {
+    "en": "Trainer · Advisor · Coach",
+    "es": "Trainer · Advisor · Coach"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Each company has at least one primary TAC: mentors and leaders who work with cadets outside the classroom.",
+      "es": "Cada company tiene al menos un TAC principal: mentores y líderes que trabajan con los cadetes fuera del salón."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "They look after cadet safety, reinforce Corps standards and help you build leadership, character, self-discipline and responsibility.",
+      "es": "Cuidan la seguridad de los cadetes, refuerzan los estándares del Corps y te ayudan a desarrollar liderazgo, carácter, autodisciplina y responsabilidad."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Your TAC should be one of your family's first points of contact for questions or concerns.",
+      "es": "Tu TAC debe ser uno de los primeros contactos de tu familia para dudas o preocupaciones."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "RFO = Resident Faculty Officer. The email rfos@stjohnsnorthwestern.org reaches all of the TACs.",
+      "es": "RFO = Resident Faculty Officer. El correo rfos@stjohnsnorthwestern.org le llega a todos los TAC."
+     },
+     "src": "Beacon Notes · Arrival Guide"
+    }
+   ]
+  },
+  {
+   "id": "reach",
+   "icon": "map-pin-check",
+   "title": {
+    "en": "REACH",
+    "es": "REACH"
+   },
+   "big": {
+    "en": "Check in · sign up · travel",
+    "es": "Check in · inscripciones · viajes"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Use REACH to sign up for activities and to check in and out of buildings on campus.",
+      "es": "Usa REACH para inscribirte en actividades y registrar entradas y salidas de los edificios del campus."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Tap in with REACH everywhere you go when reporting to clubs, activities or sports.",
+      "es": "Registra tu llegada en REACH a donde vayas: clubs, actividades o deportes."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "REACH also handles travel, transportation and passes. A member of the Resident Life team helps you learn it.",
+      "es": "REACH también maneja viajes, transporte y pases. Alguien del equipo de Resident Life te ayuda a aprenderlo."
+     },
+     "src": "Arrival Guide"
+    }
+   ],
+   "link": {
+    "href": "#rules/passes",
+    "en": "Passes and leave",
+    "es": "Pases y salidas"
+   }
+  },
+  {
+   "id": "reveille",
+   "icon": "news",
+   "title": {
+    "en": "Reveille",
+    "es": "Reveille"
+   },
+   "big": {
+    "en": "Weekly news email · every Friday",
+    "es": "Correo semanal · cada viernes"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Watch for it every Friday during the school year — it contains important information.",
+      "es": "Búscalo cada viernes durante el año escolar: trae información importante."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Next week's uniform is announced in Reveille. Knowing the daily uniform is your responsibility.",
+      "es": "El uniforme de la siguiente semana se anuncia en el Reveille. Saber el uniforme de cada día es tu responsabilidad."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "icon": "device-mobile",
+   "title": {
+    "en": "Cell phone",
+    "es": "Celular"
+   },
+   "big": {
+    "en": "Not used or visible during the academic day",
+    "es": "Ni se usa ni se ve en el día académico"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "No phones, headphones or earbuds — used or visible — from first bell to final dismissal, at all meals, and on academic-day field trips.",
+      "es": "Nada de celular, audífonos ni earbuds, ni en uso ni a la vista, desde la primera campana hasta la salida, en todas las comidas y en excursiones del día académico."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Keep it in your room or backpack, silenced or off.",
+      "es": "Guárdalo en tu cuarto o en la mochila, en silencio o apagado."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Urgent call during the day? Ask your teacher for permission to go to the Academic Office.",
+      "es": "¿Llamada urgente durante el día? Pide permiso a tu maestro para ir a la Academic Office."
+     },
+     "src": "Student Handbook"
+    }
+   ],
+   "steps": {
+    "title": {
+     "en": "Consequences",
+     "es": "Consecuencias"
+    },
+    "items": [
+     {
+      "en": "1st: held by the teacher until the end of the academic day",
+      "es": "1.ª: lo guarda el maestro hasta el final del día académico"
+     },
+     {
+      "en": "2nd: held overnight by the Academic Office; parent notified",
+      "es": "2.ª: lo guarda la Academic Office toda la noche; se avisa a tus papás"
+     },
+     {
+      "en": "3rd: held by the Dean of Students for one week; parent notified",
+      "es": "3.ª: lo guarda el Dean of Students una semana; se avisa a tus papás"
+     },
+     {
+      "en": "4th: conference with parents required",
+      "es": "4.ª: junta obligatoria con tus papás"
+     }
+    ],
+    "src": "Student Handbook"
+   },
+   "link": {
+    "href": "#rules",
+    "en": "Rules",
+    "es": "Reglas"
+   }
+  },
+  {
+   "id": "cash",
+   "icon": "cash",
+   "title": {
+    "en": "Cash",
+    "es": "Efectivo"
+   },
+   "big": {
+    "en": "$40 max",
+    "es": "Máximo $40"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Carry no more than $40 in cash. You are responsible for your valuables; each student has an area to lock up belongings.",
+      "es": "No traigas más de $40 en efectivo. Eres responsable de tus cosas de valor; cada estudiante tiene un lugar para guardarlas con llave."
+     },
+     "src": "Arrival Guide · Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Do not lend or borrow money — cash, credit cards or anything of value — from other students or staff.",
+      "es": "No prestes ni pidas prestado dinero (efectivo, tarjetas o cualquier cosa de valor) a otros estudiantes ni al staff."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "meds",
+   "icon": "pill",
+   "title": {
+    "en": "Medicines",
+    "es": "Medicinas"
+   },
+   "big": {
+    "en": "Kept and given by the Infirmary",
+    "es": "Las guarda y entrega la enfermería"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "All medications, supplements and vitamins are stored in the Infirmary and given by the nurse (RN). After hours, daily meds come from the RN or your TAC/RFO.",
+      "es": "Todas las medicinas, suplementos y vitaminas se guardan en la enfermería y las da la enfermera (RN). Fuera de horario, las medicinas diarias te las da la RN o tu TAC/RFO."
+     },
+     "src": "Infirmary Policies"
+    },
+    {
+     "text": {
+      "en": "Showing up for med pass is your responsibility. Repeated no-shows can mean demerits or Infirmary service hours.",
+      "es": "Presentarte al med pass es tu responsabilidad. Faltar varias veces puede traer deméritos u horas de servicio en la enfermería."
+     },
+     "src": "Infirmary Policies"
+    },
+    {
+     "text": {
+      "en": "Life-threatening allergies: you must carry your EpiPen. Tell the dining hall staff and the Infirmary about food allergies.",
+      "es": "Alergias graves: debes traer contigo tu EpiPen. Avisa de tus alergias a la comida al personal del comedor y a la enfermería."
+     },
+     "src": "Student Handbook"
+    }
+   ],
+   "mixed": [
+    "room-meds",
+    "infirmary-hours"
+   ]
+  },
+  {
+   "id": "sports",
+   "icon": "ball-football",
+   "title": {
+    "en": "Sports & activities",
+    "es": "Deportes y actividades"
+   },
+   "big": {
+    "en": "At least 2 sports a year",
+    "es": "Al menos 2 deportes al año"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Every student takes part in at least 2 sports during the school year: varsity, JV, organized intramural or club sports, or a co-op sport.",
+      "es": "Todos participan en al menos 2 deportes durante el año: varsity, JV, intramurales o club organizados, o un deporte en co-op."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "You must be in a club, activity or sport at all times. Not in a sport this season? Join an academic club or other activity.",
+      "es": "Siempre debes estar en un club, actividad o deporte. ¿No estás en un deporte esta temporada? Entra a un club académico u otra actividad."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Athletes report to their coaches at the Beacon by 3:50 PM for accountability.",
+      "es": "Los deportistas se reportan con sus coaches en el Beacon a las 3:50 PM para accountability."
+     },
+     "src": "Student Handbook"
+    }
+   ],
+   "mixed": [
+    "athletic-eligibility",
+    "athletic-penalties"
+   ]
+  },
+  {
+   "id": "id",
+   "icon": "id",
+   "title": {
+    "en": "ID card",
+    "es": "Credencial"
+   },
+   "big": {
+    "en": "Keep it on you · $25 to replace",
+    "es": "Tráela siempre · $25 reponerla"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "ID cards are non-transferable; keep yours on you at all times.",
+      "es": "La credencial es personal; tráela contigo todo el tiempo."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Lost it? Report it right away to your RFO/TAC, Community Lead or the Resident Life Office. A replacement costs $25.",
+      "es": "¿La perdiste? Repórtalo de inmediato a tu RFO/TAC, al Community Lead o a la Resident Life Office. Reponerla cuesta $25."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Locked out of your barracks? Go to the Command Post; they will radio your RFO/TAC.",
+      "es": "¿Te quedaste fuera de tu barraca? Ve al Command Post; ahí llaman por radio a tu RFO/TAC."
+     },
+     "src": "Student Handbook"
+    }
+   ]
+  },
+  {
+   "id": "mail",
+   "icon": "package",
+   "title": {
+    "en": "Mail & packages",
+    "es": "Correo y paquetes"
+   },
+   "big": {
+    "en": "1101 Genesee St, Delafield, WI 53018",
+    "es": "1101 Genesee St, Delafield, WI 53018"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Address: your name, dorm and room number, then 1101 Genesee St, Delafield, WI 53018.",
+      "es": "Dirección: tu nombre, dorm y número de cuarto, y luego 1101 Genesee St, Delafield, WI 53018."
+     },
+     "src": "Arrival Guide"
+    },
+    {
+     "text": {
+      "en": "Mail and packages are handed out in the evening, Monday to Friday. The mailroom is in DeKoven Hall. Packages are opened in front of Resident Life staff, and the unauthorized-items rules apply to them.",
+      "es": "El correo y los paquetes se reparten en la noche, de lunes a viernes. El mailroom está en DeKoven Hall. Los paquetes se abren frente al personal de Resident Life y las reglas de artículos prohibidos también aplican."
+     },
+     "src": "Arrival Guide · Student Handbook"
+    }
+   ],
+   "link": {
+    "href": "#packing",
+    "en": "Prohibited items",
+    "es": "Artículos prohibidos"
+   }
+  },
+  {
+   "id": "grades",
+   "icon": "school",
+   "title": {
+    "en": "Grades",
+    "es": "Calificaciones"
+   },
+   "big": {
+    "en": "40% + 40% + 20% exam",
+    "es": "40% + 40% + 20% examen"
+   },
+   "points": [
+    {
+     "text": {
+      "en": "Two semesters, each split into two quarters. Only the semester grade goes on your official transcript.",
+      "es": "Dos semestres, cada uno dividido en dos quarters. Solo la calificación del semestre va en tu transcript oficial."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "High school semester grade = Quarter (40%) + Quarter (40%) + Semester Exam (20%).",
+      "es": "Calificación del semestre en high school = Quarter (40%) + Quarter (40%) + Semester Exam (20%)."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "GPA uses a 4.0 scale; Honors, AP and College Dual Enrollment courses are weighted on a 5.0 scale. Weighted and unweighted GPA both show on the transcript.",
+      "es": "El GPA usa una escala de 4.0; los cursos Honors, AP y College Dual Enrollment se ponderan en una escala de 5.0. En el transcript salen el GPA ponderado y el no ponderado."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Grades are updated weekly in Veracross — check it routinely. Progress reports go out mid-way through each quarter.",
+      "es": "Las calificaciones se actualizan cada semana en Veracross; revísalo seguido. A mitad de cada quarter se envían reportes de progreso."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Grades are reviewed Q1, S1, Q3 and S2 and at mid-quarter progress reports. You need a GPA above 2.00 and no F's to take part in off-campus events, field trips, weekend trips and other extracurriculars.",
+      "es": "Las calificaciones se revisan en Q1, S1, Q3 y S2 y en los reportes de mitad de quarter. Necesitas un GPA mayor a 2.00 y ninguna F para ir a eventos fuera del campus, excursiones, viajes de fin de semana y otras actividades."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "Dean's List: GPA 3.5–3.79. Dean's List with Honors: 3.8 or higher. Chidester Award: highest year GPA (grades 9–12). Valedictorian and Salutatorian: highest cumulative GPA, seniors with at least two years at SJN.",
+      "es": "Dean's List: GPA de 3.5 a 3.79. Dean's List with Honors: 3.8 o más. Chidester Award: el GPA anual más alto (grados 9–12). Valedictorian y Salutatorian: el GPA acumulado más alto, seniors con al menos dos años en SJN."
+     },
+     "src": "Student Handbook"
+    },
+    {
+     "text": {
+      "en": "You need at least 25 total credits to graduate. Most courses are worth one-half credit per semester.",
+      "es": "Necesitas al menos 25 créditos en total para graduarte. La mayoría de los cursos valen medio crédito por semestre."
+     },
+     "src": "Student Handbook · Academic Guide"
+    },
+    {
+     "text": {
+      "en": "Academic integrity: 1st violation = 0% with a chance to redo for a maximum of 50%; 2nd = 0% with no redo; 3rd = automatic SRB.",
+      "es": "Integridad académica: 1.ª falta = 0% con oportunidad de rehacerlo por un máximo de 50%; 2.ª = 0% sin rehacer; 3.ª = SRB automático."
+     },
+     "src": "Student Handbook"
+    }
+   ],
+   "tables": [
+    {
+     "title": {
+      "en": "Standard Grade Scale",
+      "es": "Standard Grade Scale (escala normal)"
+     },
+     "head": [
+      {
+       "en": "Percent",
+       "es": "Porcentaje"
+      },
+      {
+       "en": "Letter",
+       "es": "Letra"
+      },
+      {
+       "en": "Points",
+       "es": "Puntos"
+      }
+     ],
+     "rows": [
+      [
+       "93-100",
+       "A",
+       "4.0"
+      ],
+      [
+       "90-92",
+       "A-",
+       "3.7"
+      ],
+      [
+       "87-89",
+       "B+",
+       "3.3"
+      ],
+      [
+       "83-86",
+       "B",
+       "3.0"
+      ],
+      [
+       "80-82",
+       "B-",
+       "2.7"
+      ],
+      [
+       "77-79",
+       "C+",
+       "2.3"
+      ],
+      [
+       "73-76",
+       "C",
+       "2.0"
+      ],
+      [
+       "70-72",
+       "C-",
+       "1.7"
+      ],
+      [
+       "67-69",
+       "D+",
+       "1.3"
+      ],
+      [
+       "63-66",
+       "D",
+       "1.0"
+      ],
+      [
+       "60-62",
+       "D-",
+       "0.7"
+      ],
+      [
+       "59/Below",
+       "F",
+       "0"
+      ]
+     ]
+    },
+    {
+     "title": {
+      "en": "HS Honors/AP/College Level Grade Scale",
+      "es": "HS Honors/AP/College Level Grade Scale (ponderada)"
+     },
+     "head": [
+      {
+       "en": "Percent",
+       "es": "Porcentaje"
+      },
+      {
+       "en": "Letter",
+       "es": "Letra"
+      },
+      {
+       "en": "Points",
+       "es": "Puntos"
+      }
+     ],
+     "rows": [
+      [
+       "93-100",
+       "A+",
+       "5.0"
+      ],
+      [
+       "90-92",
+       "A",
+       "4.7"
+      ],
+      [
+       "87-89",
+       "A-",
+       "4.3"
+      ],
+      [
+       "83-86",
+       "B+",
+       "4.0"
+      ],
+      [
+       "80-82",
+       "B",
+       "3.7"
+      ],
+      [
+       "77-79",
+       "B-",
+       "3.3"
+      ],
+      [
+       "73-76",
+       "C+",
+       "3.0"
+      ],
+      [
+       "70-72",
+       "C",
+       "2.7"
+      ],
+      [
+       "67-69",
+       "C-",
+       "2.3"
+      ],
+      [
+       "63-66",
+       "D+",
+       "2.0"
+      ],
+      [
+       "60-62",
+       "D",
+       "1.7"
+      ],
+      [
+       "59/Below",
+       "F",
+       "0"
+      ]
+     ]
+    }
+   ],
+   "tablesSrc": "Academic Guide p.1"
+  }
+ ],
+ "contacts": {
+  "duty": {
+   "title": {
+    "en": "Barracks 24/7 duty phones",
+    "es": "Teléfonos de guardia 24/7 de las barracas"
+   },
+   "note": {
+    "en": "Each barracks has a 24/7 duty phone carried by the staff member on duty (it also takes texts). The numbers are in your Arrival Guide: save your barracks' number in your phone. They are not posted here because this page is public.",
+    "es": "Cada barraca tiene un teléfono de guardia 24/7 que trae el staff de guardia (también recibe mensajes). Los números vienen en tu Arrival Guide: guarda el de tu barraca en tu teléfono. No los ponemos aquí porque esta página es pública."
+   },
+   "src": "Arrival Guide"
+  },
+  "offices": {
+   "title": {
+    "en": "School offices",
+    "es": "Oficinas de la escuela"
+   },
+   "items": [
+    {
+     "name": {
+      "en": "Infirmary",
+      "es": "Enfermería (Infirmary)"
+     },
+     "phone": "262-646-7125",
+     "email": "infirmary@stjohnsnorthwestern.org",
+     "src": "Arrival Guide"
+    },
+    {
+     "name": {
+      "en": "Academic Office",
+      "es": "Academic Office"
+     },
+     "phone": "262-646-7126",
+     "email": "academicoffice@stjohnsnorthwestern.org",
+     "src": "Arrival Guide"
+    },
+    {
+     "name": {
+      "en": "Attendance (late, appointments, absences)",
+      "es": "Asistencia (retardos, citas, faltas)"
+     },
+     "email": "attendance@stjohnsnorthwestern.org",
+     "src": "Arrival Guide"
+    },
+    {
+     "name": {
+      "en": "All TACs (Resident Life)",
+      "es": "Todos los TAC (Resident Life)"
+     },
+     "email": "rfos@stjohnsnorthwestern.org",
+     "src": "Arrival Guide"
+    },
+    {
+     "name": {
+      "en": "Campus Store (uniforms, laundry, supplies)",
+      "es": "Campus Store (uniformes, lavandería, útiles)"
+     },
+     "phone": "(262) 646-7133",
+     "email": "campusstore@stjohnsnorthwestern.org",
+     "src": "Arrival Guide"
+    },
+    {
+     "name": {
+      "en": "Transportation",
+      "es": "Transporte"
+     },
+     "phone": "262-646-7230",
+     "email": "transportation@stjohnsnorthwestern.org",
+     "src": "Transportation Details"
+    },
+    {
+     "name": {
+      "en": "School main line",
+      "es": "Conmutador de la escuela"
+     },
+     "phone": "(262) 646-3311",
+     "src": "Arrival Guide"
+    }
+   ]
+  },
+  "emergency": {
+   "title": {
+    "en": "Emergency at a glance",
+    "es": "Emergencias de un vistazo"
+   },
+   "src": "Student Handbook",
+   "items": [
+    {
+     "name": {
+      "en": "Emergency",
+      "es": "Emergencia"
+     },
+     "phone": "911"
+    },
+    {
+     "name": {
+      "en": "Police (non-emergency)",
+      "es": "Policía (no emergencia)"
+     },
+     "phone": "262-446-5070"
+    },
+    {
+     "name": {
+      "en": "Poison control",
+      "es": "Control de envenenamientos"
+     },
+     "phone": "800-222-1222"
+    },
+    {
+     "name": {
+      "en": "Child abuse hotline",
+      "es": "Línea contra el abuso infantil"
+     },
+     "phone": "800-856-5553"
+    }
+   ]
+  }
+ }
+}

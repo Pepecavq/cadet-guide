@@ -1,0 +1,1907 @@
+{
+ "src": "Beacon Notes Edition #2 (AY 26-27)",
+ "texts": [
+  {
+   "id": "honor",
+   "title": "Honor Code",
+   "text": "A Cadet will not lie, cheat, or steal.",
+   "tr": "Un cadete no miente, no hace trampa ni roba.",
+   "p": "p.2"
+  },
+  {
+   "id": "go1",
+   "title": "1st General Order",
+   "text": "I will guard everything within the limits of my post and quit my post only when properly relieved.",
+   "tr": "Vigilaré todo lo que esté dentro de los límites de mi puesto y lo dejaré solo cuando me releven como se debe.",
+   "p": "p.3"
+  },
+  {
+   "id": "go2",
+   "title": "2nd General Order",
+   "text": "I will obey my special orders and perform all my duties in a military manner.",
+   "tr": "Obedeceré mis órdenes especiales y cumpliré todos mis deberes de manera militar.",
+   "p": "p.3"
+  },
+  {
+   "id": "go3",
+   "title": "3rd General Order",
+   "text": "I will report violations of my special orders, emergencies, and anything not covered in my instructions to the commander of the relief.",
+   "tr": "Reportaré al comandante del relevo las violaciones a mis órdenes especiales, las emergencias y todo lo que no cubran mis instrucciones.",
+   "p": "p.3"
+  },
+  {
+   "id": "creed",
+   "title": "JROTC Creed",
+   "text": "I am an Army Junior ROTC Cadet.\nI will always conduct myself to bring credit to my family, country, school and the Corps of Cadets.\nI am loyal and patriotic.\nI am the future of the United States of America.\nI do not lie, cheat or steal and will always be accountable for my actions and deeds.\nI will always practice good citizenship and patriotism.\nI will work hard to improve my mind and strengthen my body.\nI will seek the mantle of leadership and stand prepared to uphold the Constitution and the American way of life.\nMay God grant me the strength to always live by this creed.",
+   "tr": "Soy un cadete del Army Junior ROTC.\nSiempre me comportaré de manera que honre a mi familia, mi país, mi escuela y el Corps of Cadets.\nSoy leal y patriota.\nSoy el futuro de los Estados Unidos de América.\nNo miento, no hago trampa ni robo, y siempre responderé por mis acciones y mis hechos.\nSiempre practicaré la buena ciudadanía y el patriotismo.\nTrabajaré duro para mejorar mi mente y fortalecer mi cuerpo.\nBuscaré el manto del liderazgo y estaré preparado para defender la Constitución y el modo de vida estadounidense.\nQue Dios me dé la fuerza para vivir siempre según este credo.",
+   "p": "p.1"
+  },
+  {
+   "id": "leadership",
+   "title": "Definition of Leadership",
+   "text": "Leadership is the ability to inspire others to accomplish a mission or task by providing purpose, direction, and motivation.",
+   "tr": "El liderazgo es la capacidad de inspirar a otros a cumplir una misión o tarea dándoles propósito, dirección y motivación.",
+   "p": "p.3"
+  },
+  {
+   "id": "teamwork",
+   "title": "Definition of Teamwork",
+   "text": "The cooperative effort on the part of a number of people working together to achieve a common goal.",
+   "tr": "El esfuerzo cooperativo de varias personas que trabajan juntas para lograr una meta común.",
+   "p": "p.3"
+  },
+  {
+   "id": "sjnamission",
+   "title": "SJNA Mission Statement",
+   "text": "St. John's Northwestern is a safe, structured environment that provides each student a foundation for life with specialized programs that are built with future aspirations in mind.",
+   "tr": "St. John's Northwestern es un ambiente seguro y estructurado que le da a cada estudiante una base para la vida, con programas especializados pensados en sus metas futuras.",
+   "p": "p.1"
+  },
+  {
+   "id": "corpsmission",
+   "title": "Corps of Cadets Mission Statement",
+   "text": "The Saint John's Northwestern Corps of Cadets inspires and develops Cadets of character who are prepared to lead lives of purpose, integrity and service.\nThrough establishing a disciplined environment and an enduring commitment to academic achievement, leadership development, character formation, and athletic excellence, the Corps equips Cadets with the resilience, confidence, and moral courage to meet life's challenges and become responsible leaders in their communities, our Nation, and the world.",
+   "tr": "El Corps of Cadets de Saint John's Northwestern inspira y forma cadetes con carácter, preparados para vivir con propósito, integridad y servicio.\nAl crear un ambiente disciplinado y un compromiso duradero con el logro académico, el desarrollo de liderazgo, la formación del carácter y la excelencia deportiva, el Corps les da a los cadetes la resiliencia, la confianza y el valor moral para enfrentar los retos de la vida y ser líderes responsables en sus comunidades, en la Nación y en el mundo.",
+   "p": "p.1"
+  },
+  {
+   "id": "worth",
+   "title": "Worth’s Battalion Orders",
+   "text": "But an officer on duty knows no one — to be partial is to dishonor both himself and the object of his ill-advised favor. What will be thought of him who exacts of his friends that which disgraces him? Look at him who winks at and overlooks offences in one, which he causes to be punished in another, and contrast him with the inflexible soldier who does his duty faithfully, notwithstanding it occasionally wars with his private feelings. The conduct of one will be venerated and emulated, the other detested as a satire upon soldiership and honor.",
+   "tr": "Pero un oficial en servicio no conoce a nadie: ser parcial es deshonrarse a sí mismo y también a quien recibe su favor imprudente. ¿Qué se pensará de quien les exige a sus amigos aquello que lo deshonra? Mira al que hace la vista gorda y pasa por alto las faltas de uno, mientras hace castigar las mismas faltas en otro, y compáralo con el soldado inflexible que cumple su deber fielmente, aunque a veces choque con sus sentimientos personales. La conducta de uno será venerada e imitada; la del otro, detestada como una burla a la vida de soldado y al honor.",
+   "long": true,
+   "p": "p.2"
+  },
+  {
+   "id": "schofield",
+   "title": "Schofield’s Definition of Discipline",
+   "text": "The discipline which makes the soldiers of a free country reliable in battle is not to be gained by harsh or tyrannical treatment. On the contrary, such treatment is far more likely to destroy than to make an army. It is possible to impart instruction and to give commands in such a manner and such a tone of voice to inspire in the soldier no feeling but an intense desire to obey, while the opposite manner and tone of voice cannot fail to excite strong resentment and a desire to disobey. The one mode or the other of dealing with subordinates springs from a corresponding spirit in the breast of the commander. He who feels the respect which is due to others cannot fail to inspire in them regard for himself, while he who feels, and hence manifests, disrespect toward others, especially his inferiors, cannot fail to inspire hatred against himself.",
+   "tr": "La disciplina que hace confiables en batalla a los soldados de un país libre no se logra con un trato duro o tiránico. Al contrario, ese trato tiene muchas más probabilidades de destruir un ejército que de formarlo. Es posible enseñar y dar órdenes de tal manera y con tal tono de voz que el soldado no sienta otra cosa que un intenso deseo de obedecer, mientras que la manera y el tono opuestos no pueden dejar de provocar un fuerte resentimiento y deseo de desobedecer. Una u otra forma de tratar a los subordinados nace de un espíritu correspondiente en el pecho del comandante. Quien siente el respeto que se les debe a los demás no puede dejar de inspirar en ellos respeto hacia sí mismo, mientras que quien siente, y por eso demuestra, falta de respeto hacia los demás, sobre todo hacia sus subordinados, no puede dejar de inspirar odio contra sí mismo.",
+   "long": true,
+   "p": "p.2"
+  },
+  {
+   "id": "amici",
+   "title": "Alma Mater “Amici”",
+   "text": "Our strong band can ne’er be broken\nFormed at our old school,\nMem’ry linked with many a token\nHolds with loving bonds.\n\nAmici, Usque, ad Finem\nDeep graven on each heart,\nShall be found unwavering true\nWhen we from life shall part.\n\nMem’ry leaflets close shall twine\n‘Round our hearts for aye,\nAnd waft us back on life’s broad track\nTo pleasures long gone by.\n\nAmici, Usque, ad Finem\nDeep graven on each heart,\nShall be found unwavering true\nWhen we from life shall part.\n\nOur school life at best is passing\nGliding swiftly on,\nThen let us prove in word and deed\nOur love for our old school.\n\nAmici, Usque, ad Finem\nDeep graven on each heart,\nShall be found unwavering true\nWhen we from life shall part.",
+   "long": true,
+   "p": "p.4"
+  }
+ ],
+ "amici": [
+  {
+   "en": [
+    "Our strong band can ne’er be broken",
+    "Formed at our old school,",
+    "Mem’ry linked with many a token",
+    "Holds with loving bonds."
+   ],
+   "es": [
+    "Nuestro fuerte lazo nunca podrá romperse,",
+    "formado en nuestra vieja escuela;",
+    "el recuerdo, unido a muchas señales,",
+    "nos sostiene con lazos de cariño."
+   ]
+  },
+  {
+   "refrain": true,
+   "en": [
+    "Amici, Usque, ad Finem",
+    "Deep graven on each heart,",
+    "Shall be found unwavering true",
+    "When we from life shall part."
+   ],
+   "es": [
+    "Amigos hasta el final,",
+    "grabado hondo en cada corazón,",
+    "se mantendrá firme y verdadero",
+    "cuando dejemos esta vida."
+   ]
+  },
+  {
+   "en": [
+    "Mem’ry leaflets close shall twine",
+    "‘Round our hearts for aye,",
+    "And waft us back on life’s broad track",
+    "To pleasures long gone by."
+   ],
+   "es": [
+    "Las hojas del recuerdo se entrelazarán",
+    "para siempre alrededor de nuestros corazones,",
+    "y nos llevarán de vuelta, por el ancho camino de la vida,",
+    "a alegrías de hace mucho tiempo."
+   ]
+  },
+  {
+   "refrain": true,
+   "short": true
+  },
+  {
+   "en": [
+    "Our school life at best is passing",
+    "Gliding swiftly on,",
+    "Then let us prove in word and deed",
+    "Our love for our old school."
+   ],
+   "es": [
+    "Nuestra vida escolar, en el mejor de los casos, es pasajera,",
+    "se desliza veloz;",
+    "entonces demostremos con palabras y hechos",
+    "nuestro amor por nuestra vieja escuela."
+   ]
+  },
+  {
+   "refrain": true,
+   "short": true
+  }
+ ],
+ "amiciMeaning": {
+  "en": "“Amici, Usque, ad Finem” is Latin for “Friends Through the End.” This encourages Cadets to cherish their relationships which are made here because they will last a lifetime.",
+  "es": "“Amici, Usque, ad Finem” es latín y significa “Friends Through the End” (amigos hasta el final). Anima a los cadetes a valorar las amistades que hacen aquí, porque durarán toda la vida."
+ },
+ "topics": [
+  {
+   "id": "core",
+   "icon": "shield-check",
+   "title": {
+    "en": "Honor, values & phrases",
+    "es": "Honor, valores y frases"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "What is the Honor Code?",
+      "es": "¿Qué dice el Honor Code?"
+     },
+     "a": "A Cadet will not lie, cheat, or steal.",
+     "t": "Un cadete no miente, no hace trampa ni roba.",
+     "g": "long",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "What are the Four Pillars of the Corps of Cadets?",
+      "es": "¿Cuáles son los Four Pillars del Corps of Cadets?"
+     },
+     "a": "Athletics · Academics · Military Traditions · Spiritual and Character Development",
+     "t": "Deportes · Académico · Tradiciones militares · Desarrollo espiritual y de carácter",
+     "g": "list",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "What are the 7 U.S. Army Values (LDRSHIP)?",
+      "es": "¿Cuáles son los 7 U.S. Army Values (LDRSHIP)?"
+     },
+     "a": "Loyalty · Duty · Respect · Selfless Service · Honor · Integrity · Personal Courage",
+     "t": "Lealtad · Deber · Respeto · Servicio desinteresado · Honor · Integridad · Valor personal",
+     "g": "list",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"L\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"L\"?"
+     },
+     "a": "Loyalty",
+     "t": "Lealtad",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"D\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"D\"?"
+     },
+     "a": "Duty",
+     "t": "Deber",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"R\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"R\"?"
+     },
+     "a": "Respect",
+     "t": "Respeto",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"S\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"S\"?"
+     },
+     "a": "Selfless Service",
+     "t": "Servicio desinteresado",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"H\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"H\"?"
+     },
+     "a": "Honor",
+     "t": "Honor",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"I\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"I\"?"
+     },
+     "a": "Integrity",
+     "t": "Integridad",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "In LDRSHIP, what does the \"P\" stand for?",
+      "es": "En LDRSHIP, ¿qué significa la \"P\"?"
+     },
+     "a": "Personal Courage",
+     "t": "Valor personal",
+     "g": "ldr",
+     "p": "p.2"
+    },
+    {
+     "q": {
+      "en": "What are the 4 Phrases on the Beacon?",
+      "es": "¿Cuáles son las 4 Phrases on the Beacon?"
+     },
+     "a": "“Play the game” · “Don’t be a mollycoddle” · “The game isn’t over until the whistle blows” · “Carry on”",
+     "t": "“Juega el juego” · “No seas un consentido” · “El juego no termina hasta que suena el silbato” · “Sigue adelante”",
+     "g": "list",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What is the Definition of Leadership?",
+      "es": "¿Cuál es la Definition of Leadership?"
+     },
+     "a": "Leadership is the ability to inspire others to accomplish a mission or task by providing purpose, direction, and motivation.",
+     "t": "El liderazgo es la capacidad de inspirar a otros a cumplir una misión o tarea dándoles propósito, dirección y motivación.",
+     "g": "long",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What is the Definition of Teamwork?",
+      "es": "¿Cuál es la Definition of Teamwork?"
+     },
+     "a": "The cooperative effort on the part of a number of people working together to achieve a common goal.",
+     "t": "El esfuerzo cooperativo de varias personas que trabajan juntas para lograr una meta común.",
+     "g": "long",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What is the SJNA Mission Statement?",
+      "es": "¿Cuál es el SJNA Mission Statement?"
+     },
+     "a": "St. John's Northwestern is a safe, structured environment that provides each student a foundation for life with specialized programs that are built with future aspirations in mind.",
+     "t": "St. John's Northwestern es un ambiente seguro y estructurado que le da a cada estudiante una base para la vida, con programas especializados pensados en sus metas futuras.",
+     "g": "long",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "What is the motto on Beacon Notes Edition #2 (143rd Corps of Cadets)?",
+      "es": "¿Cuál es el lema de Beacon Notes Edition #2 (143rd Corps of Cadets)?"
+     },
+     "a": "“Lead Boldly. Work United. Stand Strong.”",
+     "t": "“Lidera con valentía. Trabaja unido. Mantente firme.”",
+     "g": "long",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "What does “Amici, Usque, ad Finem” mean?",
+      "es": "¿Qué significa “Amici, Usque, ad Finem”?"
+     },
+     "a": "“Friends Through the End” (Latin)",
+     "t": "“Amigos hasta el final” (latín)",
+     "g": "long",
+     "p": "p.4"
+    },
+    {
+     "q": {
+      "en": "What is the purpose of Beacon Notes?",
+      "es": "¿Para qué sirven las Beacon Notes?"
+     },
+     "a": "Graphics, important history, phrases and facts that ALL Cadets are expected to memorize, learn, and internalize — vital for promotion and general success as a SJN Cadet.",
+     "t": "Gráficos, historia importante, frases y datos que TODOS los cadetes deben memorizar, aprender e interiorizar; son clave para los ascensos y para que te vaya bien como cadete de SJN.",
+     "g": "long",
+     "p": "p.2"
+    }
+   ]
+  },
+  {
+   "id": "creed",
+   "icon": "flag",
+   "title": {
+    "en": "JROTC Creed",
+    "es": "JROTC Creed"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "First line of the JROTC Creed?",
+      "es": "¿Primer renglón del JROTC Creed?"
+     },
+     "a": "I am an Army Junior ROTC Cadet.",
+     "t": "Soy un cadete del Army Junior ROTC.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I am an Army Junior ROTC Cadet.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I am an Army Junior ROTC Cadet.”?"
+     },
+     "a": "I will always conduct myself to bring credit to my family, country, school and the Corps of Cadets.",
+     "t": "Siempre me comportaré de manera que honre a mi familia, mi país, mi escuela y el Corps of Cadets.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I will always conduct myself to bring credit to my family, country, school and the Corps of Cadets.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I will always conduct myself to bring credit to my family, country, school and the Corps of Cadets.”?"
+     },
+     "a": "I am loyal and patriotic.",
+     "t": "Soy leal y patriota.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I am loyal and patriotic.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I am loyal and patriotic.”?"
+     },
+     "a": "I am the future of the United States of America.",
+     "t": "Soy el futuro de los Estados Unidos de América.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I am the future of the United States of America.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I am the future of the United States of America.”?"
+     },
+     "a": "I do not lie, cheat or steal and will always be accountable for my actions and deeds.",
+     "t": "No miento, no hago trampa ni robo, y siempre responderé por mis acciones y mis hechos.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I do not lie, cheat or steal and will always be accountable for my actions and deeds.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I do not lie, cheat or steal and will always be accountable for my actions and deeds.”?"
+     },
+     "a": "I will always practice good citizenship and patriotism.",
+     "t": "Siempre practicaré la buena ciudadanía y el patriotismo.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I will always practice good citizenship and patriotism.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I will always practice good citizenship and patriotism.”?"
+     },
+     "a": "I will work hard to improve my mind and strengthen my body.",
+     "t": "Trabajaré duro para mejorar mi mente y fortalecer mi cuerpo.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I will work hard to improve my mind and strengthen my body.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I will work hard to improve my mind and strengthen my body.”?"
+     },
+     "a": "I will seek the mantle of leadership and stand prepared to uphold the Constitution and the American way of life.",
+     "t": "Buscaré el manto del liderazgo y estaré preparado para defender la Constitución y el modo de vida estadounidense.",
+     "p": "p.1"
+    },
+    {
+     "q": {
+      "en": "JROTC Creed — what comes after: “I will seek the mantle of leadership and stand prepared to uphold the Constitution and the American way of life.”",
+      "es": "JROTC Creed: ¿qué sigue después de “I will seek the mantle of leadership and stand prepared to uphold the Constitution and the American way of life.”?"
+     },
+     "a": "May God grant me the strength to always live by this creed.",
+     "t": "Que Dios me dé la fuerza para vivir siempre según este credo.",
+     "p": "p.1"
+    }
+   ]
+  },
+  {
+   "id": "orders",
+   "icon": "hand-stop",
+   "title": {
+    "en": "General Orders & saluting",
+    "es": "General Orders y saludos"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "1st General Order?",
+      "es": "¿1st General Order?"
+     },
+     "a": "I will guard everything within the limits of my post and quit my post only when properly relieved.",
+     "t": "Vigilaré todo lo que esté dentro de los límites de mi puesto y lo dejaré solo cuando me releven como se debe.",
+     "g": "go",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "2nd General Order?",
+      "es": "¿2nd General Order?"
+     },
+     "a": "I will obey my special orders and perform all my duties in a military manner.",
+     "t": "Obedeceré mis órdenes especiales y cumpliré todos mis deberes de manera militar.",
+     "g": "go",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "3rd General Order?",
+      "es": "¿3rd General Order?"
+     },
+     "a": "I will report violations of my special orders, emergencies, and anything not covered in my instructions to the commander of the relief.",
+     "t": "Reportaré al comandante del relevo las violaciones a mis órdenes especiales, las emergencias y todo lo que no cubran mis instrucciones.",
+     "g": "go",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "Why is the salute rendered?",
+      "es": "¿Por qué se saluda?"
+     },
+     "a": "As a sign of respect.",
+     "t": "Como señal de respeto.",
+     "g": "sal",
+     "p": "p.7"
+    },
+    {
+     "q": {
+      "en": "Walking or passing an Officer: when do you start and stop the salute?",
+      "es": "Al caminar o pasar junto a un oficial: ¿cuándo empiezas y terminas el saludo?"
+     },
+     "a": "3 paces before, and hold it until 3 paces past the Officer.",
+     "t": "3 pasos antes, y lo sostienes hasta 3 pasos después del oficial.",
+     "g": "sal",
+     "p": "p.7"
+    },
+    {
+     "q": {
+      "en": "When do you salute the American Flag that is being carried?",
+      "es": "¿Cuándo saludas a la bandera estadounidense cuando la llevan?"
+     },
+     "a": "When it is folded properly and being transported by the Color Guard.",
+     "t": "Cuando está doblada correctamente y la transporta el Color Guard.",
+     "g": "sal",
+     "p": "p.7"
+    },
+    {
+     "q": {
+      "en": "When else do you salute the American Flag?",
+      "es": "¿En qué otro momento saludas a la bandera estadounidense?"
+     },
+     "a": "When it is being raised or lowered.",
+     "t": "Cuando la están izando o arriando.",
+     "g": "sal",
+     "p": "p.7"
+    },
+    {
+     "q": {
+      "en": "Why do Cadets salute the Beacon when passing?",
+      "es": "¿Por qué los cadetes saludan al Beacon al pasar?"
+     },
+     "a": "To show respect for Sidney T. Smythe.",
+     "t": "Para mostrar respeto a Sidney T. Smythe.",
+     "g": "sal",
+     "p": "p.7"
+    },
+    {
+     "q": {
+      "en": "Which manual does the Corps rely on for drill, ceremonies, marching and courtesies?",
+      "es": "¿En qué manual se basa el Corps para drill, ceremonias, marcha y cortesías?"
+     },
+     "a": "U.S. Army Training Circular (TC) 3-21.5 Drill and Ceremonies",
+     "t": "U.S. Army Training Circular (TC) 3-21.5 Drill and Ceremonies",
+     "g": "sal",
+     "p": "p.7"
+    }
+   ]
+  },
+  {
+   "id": "abbr",
+   "icon": "abc",
+   "title": {
+    "en": "Abbreviations",
+    "es": "Abreviaturas"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "What does JROTC stand for?",
+      "es": "¿Qué significa JROTC?"
+     },
+     "a": "Junior Reserve Officer Training Corps",
+     "t": "Cuerpo de entrenamiento de oficiales de reserva, nivel junior",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does TAC stand for?",
+      "es": "¿Qué significa TAC?"
+     },
+     "a": "Trainer / Advisor / Coach",
+     "t": "Entrenador / asesor / coach",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does RFO stand for?",
+      "es": "¿Qué significa RFO?"
+     },
+     "a": "Resident Faculty Officer",
+     "t": "Oficial residente de la facultad",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does OCP stand for?",
+      "es": "¿Qué significa OCP?"
+     },
+     "a": "Operational Camouflage Pattern",
+     "t": "Patrón de camuflaje operativo",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does SOP stand for?",
+      "es": "¿Qué significa SOP?"
+     },
+     "a": "Standard Operating procedure",
+     "t": "Procedimiento estándar de operación",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does AI stand for?",
+      "es": "¿Qué significa AI?"
+     },
+     "a": "Army Instructor",
+     "t": "Instructor del Ejército",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does SRB stand for?",
+      "es": "¿Qué significa SRB?"
+     },
+     "a": "Student Review Board",
+     "t": "Junta de revisión estudiantil",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does G.I stand for?",
+      "es": "¿Qué significa G.I?"
+     },
+     "a": "General Inspection",
+     "t": "Inspección general",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does P.I stand for?",
+      "es": "¿Qué significa P.I?"
+     },
+     "a": "Personal Inspection",
+     "t": "Inspección personal",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does TLC stand for?",
+      "es": "¿Qué significa TLC?"
+     },
+     "a": "Totzke Learning Center",
+     "t": "Centro de aprendizaje Totzke",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does TC 3-21.5 stand for?",
+      "es": "¿Qué significa TC 3-21.5?"
+     },
+     "a": "Army drill standard",
+     "t": "Estándar de drill del Ejército",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does AR 670-1/CCR 145-2 stand for?",
+      "es": "¿Qué significa AR 670-1/CCR 145-2?"
+     },
+     "a": "Army Regulation for Wear and Appearance of Uniforms",
+     "t": "Reglamento del Ejército sobre uso y apariencia del uniforme",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does GPA stand for?",
+      "es": "¿Qué significa GPA?"
+     },
+     "a": "Grade Point Average",
+     "t": "Promedio de calificaciones",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does OAD stand for?",
+      "es": "¿Qué significa OAD?"
+     },
+     "a": "Off All Duty",
+     "t": "Fuera de todo deber",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does OMD stand for?",
+      "es": "¿Qué significa OMD?"
+     },
+     "a": "Off Military Duty",
+     "t": "Fuera de deber militar",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does PCI stand for?",
+      "es": "¿Qué significa PCI?"
+     },
+     "a": "Pre-Combat Inspection",
+     "t": "Inspección previa al combate",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does JUMS stand for?",
+      "es": "¿Qué significa JUMS?"
+     },
+     "a": "JROTC Unit Management System",
+     "t": "Sistema de gestión de la unidad JROTC",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does JPA stand for?",
+      "es": "¿Qué significa JPA?"
+     },
+     "a": "JROTC Program Accreditation",
+     "t": "Acreditación del programa JROTC",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does JCLC stand for?",
+      "es": "¿Qué significa JCLC?"
+     },
+     "a": "JROTC Cadet Leadership Challenge",
+     "t": "Reto de liderazgo para cadetes JROTC",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does PA SYSTEM stand for?",
+      "es": "¿Qué significa PA SYSTEM?"
+     },
+     "a": "Public Announcement",
+     "t": "Sistema de anuncios públicos",
+     "p": "p.3"
+    },
+    {
+     "q": {
+      "en": "What does SAI stand for?",
+      "es": "¿Qué significa SAI?"
+     },
+     "a": "Senior Army Instructor",
+     "t": "Instructor principal del Ejército",
+     "p": "p.3"
+    }
+   ]
+  },
+  {
+   "id": "phonetic",
+   "icon": "radio",
+   "title": {
+    "en": "Phonetic alphabet",
+    "es": "Alfabeto fonético"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "Phonetic word for A?",
+      "es": "¿Palabra fonética para la A?"
+     },
+     "a": "alpha",
+     "p": "p.5",
+     "letter": "A"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for B?",
+      "es": "¿Palabra fonética para la B?"
+     },
+     "a": "bravo",
+     "p": "p.5",
+     "letter": "B"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for C?",
+      "es": "¿Palabra fonética para la C?"
+     },
+     "a": "charlie",
+     "p": "p.5",
+     "letter": "C"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for D?",
+      "es": "¿Palabra fonética para la D?"
+     },
+     "a": "delta",
+     "p": "p.5",
+     "letter": "D"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for E?",
+      "es": "¿Palabra fonética para la E?"
+     },
+     "a": "echo",
+     "p": "p.5",
+     "letter": "E"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for F?",
+      "es": "¿Palabra fonética para la F?"
+     },
+     "a": "foxtrot",
+     "p": "p.5",
+     "letter": "F"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for G?",
+      "es": "¿Palabra fonética para la G?"
+     },
+     "a": "golf",
+     "p": "p.5",
+     "letter": "G"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for H?",
+      "es": "¿Palabra fonética para la H?"
+     },
+     "a": "hotel",
+     "p": "p.5",
+     "letter": "H"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for I?",
+      "es": "¿Palabra fonética para la I?"
+     },
+     "a": "india",
+     "p": "p.5",
+     "letter": "I"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for J?",
+      "es": "¿Palabra fonética para la J?"
+     },
+     "a": "juliett",
+     "p": "p.5",
+     "letter": "J"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for K?",
+      "es": "¿Palabra fonética para la K?"
+     },
+     "a": "kilo",
+     "p": "p.5",
+     "letter": "K"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for L?",
+      "es": "¿Palabra fonética para la L?"
+     },
+     "a": "lima",
+     "p": "p.5",
+     "letter": "L"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for M?",
+      "es": "¿Palabra fonética para la M?"
+     },
+     "a": "mike",
+     "p": "p.5",
+     "letter": "M"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for N?",
+      "es": "¿Palabra fonética para la N?"
+     },
+     "a": "november",
+     "p": "p.5",
+     "letter": "N"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for O?",
+      "es": "¿Palabra fonética para la O?"
+     },
+     "a": "oscar",
+     "p": "p.5",
+     "letter": "O"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for P?",
+      "es": "¿Palabra fonética para la P?"
+     },
+     "a": "papa",
+     "p": "p.5",
+     "letter": "P"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for Q?",
+      "es": "¿Palabra fonética para la Q?"
+     },
+     "a": "quebec",
+     "p": "p.5",
+     "letter": "Q"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for R?",
+      "es": "¿Palabra fonética para la R?"
+     },
+     "a": "romeo",
+     "p": "p.5",
+     "letter": "R"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for S?",
+      "es": "¿Palabra fonética para la S?"
+     },
+     "a": "sierra",
+     "p": "p.5",
+     "letter": "S"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for T?",
+      "es": "¿Palabra fonética para la T?"
+     },
+     "a": "tango",
+     "p": "p.5",
+     "letter": "T"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for U?",
+      "es": "¿Palabra fonética para la U?"
+     },
+     "a": "uniform",
+     "p": "p.5",
+     "letter": "U"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for V?",
+      "es": "¿Palabra fonética para la V?"
+     },
+     "a": "victor",
+     "p": "p.5",
+     "letter": "V"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for W?",
+      "es": "¿Palabra fonética para la W?"
+     },
+     "a": "whiskey",
+     "p": "p.5",
+     "letter": "W"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for X?",
+      "es": "¿Palabra fonética para la X?"
+     },
+     "a": "xray",
+     "p": "p.5",
+     "letter": "X"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for Y?",
+      "es": "¿Palabra fonética para la Y?"
+     },
+     "a": "yankee",
+     "p": "p.5",
+     "letter": "Y"
+    },
+    {
+     "q": {
+      "en": "Phonetic word for Z?",
+      "es": "¿Palabra fonética para la Z?"
+     },
+     "a": "zulu",
+     "p": "p.5",
+     "letter": "Z"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "icon": "history",
+   "title": {
+    "en": "History of the Academy",
+    "es": "Historia de la Academia"
+   },
+   "timeline": true,
+   "cards": [
+    {
+     "q": {
+      "en": "What happened in 1884?",
+      "es": "¿Qué pasó en 1884?"
+     },
+     "a": "Sidney T. Smythe started a college preparatory for boys and girls in a one-room schoolhouse that he called St. John's Hall.",
+     "t": "Sidney T. Smythe abrió una escuela preparatoria para niños y niñas en una escuelita de un solo salón a la que llamó St. John's Hall.",
+     "p": "p.5–7",
+     "y": "1884"
+    },
+    {
+     "q": {
+      "en": "What happened in 1886?",
+      "es": "¿Qué pasó en 1886?"
+     },
+     "a": "The first recipient of the Doctor Delafield Medal was Price Morgan Davis.",
+     "t": "Price Morgan Davis recibió la primera Doctor Delafield Medal.",
+     "p": "p.5–7",
+     "y": "1886"
+    },
+    {
+     "q": {
+      "en": "What happened in 1886?",
+      "es": "¿Qué pasó en 1886?"
+     },
+     "a": "Charles King added military drill.",
+     "t": "Charles King agregó el drill militar.",
+     "p": "p.5–7",
+     "y": "1886"
+    },
+    {
+     "q": {
+      "en": "What happened in 1892?",
+      "es": "¿Qué pasó en 1892?"
+     },
+     "a": "Class Stone ceremony tradition began.",
+     "t": "Empezó la tradición de la ceremonia Class Stone.",
+     "p": "p.5–7",
+     "y": "1892"
+    },
+    {
+     "q": {
+      "en": "What happened in 1893?",
+      "es": "¿Qué pasó en 1893?"
+     },
+     "a": "The first Trumpeter yearbook was produced.",
+     "t": "Se hizo el primer anuario Trumpeter.",
+     "p": "p.5–7",
+     "y": "1893"
+    },
+    {
+     "q": {
+      "en": "What happened in 1896?",
+      "es": "¿Qué pasó en 1896?"
+     },
+     "a": "Roy Farland returned to campus as Commandant of Cadets.",
+     "t": "Roy Farland regresó al campus como Commandant of Cadets.",
+     "p": "p.5–7",
+     "y": "1896"
+    },
+    {
+     "q": {
+      "en": "What happened in 1897?",
+      "es": "¿Qué pasó en 1897?"
+     },
+     "a": "The Bicycle Corps trekked to Washington D.C. to deliver a message to the secretary of war.",
+     "t": "El Bicycle Corps viajó a Washington D.C. para entregar un mensaje al secretario de guerra.",
+     "p": "p.5–7",
+     "y": "1897"
+    },
+    {
+     "q": {
+      "en": "What happened in 1900?",
+      "es": "¿Qué pasó en 1900?"
+     },
+     "a": "Mid-Winter Hop tradition began.",
+     "t": "Empezó la tradición del Mid-Winter Hop.",
+     "p": "p.5–7",
+     "y": "1900"
+    },
+    {
+     "q": {
+      "en": "What happened in 1900?",
+      "es": "¿Qué pasó en 1900?"
+     },
+     "a": "The Coat of Arms was created.",
+     "t": "Se creó el escudo de armas (Coat of Arms).",
+     "p": "p.5–7",
+     "y": "1900"
+    },
+    {
+     "q": {
+      "en": "What happened in 1911?",
+      "es": "¿Qué pasó en 1911?"
+     },
+     "a": "Naval training was added to the Northwestern Academy as it became Northwestern & Naval Academy.",
+     "t": "Se agregó entrenamiento naval a la Northwestern Academy, que pasó a llamarse Northwestern & Naval Academy.",
+     "p": "p.5–7",
+     "y": "1911"
+    },
+    {
+     "q": {
+      "en": "What happened in 1915?",
+      "es": "¿Qué pasó en 1915?"
+     },
+     "a": "Royal Paige Davidson negotiated the move of Northwestern to the shores of Lake Geneva after a fire destroyed the main academic building.",
+     "t": "Royal Paige Davidson negoció el traslado de Northwestern a la orilla de Lake Geneva después de que un incendio destruyó el edificio académico principal.",
+     "p": "p.5–7",
+     "y": "1915"
+    },
+    {
+     "q": {
+      "en": "What happened in 1917?",
+      "es": "¿Qué pasó en 1917?"
+     },
+     "a": "Bagpipes had their roots when a Red Cross Unit visited the Academy.",
+     "t": "Las gaitas (bagpipes) tienen su origen en la visita de una unidad de la Cruz Roja a la Academia.",
+     "p": "p.5–7",
+     "y": "1917"
+    },
+    {
+     "q": {
+      "en": "What happened in 1917?",
+      "es": "¿Qué pasó en 1917?"
+     },
+     "a": "Scott Johnston died in France in WW1.",
+     "t": "Scott Johnston murió en Francia en la Primera Guerra Mundial.",
+     "p": "p.5–7",
+     "y": "1917"
+    },
+    {
+     "q": {
+      "en": "What happened in 1919?",
+      "es": "¿Qué pasó en 1919?"
+     },
+     "a": "Scott Johnston Hall was built.",
+     "t": "Se construyó Scott Johnston Hall.",
+     "p": "p.5–7",
+     "y": "1919"
+    },
+    {
+     "q": {
+      "en": "What happened in 1923?",
+      "es": "¿Qué pasó en 1923?"
+     },
+     "a": "Sidney T. Smythe died before a basketball game from a heart attack.",
+     "t": "Sidney T. Smythe murió de un infarto antes de un partido de básquetbol.",
+     "p": "p.5–7",
+     "y": "1923"
+    },
+    {
+     "q": {
+      "en": "What happened in 1923?",
+      "es": "¿Qué pasó en 1923?"
+     },
+     "a": "After the death of Sidney T. Smythe the beacon was erected, built from field stones collected by Cadets.",
+     "t": "Tras la muerte de Sidney T. Smythe se levantó el Beacon, hecho con piedras de campo que juntaron los cadetes.",
+     "p": "p.5–7",
+     "y": "1923"
+    },
+    {
+     "q": {
+      "en": "What happened in 1926?",
+      "es": "¿Qué pasó en 1926?"
+     },
+     "a": "Victory Memorial Chapel was founded.",
+     "t": "Se fundó la Victory Memorial Chapel.",
+     "p": "p.5–7",
+     "y": "1926"
+    },
+    {
+     "q": {
+      "en": "What happened in 1929?",
+      "es": "¿Qué pasó en 1929?"
+     },
+     "a": "A fire destroyed the original Scott Johnston Barracks.",
+     "t": "Un incendio destruyó las barracas originales de Scott Johnston.",
+     "p": "p.5–7",
+     "y": "1929"
+    },
+    {
+     "q": {
+      "en": "What happened in 1930?",
+      "es": "¿Qué pasó en 1930?"
+     },
+     "a": "A new Scott Johnston Hall was built.",
+     "t": "Se construyó un nuevo Scott Johnston Hall.",
+     "p": "p.5–7",
+     "y": "1930"
+    },
+    {
+     "q": {
+      "en": "What happened in 1940?",
+      "es": "¿Qué pasó en 1940?"
+     },
+     "a": "DeKoven Hall caught fire, Cadet William Birk died in the fire.",
+     "t": "Se incendió DeKoven Hall; el cadete William Birk murió en el incendio.",
+     "p": "p.5–7",
+     "y": "1940"
+    },
+    {
+     "q": {
+      "en": "What happened in 1956?",
+      "es": "¿Qué pasó en 1956?"
+     },
+     "a": "The Academy mascot is named: “Lancer”",
+     "t": "La mascota de la Academia recibe su nombre: “Lancer”.",
+     "p": "p.5–7",
+     "y": "1956"
+    },
+    {
+     "q": {
+      "en": "What happened in 1970?",
+      "es": "¿Qué pasó en 1970?"
+     },
+     "a": "The Academy sought to increase enrollment by admitting day students and females.",
+     "t": "La Academia buscó aumentar su inscripción admitiendo day students y mujeres.",
+     "p": "p.5–7",
+     "y": "1970"
+    },
+    {
+     "q": {
+      "en": "What happened in 1995?",
+      "es": "¿Qué pasó en 1995?"
+     },
+     "a": "Both Academies merged into one again and became St. John's Northwestern Military Academy.",
+     "t": "Las dos academias se unieron de nuevo en una y se convirtieron en St. John's Northwestern Military Academy.",
+     "p": "p.5–7",
+     "y": "1995"
+    },
+    {
+     "q": {
+      "en": "What happened in 1997?",
+      "es": "¿Qué pasó en 1997?"
+     },
+     "a": "President George Bush visited campus",
+     "t": "El presidente George Bush visitó el campus.",
+     "p": "p.5–7",
+     "y": "1997"
+    },
+    {
+     "q": {
+      "en": "What happened in 2018?",
+      "es": "¿Qué pasó en 2018?"
+     },
+     "a": "The Academy became fully coed again.",
+     "t": "La Academia volvió a ser completamente mixta.",
+     "p": "p.5–7",
+     "y": "2018"
+    },
+    {
+     "q": {
+      "en": "What happened in 2020?",
+      "es": "¿Qué pasó en 2020?"
+     },
+     "a": "The Prefect Academy is formed, the Academy changes name to St. John's Northwestern Academies.",
+     "t": "Se forma la Prefect Academy y la Academia cambia su nombre a St. John's Northwestern Academies.",
+     "p": "p.5–7",
+     "y": "2020"
+    },
+    {
+     "q": {
+      "en": "What happened in 2024?",
+      "es": "¿Qué pasó en 2024?"
+     },
+     "a": "Corps of Cadets earns a near perfect 99.75% JROTC program accreditation score, marking it as one of the best in the country",
+     "t": "El Corps of Cadets obtiene un 99.75% en la acreditación del programa JROTC, casi perfecto, lo que lo pone entre los mejores del país.",
+     "p": "p.5–7",
+     "y": "2024"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "icon": "user-star",
+   "title": {
+    "en": "Smythe, King & the two academies",
+    "es": "Smythe, King y las dos academias"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "Who founded the Academy, and when?",
+      "es": "¿Quién fundó la Academia y cuándo?"
+     },
+     "a": "Sidney T. Smythe, in 1884, at the age of 23.",
+     "t": "Sidney T. Smythe, en 1884, a los 23 años.",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Where and when was Sidney T. Smythe born?",
+      "es": "¿Dónde y cuándo nació Sidney T. Smythe?"
+     },
+     "a": "In Canada, in 1862.",
+     "t": "En Canadá, en 1862.",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "What did Sidney T. Smythe become?",
+      "es": "¿Qué llegó a ser Sidney T. Smythe?"
+     },
+     "a": "A Reverend.",
+     "t": "Reverendo.",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Why was the Beacon dedicated to Sidney T. Smythe?",
+      "es": "¿Por qué se le dedicó el Beacon a Sidney T. Smythe?"
+     },
+     "a": "Because he is the founder of our school, in honor of the tremendous amount of effort and time he put into making the Academy successful (erected upon his death in 1923).",
+     "t": "Porque es el fundador de la escuela, en honor al enorme esfuerzo y tiempo que dedicó a que la Academia tuviera éxito (se levantó a su muerte, en 1923).",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Where and when was Charles King born?",
+      "es": "¿Dónde y cuándo nació Charles King?"
+     },
+     "a": "In 1844, in Albany, New York.",
+     "t": "En 1844, en Albany, Nueva York.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "When did Charles King graduate from West Point?",
+      "es": "¿Cuándo se graduó Charles King de West Point?"
+     },
+     "a": "In 1866.",
+     "t": "En 1866.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Why did Charles King retire early from the Army, and with what rank?",
+      "es": "¿Por qué Charles King se retiró pronto del Ejército y con qué rango?"
+     },
+     "a": "He was wounded in his arm and his head in the Indian Wars; he retired with the rank of Captain.",
+     "t": "Lo hirieron en el brazo y en la cabeza en las Indian Wars; se retiró con el rango de Captain.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "How did Charles King come to St. John's?",
+      "es": "¿Cómo llegó Charles King a St. John's?"
+     },
+     "a": "In 1886, riding on horseback through Delafield, he saw Sidney T. Smythe practicing drill/ceremony with teenagers and asked if he could show them proper Army drill.",
+     "t": "En 1886, pasando a caballo por Delafield, vio a Sidney T. Smythe practicando drill/ceremonia con adolescentes y le preguntó si podía enseñarles el drill correcto del Ejército.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "What is Charles King recognized for?",
+      "es": "¿Por qué se reconoce a Charles King?"
+     },
+     "a": "As the man who brought the military way of life to St. John's.",
+     "t": "Como el hombre que trajo la forma de vida militar a St. John's.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "When did Charles King leave the school, and what happened then?",
+      "es": "¿Cuándo dejó Charles King la escuela y qué pasó después?"
+     },
+     "a": "In 1898, to help with the Spanish-American War; he was promoted to Brigadier General.",
+     "t": "En 1898, para ayudar en la Guerra Hispano-Estadounidense; lo ascendieron a Brigadier General.",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Which two academies merged, and when?",
+      "es": "¿Qué dos academias se unieron y cuándo?"
+     },
+     "a": "St. John's Military Academy (Delafield, Wisconsin) and Northwestern Military & Naval Academy (formerly in Lake Geneva, Wisconsin), in 1995.",
+     "t": "St. John's Military Academy (Delafield, Wisconsin) y Northwestern Military & Naval Academy (antes en Lake Geneva, Wisconsin), en 1995.",
+     "p": "p.10"
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "sitemap",
+   "title": {
+    "en": "Staff duties & leadership",
+    "es": "Funciones del staff y liderazgo"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "Main duties of the 1CAPT?",
+      "es": "¿Funciones principales del 1CAPT?"
+     },
+     "a": "Responsible for the entire Battalion and Corps of Cadets, top ranking Cadet; responsible for all the Corps does or fails to do",
+     "t": "Responsable de todo el Batallón y el Corps of Cadets; el cadete de mayor rango; responde por todo lo que el Corps hace o deja de hacer.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the XO?",
+      "es": "¿Funciones principales del XO?"
+     },
+     "a": "Chief of Staff and 2d in command of the Corps; supervises and coordinates BN Staff",
+     "t": "Jefe de Estado Mayor y segundo al mando del Corps; supervisa y coordina al Battalion Staff.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the S-1?",
+      "es": "¿Funciones principales del S-1?"
+     },
+     "a": "Administrative and Personnel Officer; facilitates manning structure of the battalion; facilitates JUMS in accordance with JROTC record demands",
+     "t": "Oficial de Administración y Personal; organiza la estructura de puestos del batallón y maneja JUMS según los registros que pide JROTC.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the S-2?",
+      "es": "¿Funciones principales del S-2?"
+     },
+     "a": "Cadet Recruitment Team Officer in Charge; often narrates for our ceremonies; provides information that facilitates all operations (like weather updates)",
+     "t": "Oficial a cargo del equipo de reclutamiento de cadetes; a menudo narra las ceremonias; da información para todas las operaciones (como el clima).",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the S-3?",
+      "es": "¿Funciones principales del S-3?"
+     },
+     "a": "Operations Officer; third in command of Corps; develops concept of operations for almost all operations, develops and manages training schedules",
+     "t": "Oficial de Operaciones; tercero al mando del Corps; diseña el plan de casi todas las operaciones y maneja los calendarios de entrenamiento.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the S-4?",
+      "es": "¿Funciones principales del S-4?"
+     },
+     "a": "Logistics and Sustainment Officer; works with the S3 to ensure all operations are adequately supported with supplies and equipment",
+     "t": "Oficial de Logística; trabaja con el S3 para que cada operación tenga los materiales y el equipo que necesita.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the S-5?",
+      "es": "¿Funciones principales del S-5?"
+     },
+     "a": "Academics Officer; works with TACs, Dean of Academics, to develop systems that promote academic achievement in the Corps",
+     "t": "Oficial Académico; trabaja con los TAC y el Dean of Academics en sistemas que impulsan el rendimiento académico del Corps.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the CSM?",
+      "es": "¿Funciones principales del CSM?"
+     },
+     "a": "Overall responsible for the good order and discipline of the Corps of Cadets; responsible for the training and proficiency of every NCO in the Corps; the 1CAPT’s “right hand,” finds friction in operations and fixes problems",
+     "t": "Responsable general del orden y la disciplina del Corps y del entrenamiento de cada NCO; la \"mano derecha\" del 1CAPT: detecta fricciones en las operaciones y resuelve problemas.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the OSM?",
+      "es": "¿Funciones principales del OSM?"
+     },
+     "a": "Works for the S3 but also facilitates operations as the CSM sees fit; may be detailed out for special project planning and execution",
+     "t": "Trabaja para el S3, pero también apoya las operaciones como decida el CSM; puede encargarse de planear y ejecutar proyectos especiales.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the CSGT?",
+      "es": "¿Funciones principales del CSGT?"
+     },
+     "a": "Responsible for the Battalion Color Guard",
+     "t": "Responsable de la Color Guard del Batallón.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Company Commander?",
+      "es": "¿Funciones principales del Company Commander?"
+     },
+     "a": "Responsible for their company and all it does or fails to do",
+     "t": "Responsable de su compañía y de todo lo que hace o deja de hacer.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the 1SG?",
+      "es": "¿Funciones principales del 1SG?"
+     },
+     "a": "Overall responsible for the good order and discipline of their company; responsible for the training and proficiency of every NCO in their company; the Company Commander’s “right hand.”",
+     "t": "Responsable general del orden y la disciplina de la compañía y del entrenamiento de cada NCO; la \"mano derecha\" del Company Commander.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Company Operations NCO?",
+      "es": "¿Funciones principales del Company Operations NCO?"
+     },
+     "a": "Facilitates administrative and planning requirements as delegated by Company Commander and 1SG",
+     "t": "Se encarga de lo administrativo y la planeación que le deleguen el Company Commander y el 1SG.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Company Academic NCO?",
+      "es": "¿Funciones principales del Company Academic NCO?"
+     },
+     "a": "Coordinates with the S5 to implement battalion level guidance to promote academic excellence in their company",
+     "t": "Coordina con el S5 para aplicar en la compañía las indicaciones del batallón sobre excelencia académica.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Platoon Leader?",
+      "es": "¿Funciones principales del Platoon Leader?"
+     },
+     "a": "Responsible for their platoon and all it does or fails to do",
+     "t": "Responsable de su pelotón y de todo lo que hace o deja de hacer.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Platoon Sergeant?",
+      "es": "¿Funciones principales del Platoon Sergeant?"
+     },
+     "a": "Overall responsible for the good order and discipline of their platoon; responsible for the training and proficiency of every member of their platoon; supervises squad leaders",
+     "t": "Responsable general del orden y la disciplina del pelotón y del entrenamiento de cada miembro; supervisa a los squad leaders.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Main duties of the Squad Leader?",
+      "es": "¿Funciones principales del Squad Leader?"
+     },
+     "a": "Overall responsible for all their squad does or fails to do; must lead from the front and by example; tasked with knowing their Cadets intimately and motivating them to success. The most impactful leadership role in the Corps.",
+     "t": "Responsable de todo lo que su escuadra hace o deja de hacer; dirige desde el frente y con el ejemplo; conoce bien a sus cadetes y los motiva. El puesto de liderazgo con más impacto en el Corps.",
+     "g": "duty",
+     "p": "p.6"
+    },
+    {
+     "q": {
+      "en": "Which ranks are in the “Emerging Leader” phase?",
+      "es": "¿Qué rangos están en la fase “Emerging Leader”?"
+     },
+     "a": "Red Board – Private First Class",
+     "g": "phase",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Which ranks are in the “Developing Leader” phase?",
+      "es": "¿Qué rangos están en la fase “Developing Leader”?"
+     },
+     "a": "Corporal – Staff Sergeant",
+     "g": "phase",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Which ranks are in the “Supervising Leader” phase?",
+      "es": "¿Qué rangos están en la fase “Supervising Leader”?"
+     },
+     "a": "Sergeant First Class – Command Sergeant Major",
+     "g": "phase",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Which ranks are in the “Managing Leader” phase?",
+      "es": "¿Qué rangos están en la fase “Managing Leader”?"
+     },
+     "a": "2nd Lieutenant – Colonel",
+     "g": "phase",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "What are the 11 Leadership Principles?",
+      "es": "¿Cuáles son los 11 Leadership Principles?"
+     },
+     "a": "Know Yourself and Seek Self-Improvement · Be Proficient · Set the Example · Be Responsible for Your Actions · Make Sound and Timely Decisions · Be Technically Proficient · Know Your People and Look Out for Them · Keep Your People Informed · Develop Responsibility Among Your People · Ensure the Task is Accomplished · Build a Team Among Your People",
+     "t": "Conócete y busca mejorar · Sé competente · Pon el ejemplo · Responde por tus acciones · Toma decisiones acertadas y a tiempo · Sé técnicamente competente · Conoce a tu gente y cuídala · Mantén informada a tu gente · Desarrolla la responsabilidad en tu gente · Asegura que se cumpla la tarea · Forma un equipo con tu gente",
+     "g": "list",
+     "p": "p.7"
+    }
+   ]
+  },
+  {
+   "id": "offenses",
+   "icon": "gavel",
+   "title": {
+    "en": "Classes of Offenses",
+    "es": "Classes of Offenses"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "Which class of offense is: Uniform violations?",
+      "es": "¿Qué clase de falta es: Violaciones al uniforme?"
+     },
+     "a": "Class III (Minor Infractions)",
+     "t": "Infracciones menores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Disrespect (minor)?",
+      "es": "¿Qué clase de falta es: Falta de respeto (menor)?"
+     },
+     "a": "Class III (Minor Infractions)",
+     "t": "Infracciones menores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Unprepared for room inspection?",
+      "es": "¿Qué clase de falta es: No estar listo para la inspección de cuarto?"
+     },
+     "a": "Class III (Minor Infractions)",
+     "t": "Infracciones menores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Absent from required activities (formation, class, JROTC events)?",
+      "es": "¿Qué clase de falta es: Faltar a actividades obligatorias (formación, clase, eventos JROTC)?"
+     },
+     "a": "Class III (Minor Infractions)",
+     "t": "Infracciones menores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Possession, sale or use of electronic cigarettes, vapes, nicotine products, or tobacco products?",
+      "es": "¿Qué clase de falta es: Tener, vender o usar cigarros electrónicos, vapes, productos con nicotina o tabaco?"
+     },
+     "a": "Class II (Major Infractions)",
+     "t": "Infracciones mayores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Absent Without Leave (AWOL)?",
+      "es": "¿Qué clase de falta es: Ausencia sin permiso (AWOL)?"
+     },
+     "a": "Class II (Major Infractions)",
+     "t": "Infracciones mayores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Fighting?",
+      "es": "¿Qué clase de falta es: Pelear?"
+     },
+     "a": "Class II (Major Infractions)",
+     "t": "Infracciones mayores",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Hazing / Bullying?",
+      "es": "¿Qué clase de falta es: Novatadas (hazing) / bullying?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Illegal Drug Possession/purchase/distribution/use?",
+      "es": "¿Qué clase de falta es: Tener, comprar, distribuir o usar drogas ilegales?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Alcohol possession/purchase/distribution/use?",
+      "es": "¿Qué clase de falta es: Tener, comprar, distribuir o usar alcohol?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Assault or Battery?",
+      "es": "¿Qué clase de falta es: Agresión o golpes?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Immoral Conduct or Breaking Local/State/Federal Law?",
+      "es": "¿Qué clase de falta es: Conducta inmoral o violar leyes locales, estatales o federales?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Vandalism?",
+      "es": "¿Qué clase de falta es: Vandalismo?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    },
+    {
+     "q": {
+      "en": "Which class of offense is: Gross Violation of the Honor Code?",
+      "es": "¿Qué clase de falta es: Violación grave del Honor Code?"
+     },
+     "a": "Class I (Serious Incident)",
+     "t": "Incidente grave",
+     "p": "p.9"
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "icon": "trophy",
+   "title": {
+    "en": "Unit & individual awards",
+    "es": "Premios de unidad e individuales"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "What is the Ivanhoe Cup awarded for?",
+      "es": "¿Por qué se otorga la Ivanhoe Cup?"
+     },
+     "a": "Awarded to the company that has achieved the highest amount of points as a result of all drill competition events from the individual level up through the company level.",
+     "t": "Más puntos en todas las competencias de drill, desde el nivel individual hasta el de compañía.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "What is the Melcher/Elton Combs N1925 Cup awarded for?",
+      "es": "¿Por qué se otorga la Melcher/Elton Combs N1925 Cup?"
+     },
+     "a": "Awarded to the company with highest overall points for uniform and room inspections.",
+     "t": "Más puntos en inspecciones de uniforme y cuarto.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "What is the John W. Kirsch S1945 Cup awarded for?",
+      "es": "¿Por qué se otorga la John W. Kirsch S1945 Cup?"
+     },
+     "a": "Awarded to the company with the highest overall scores based on the Presidential Physical Fitness Test.",
+     "t": "Mejores resultados en el Presidential Physical Fitness Test.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "What is the Maj. Edison B. Lerch S1919 Cup awarded for?",
+      "es": "¿Por qué se otorga la Maj. Edison B. Lerch S1919 Cup?"
+     },
+     "a": "Awarded to the company with the best overall parade lines based on daily march-in standings and assessments of all parades conducted during the school year.",
+     "t": "Mejores líneas de desfile, según el march-in diario y todos los desfiles del año.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "What is the Charles T. Smythe/Harlan P. Davidson Cup awarded for?",
+      "es": "¿Por qué se otorga la Charles T. Smythe/Harlan P. Davidson Cup?"
+     },
+     "a": "Highest Company Composite GPA, the greatest number of NHS members, highest average ACT/SAT scores.",
+     "t": "Mejor GPA combinado de la compañía, más miembros de NHS y mejor promedio de ACT/SAT.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "What is the Edgar A. Schroeder S1910/Roger E. Stangeland S1947 Cup awarded for?",
+      "es": "¿Por qué se otorga la Edgar A. Schroeder S1910/Roger E. Stangeland S1947 Cup?"
+     },
+     "a": "Awarded to the company with the best overall record of success. Largest criteria to win this cup involve behavior and academics.",
+     "t": "Mejor récord general; lo que más cuenta es la conducta y lo académico.",
+     "g": "cup",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Name the St. John's Northwestern Academy individual awards (examples).",
+      "es": "Nombra los premios individuales de St. John's Northwestern Academy (ejemplos)."
+     },
+     "a": "Cadet of the Month · Leader of the Month · Best NCO · Best Set-Up challenge · Best Drilled New/Returning Cadet",
+     "t": "Cadete del mes · Líder del mes · Mejor NCO · Reto Best Set-Up · Cadete nuevo/que regresa con mejor drill",
+     "g": "list",
+     "p": "p.8"
+    },
+    {
+     "q": {
+      "en": "Name the JROTC individual awards (examples).",
+      "es": "Nombra los premios individuales de JROTC (ejemplos)."
+     },
+     "a": "Adventure/Raider Team Member · Community Service · JROTC Orienteering · Color/Honor Guard Member · Rifle Team Member",
+     "t": "Miembro del equipo Adventure/Raider · Servicio comunitario · Orientación JROTC · Miembro del Color/Honor Guard · Miembro del equipo de tiro",
+     "g": "list",
+     "p": "p.8"
+    }
+   ]
+  },
+  {
+   "id": "adults",
+   "icon": "users",
+   "title": {
+    "en": "Adult Leadership",
+    "es": "Adult Leadership"
+   },
+   "cards": [
+    {
+     "q": {
+      "en": "Who is the President?",
+      "es": "¿Quién es: President?"
+     },
+     "a": "Mr. Mike Fink",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Vice President?",
+      "es": "¿Quién es: Vice President?"
+     },
+     "a": "Mr. Eric Sanchez",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Academic Dean?",
+      "es": "¿Quién es: Academic Dean?"
+     },
+     "a": "Mrs. Stephanie Ihler",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Dean of Students and Services?",
+      "es": "¿Quién es: Dean of Students and Services?"
+     },
+     "a": "Mrs. Lindsay Knapp",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Scott Johnston Community Lead?",
+      "es": "¿Quién es: Scott Johnston Community Lead?"
+     },
+     "a": "Mr. Trevor Davis",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Director of Student Operations?",
+      "es": "¿Quién es: Director of Student Operations?"
+     },
+     "a": "Mr. Zach Spreitzer",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the JROTC Senior Army Instructor?",
+      "es": "¿Quién es: JROTC Senior Army Instructor?"
+     },
+     "a": "LTC Ioannis Kiriazis",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the JROTC Army Instructor?",
+      "es": "¿Quién es: JROTC Army Instructor?"
+     },
+     "a": "SFC Michael Trione",
+     "p": "p.10"
+    },
+    {
+     "q": {
+      "en": "Who is the Chaplain?",
+      "es": "¿Quién es: Chaplain?"
+     },
+     "a": "Chad Hart",
+     "p": "p.10"
+    }
+   ]
+  }
+ ],
+ "schoolHonor": {
+  "text": "As a member of this community, I commit to living with integrity. I will be truthful, honest, respectful, and lead others by my words and actions.",
+  "tr": "Como miembro de esta comunidad, me comprometo a vivir con integridad. Seré veraz, honesto y respetuoso, y guiaré a otros con mis palabras y acciones.",
+  "src": "Student Handbook p.5"
+ }
+}
