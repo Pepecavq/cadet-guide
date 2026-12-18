@@ -506,8 +506,6 @@
   "home.count.setAuto": "Countdown set to the next date",
   "home.count.errDate": "Pick a date.",
   "home.count.errPast": "Pick today or a day in the future.",
-  "update.bar": "There's a new version of the guide.",
-  "update.btn": "Update now",
   "cal.prev": "Previous month",
   "cal.next": "Next month",
   "cal.event": "Event",

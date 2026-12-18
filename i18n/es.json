@@ -506,8 +506,6 @@
   "home.count.setAuto": "Cuenta regresiva a la siguiente fecha",
   "home.count.errDate": "Elige una fecha.",
   "home.count.errPast": "Elige hoy o un día futuro.",
-  "update.bar": "Hay una versión nueva de la guía.",
-  "update.btn": "Actualizar",
   "cal.prev": "Mes anterior",
   "cal.next": "Mes siguiente",
   "cal.event": "Evento",

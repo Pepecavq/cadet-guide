@@ -2281,19 +2281,6 @@ h2 > .icon, h3 > .icon, h4 > .icon, .section-head .icon { display: none !importa
 }
 @media (prefers-reduced-motion: no-preference) { .cd-dialog[open] { animation: pl-up .22s ease-out; } }
 
-/* ---------- New version available ---------- */
-.update-bar[hidden] { display: none; }
-.update-bar {
-  position: fixed; z-index: 60; left: 50%; transform: translateX(-50%); bottom: calc(84px + env(safe-area-inset-bottom, 0px));
-  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
-  width: max-content; max-width: calc(100vw - 24px); padding: 10px 12px 10px 16px; border-radius: 14px;
-  background: #14254a; color: #fff; font-weight: 700; box-shadow: 0 10px 30px rgba(0,0,0,.35); border: 2px solid #e0a920;
-}
-.update-bar .icon { width: 20px; height: 20px; color: #e0a920; }
-.update-btn { min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: #e0a920; color: #14254a; font: inherit; font-weight: 800; cursor: pointer; }
-.update-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-@media (min-width: 861px) { .update-bar { bottom: 20px; left: calc(50% + var(--sidebar-w) / 2); } }
-
 /* ---------- Month calendar (Key dates + countdown picker) ---------- */
 .cal { --cal-bg: #fff; --cal-ink: #14254a; --cal-line: rgba(20,37,74,.16); --cal-off: #f6e7b4; --cal-accent: #9b111e;
   background: var(--cal-bg); color: var(--cal-ink); border-radius: 14px; padding: 12px; border: 1px solid var(--cal-line); max-width: 520px; }

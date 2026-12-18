@@ -388,21 +388,7 @@
     window.addEventListener("online", showStatus);
     window.addEventListener("offline", showStatus);
     showStatus();
-    // A newer version took over while this page was open: offer a one-tap reload.
-    const hadController = !!navigator.serviceWorker.controller;
-    const bar = document.getElementById("update-bar");
-    navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (!hadController || !bar) return;
-      if (document.hidden) { location.reload(); return; } // nobody is looking: just load the new version
-      bar.hidden = false;
-    });
-    const btn = document.getElementById("update-btn");
-    if (btn) btn.addEventListener("click", () => location.reload());
-    navigator.serviceWorker.register("sw.js").then((reg) => {
-      // Phones keep tabs open for days: look for a new version whenever the guide comes back to the screen.
-      document.addEventListener("visibilitychange", () => { if (!document.hidden) reg.update().catch(() => {}); });
-      return navigator.serviceWorker.ready;
-    }).then(() => {
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(() => navigator.serviceWorker.ready).then(() => {
       if (note) note.hidden = false;
     }).catch((err) => console.warn("Offline mode unavailable:", err));
   }
