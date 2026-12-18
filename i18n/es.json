@@ -274,7 +274,7 @@
   "beacon.twoHonorText": "Beacon Notes trae el Honor Code del Corps of Cadets: “A Cadet will not lie, cheat, or steal.” El Student Handbook además tiene un Honor Code para toda la escuela:",
   "footer.offline": "Guardada en este aparato: funciona sin internet.",
   "offline.bar": "Estás sin conexión. La guía sigue funcionando con la copia guardada en este aparato.",
-  "nav.planner": "Planear materias",
+  "nav.planner": "Materias",
   "planner.label": "Planea tus clases",
   "planner.lead": "Arma tu horario como un tablero: toca un cuadro, elige una materia y mira cómo se llenan tus requisitos de graduación.",
   "planner.disclaimer": "Esto es un simulador hecho por estudiantes. Tu horario real lo arma el Academic Office, que también decide qué créditos de tu escuela anterior cuentan. Los diplomas también piden un GPA acumulado mínimo (2.0 College Prep, 3.0 honors); esta página no calcula el GPA.",
@@ -461,5 +461,16 @@
   "home.count.hours": "horas",
   "home.count.min": "min",
   "home.count.now": "Está pasando ahora",
-  "home.count.aria": "Faltan {d} días, {h} horas y {m} minutos"
+  "home.count.aria": "Faltan {d} días, {h} horas y {m} minutos",
+  "nav.study": "Estudio",
+  "study.label": "Horas de estudio, ayuda y calificaciones",
+  "study.lead": "Todo lo de estudiar en SJN en un solo lugar: cuándo son las horas de estudio, dónde pedir ayuda, qué te da tu GPA y las reglas de calificaciones y exámenes.",
+  "study.gpaTitle": "Tu GPA, tus horas de estudio",
+  "study.gpaLead": "Tu GPA cambia cómo son tus horas de estudio (lunes a jueves). Elige tu rango:",
+  "study.gpaPick": "Elige tu rango de GPA",
+  "study.gpaHint": "Toca un rango de GPA para ver sus reglas.",
+  "study.planTitle": "Planea tus materias",
+  "study.planSub": "Planeador: arma tus cuatro años",
+  "study.catTitle": "Catálogo de materias",
+  "study.catSub": "Todas las materias por categoría, con de qué tratan"
 }

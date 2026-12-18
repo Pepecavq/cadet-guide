@@ -1,0 +1,191 @@
+{
+  "tonight": {
+    "src": "Student Handbook · Daily Schedule"
+  },
+  "gpa": {
+    "src": "Student Handbook",
+    "tiers": [
+      {
+        "id": "t1",
+        "range": "3.49 & below",
+        "rangeEs": "3.49 o menos",
+        "items": [
+          { "en": "Cell phone turned in to the RFO / TAC office", "es": "Celular entregado en la oficina del RFO / TAC" },
+          { "en": "Dress: SJN PT's", "es": "Ropa: SJN PT's" },
+          { "en": "Main room light is on", "es": "La luz principal del cuarto se queda prendida" }
+        ]
+      },
+      {
+        "id": "t2",
+        "range": "3.50 – 3.79",
+        "rangeEs": "3.50 – 3.79",
+        "items": [
+          { "en": "First 1.5 hours of study hours mandatory", "es": "La primera hora y media de estudio es obligatoria" },
+          { "en": "Dress: SJN PT's", "es": "Ropa: SJN PT's" },
+          { "en": "Last 30 minutes: electronic devices \"for fun\" are allowed", "es": "Últimos 30 minutos: se permiten aparatos electrónicos \"para divertirte\"" }
+        ]
+      },
+      {
+        "id": "t3",
+        "range": "3.80 – 3.99",
+        "rangeEs": "3.80 – 3.99",
+        "items": [
+          { "en": "First 30 minutes of study hours mandatory", "es": "Los primeros 30 minutos de estudio son obligatorios" },
+          { "en": "Dress: SJN PT's", "es": "Ropa: SJN PT's" },
+          { "en": "Nap time: 1 hour", "es": "Siesta: 1 hora" },
+          { "en": "Use of the lounge on your floor", "es": "Uso del lounge de tu piso" },
+          { "en": "Electronic devices \"for fun\" are allowed", "es": "Se permiten aparatos electrónicos \"para divertirte\"" }
+        ]
+      },
+      {
+        "id": "t4",
+        "range": "4.0 & higher",
+        "rangeEs": "4.0 o más",
+        "items": [
+          { "en": "No mandatory study hours", "es": "Sin horas de estudio obligatorias" },
+          { "en": "Dress: SJN PT's", "es": "Ropa: SJN PT's" },
+          { "en": "Nap time: 1.5 hours (you must attend Taps Accountability)", "es": "Siesta: 1.5 horas (tienes que ir a Taps Accountability)" },
+          { "en": "Use of the lounge on your floor", "es": "Uso del lounge de tu piso" },
+          { "en": "Electronic devices \"for fun\" are allowed", "es": "Se permiten aparatos electrónicos \"para divertirte\"" },
+          { "en": "Town pass (1 per week)", "es": "Town pass (1 por semana)" },
+          { "en": "Food ordering 1 time per week", "es": "Pedir comida 1 vez por semana" }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "hours",
+      "icon": "moon",
+      "title": { "en": "Study hours", "es": "Horas de estudio" },
+      "big": { "en": "Monday–Thursday evenings", "es": "Lunes a jueves en la noche" },
+      "points": [
+        { "text": { "en": "First month of school: 7:30–9:30 PM, Monday to Thursday. Starting in October: 7:00–9:00 PM.", "es": "El primer mes de clases: 7:30–9:30 PM, de lunes a jueves. A partir de octubre: 7:00–9:00 PM." }, "src": "Student Handbook" },
+        { "text": { "en": "You study in your room, or in the TLC with permission from a teacher or your RFO/TAC.", "es": "Estudias en tu cuarto, o en el TLC con permiso de un maestro o de tu RFO/TAC." }, "src": "Student Handbook" },
+        { "text": { "en": "Quiet time: no phone calls, showers, gaming, sleeping or disruptive behavior. Resident Life staff can make exceptions.", "es": "Es tiempo en silencio: sin llamadas, regaderazos, videojuegos, dormir ni hacer desorden. El personal de Resident Life puede hacer excepciones." }, "src": "Student Handbook" },
+        { "text": { "en": "In the TLC, the TLC staff and your TAC/RFO take accountability. Follow the TLC rules — if your behavior disrupts learning, you won't be allowed to study there.", "es": "En el TLC, el personal del TLC y tu TAC/RFO pasan lista. Sigue las reglas del TLC: si haces desorden, no te van a dejar estudiar ahí." }, "src": "Student Handbook" },
+        { "text": { "en": "Your GPA can change how study hours work for you — see \"Your GPA, your study hours\" above.", "es": "Tu GPA puede cambiar cómo son tus horas de estudio: ve \"Tu GPA, tus horas de estudio\" arriba." }, "src": "Student Handbook" }
+      ],
+      "mixed": ["study-hours", "sunday-study"]
+    },
+    {
+      "id": "help",
+      "icon": "users",
+      "title": { "en": "Getting help", "es": "Pedir ayuda" },
+      "big": { "en": "Tutorials, peer tutoring, TLC", "es": "Tutorías, tutoría entre compañeros, TLC" },
+      "points": [
+        { "text": { "en": "Morning tutorial is during Period 1 on Monday, Tuesday, Thursday and Friday, to get extra help from your teachers.", "es": "La tutoría de la mañana es en Period 1 los lunes, martes, jueves y viernes, para recibir ayuda extra de tus maestros." }, "src": "Student Handbook" },
+        { "text": { "en": "Everyone reports to their Period 1 Homeroom for an independent study hall. If you are missing work or need remediation, a teacher may assign you (or your parents may ask) to see certain teachers then. Your homeroom teacher or the TLC Director will tell you.", "es": "Todos van a su Homeroom de Period 1 para un study hall independiente. Si te falta trabajo o necesitas reforzar, un maestro puede asignarte (o tus papás pueden pedir) que veas a ciertos maestros en ese tiempo. Te avisa tu maestro de homeroom o el TLC Director." }, "src": "Student Handbook" },
+        { "text": { "en": "Missing Period 1 Study Hall or arriving late to a tutorial counts as an unexcused absence. Tardies to tutorial, study hall or peer tutoring go on your permanent record.", "es": "Faltar al Study Hall de Period 1 o llegar tarde a una tutoría cuenta como falta injustificada. Los retardos a tutoría, study hall o peer tutoring quedan en tu expediente permanente." }, "src": "Student Handbook" },
+        { "text": { "en": "Peer tutoring is after school on Mondays, Tuesdays and Thursdays: one-on-one help in any subject you take. You can sign up, or a teacher can request it for you.", "es": "La tutoría entre compañeros (peer tutoring) es después de clases los lunes, martes y jueves: ayuda uno a uno en cualquier materia que lleves. Te puedes inscribir, o un maestro la puede pedir para ti." }, "src": "Student Handbook" },
+        { "text": { "en": "The school encourages you to speak up for yourself and ask for help when you need it. Faculty also check your progress every week.", "es": "La escuela te pide que hables por ti y pidas ayuda cuando la necesites. Los maestros también revisan tu avance cada semana." }, "src": "Student Handbook" },
+        { "text": { "en": "In the Corps, the S-5 (Academics Officer) and your Company Academic NCO work to promote academic achievement.", "es": "En el Corps, el S-5 (Academics Officer) y el Company Academic NCO de tu compañía trabajan para impulsar el rendimiento académico." }, "src": "Beacon Notes" },
+        { "text": { "en": "Stressed? The school counselor offers short-term counseling; you can make an appointment yourself.", "es": "¿Mucho estrés? La consejera escolar da sesiones cortas de consejería; tú mismo puedes pedir una cita." }, "src": "Student Handbook" }
+      ]
+    },
+    {
+      "id": "lights",
+      "icon": "bulb",
+      "title": { "en": "Early & late lights", "es": "Early y late lights" },
+      "big": { "en": "What you need to ask for them", "es": "Lo que necesitas para pedirlas" },
+      "lists": [
+        {
+          "title": { "en": "Early lights", "es": "Early lights" },
+          "items": [
+            { "en": "No missing assignments or failing grades", "es": "Sin tareas pendientes ni materias reprobadas" },
+            { "en": "No academic support/enhancement plan", "es": "Sin plan de apoyo académico" },
+            { "en": "Room clean and hygiene completed", "es": "Cuarto limpio e higiene hecha" },
+            { "en": "Request it after 8:00 PM and before 9:00 PM", "es": "Pídelas después de las 8:00 PM y antes de las 9:00 PM" },
+            { "en": "Take your 9:00 PM medications first (if you have any)", "es": "Toma antes tus medicinas de las 9:00 PM (si tienes)" },
+            { "en": "Use the time wisely to study and do homework, or you can lose the privilege", "es": "Usa bien el tiempo para estudiar y hacer tarea, o puedes perder el privilegio" },
+            { "en": "Proper uniform for all of study hours; use study hours properly", "es": "Uniforme correcto durante todas las horas de estudio; úsalas bien" }
+          ]
+        },
+        {
+          "title": { "en": "Late lights", "es": "Late lights" },
+          "items": [
+            { "en": "Request it before 9:30 PM", "es": "Pídelas antes de las 9:30 PM" },
+            { "en": "Hygiene completed", "es": "Higiene hecha" },
+            { "en": "Lights out at 11:30 PM or earlier", "es": "Luces apagadas a las 11:30 PM o antes" },
+            { "en": "Use the time wisely to study and do homework, or you can lose the privilege", "es": "Usa bien el tiempo para estudiar y hacer tarea, o puedes perder el privilegio" },
+            { "en": "In your own room, or a hallway/lounge area with RFO/TAC permission (Cove in Smythe)", "es": "En tu cuarto, o en un pasillo o lounge con permiso del RFO/TAC (Cove en Smythe)" },
+            { "en": "No late lights on Sunday", "es": "No hay late lights el domingo" }
+          ]
+        }
+      ],
+      "listsSrc": "Student Handbook"
+    },
+    {
+      "id": "grades",
+      "icon": "chart-bar",
+      "title": { "en": "Grades & classwork", "es": "Calificaciones y tareas" },
+      "big": { "en": "Veracross + Google Classroom", "es": "Veracross + Google Classroom" },
+      "points": [
+        { "text": { "en": "Grades are updated weekly in Veracross — check it routinely. Progress reports go out mid-way through each quarter.", "es": "Las calificaciones se actualizan cada semana en Veracross; revísalo seguido. A mitad de cada quarter se envían reportes de progreso." }, "src": "Student Handbook" },
+        { "text": { "en": "Every course's assignments and content are in Google Classroom daily. You are responsible for all due dates, following each teacher's grading policy.", "es": "Las tareas y el contenido de cada materia están en Google Classroom todos los días. Tú eres responsable de todas las fechas de entrega, según la política de calificación de cada maestro." }, "src": "Student Handbook" },
+        { "text": { "en": "Missing class for a school activity? Tell your teachers as far ahead as possible. You may have to spend extra time with the teacher besides making up the work.", "es": "¿Vas a faltar a clase por una actividad de la escuela? Avisa a tus maestros con la mayor anticipación posible. Además de reponer el trabajo, puede que tengas que pasar tiempo extra con el maestro." }, "src": "Student Handbook" },
+        { "text": { "en": "High school semester grade = Quarter (40%) + Quarter (40%) + Semester Exam (20%). Only the semester grade goes on your transcript.", "es": "Calificación del semestre en high school = Quarter (40%) + Quarter (40%) + Semester Exam (20%). Solo la del semestre va en tu transcript." }, "src": "Student Handbook" },
+        { "text": { "en": "Dean's List: semester GPA 3.5–3.79. Dean's List with Honors: 3.8 or higher.", "es": "Dean's List: GPA del semestre de 3.5 a 3.79. Dean's List with Honors: 3.8 o más." }, "src": "Student Handbook" }
+      ],
+      "link": { "href": "#essentials/essentials-grades", "en": "Grade scale and more in Essentials", "es": "Escala de calificaciones y más en Lo esencial" }
+    },
+    {
+      "id": "eligibility",
+      "icon": "target",
+      "title": { "en": "Grades & activities", "es": "Calificaciones y actividades" },
+      "big": { "en": "GPA above 2.00, no F's", "es": "GPA mayor a 2.00, ninguna F" },
+      "points": [
+        { "text": { "en": "Grades are reviewed at Q1, S1, Q3 and S2 and at mid-quarter progress reports.", "es": "Las calificaciones se revisan en Q1, S1, Q3 y S2 y en los reportes de mitad de quarter." }, "src": "Student Handbook" },
+        { "text": { "en": "To take part in off-campus events, field trips, weekend trips and other extracurriculars you need a GPA above 2.00 and no failing (F) grades.", "es": "Para ir a eventos fuera del campus, excursiones, viajes de fin de semana y otras actividades necesitas un GPA mayor a 2.00 y ninguna F." }, "src": "Student Handbook" },
+        { "text": { "en": "A grade below C- in any class: no academic-day field trips or other events that make you miss more class (Admissions, JROTC, etc.).", "es": "Una calificación menor a C- en cualquier materia: no vas a excursiones en día de clases ni a otros eventos que te hagan perder más clases (Admissions, JROTC, etc.)." }, "src": "Student Handbook" },
+        { "text": { "en": "Sports: a GPA below 2.0 means study hours until it is corrected and no competing for 15 school days (practice is still mandatory). An incomplete makes you ineligible until the makeup work is done, within two weeks.", "es": "Deportes: un GPA menor a 2.0 significa horas de estudio hasta corregirlo y no competir por 15 días de clases (el entrenamiento sigue siendo obligatorio). Un incomplete te deja sin poder competir hasta entregar el trabajo pendiente, en un máximo de dos semanas." }, "src": "Student Handbook" },
+        { "text": { "en": "JROTC cadets may be held to extra academic standards for some roles, leadership positions or ceremonies.", "es": "Los cadetes de JROTC pueden tener requisitos académicos extra para algunos puestos, cargos de liderazgo o ceremonias." }, "src": "Student Handbook" }
+      ],
+      "mixed": ["athletic-eligibility"]
+    },
+    {
+      "id": "integrity",
+      "icon": "shield-check",
+      "title": { "en": "Academic integrity & AI", "es": "Integridad académica e IA" },
+      "big": { "en": "No cheating, plagiarism or AI-made work", "es": "Nada de copiar, plagiar ni hacer trabajos con IA" },
+      "points": [
+        { "text": { "en": "Breaking academic integrity includes cheating, plagiarism (intentional or not) and using AI to produce work you pass off as your own. The school has an AI Acceptable Use Policy — ask your teachers about it.", "es": "Romper la integridad académica incluye copiar, plagiar (a propósito o no) y usar IA para hacer un trabajo que entregas como tuyo. La escuela tiene una AI Acceptable Use Policy; pregúntale a tus maestros." }, "src": "Student Handbook" },
+        { "text": { "en": "Honor Code: \"As a member of this community, I commit to living with integrity. I will be truthful, honest, respectful, and lead others by my words and actions.\"", "es": "Honor Code: \"As a member of this community, I commit to living with integrity. I will be truthful, honest, respectful, and lead others by my words and actions.\"" }, "src": "Student Handbook" }
+      ],
+      "steps": {
+        "title": { "en": "Consequences", "es": "Consecuencias" },
+        "items": [
+          { "en": "1st: 0% on the assignment, redo it for a maximum of 50%, violation on your permanent record and demerits, letter home, probation in honor societies, integrity remediation.", "es": "1.ª: 0% en el trabajo, lo puedes rehacer con máximo 50%, falta en tu expediente permanente y deméritos, carta a tu casa, probation en sociedades de honor, curso de integridad." },
+          { "en": "2nd: 0% with no redo, record and demerits, letter home, removal from honor societies, remediation, no quarter or semester awards, recognitions or promotions.", "es": "2.ª: 0% sin poder rehacerlo, expediente y deméritos, carta a tu casa, te sacan de sociedades de honor, curso de integridad, sin premios, reconocimientos ni ascensos del quarter o semestre." },
+          { "en": "3rd: all of the above, an automatic Student Review Board (SRB), and a recommendation for suspension or possible dismissal.", "es": "3.ª: todo lo anterior, Student Review Board (SRB) automático y recomendación de suspensión o posible expulsión." }
+        ],
+        "src": "Student Handbook"
+      }
+    },
+    {
+      "id": "exams",
+      "icon": "calendar-event",
+      "title": { "en": "Semester exams", "es": "Exámenes semestrales" },
+      "big": { "en": "No early or late exams", "es": "No hay exámenes antes ni después" },
+      "points": [
+        { "text": { "en": "Everyone takes exams on the exam schedule. You can't take them early or late, and you may get a \"0\" for an exam missed by leaving early without communication.", "es": "Todos presentan según el calendario de exámenes. No puedes presentarlos antes ni después, y puedes sacar \"0\" en un examen que pierdas por irte antes sin avisar." }, "src": "Student Handbook" },
+        { "text": { "en": "Travel should follow the 26-27 school calendar. If you ask for early or extended leave for leisure, you still have to meet every due date.", "es": "Los viajes deben seguir el calendario escolar 26-27. Si pides salir antes o regresar después por gusto, igual tienes que cumplir todas las fechas de entrega." }, "src": "Student Handbook" },
+        { "text": { "en": "The semester exam is 20% of your high school semester grade.", "es": "El examen semestral vale el 20% de tu calificación del semestre en high school." }, "src": "Student Handbook" }
+      ],
+      "link": { "href": "#dates", "en": "Key dates", "es": "Fechas clave" }
+    },
+    {
+      "id": "laptop",
+      "icon": "device-laptop",
+      "title": { "en": "Your laptop", "es": "Tu laptop" },
+      "big": { "en": "Windows PC, registered with IT", "es": "PC con Windows, registrada con IT" },
+      "points": [
+        { "text": { "en": "Bring your own Windows laptop (Windows 10 or later) for class and homework. The IT Department does not sell or supply laptops; loaners only with Academic Leadership approval, as supplies last.", "es": "Trae tu propia laptop con Windows (Windows 10 o más nuevo) para clases y tareas. El departamento de IT no vende ni presta laptops; solo hay préstamos con aprobación de Academic Leadership, mientras haya." }, "src": "Student Handbook" },
+        { "text": { "en": "General minimum: Intel i5 (7th gen or later) or AMD equivalent, 8 GB RAM, 512 GB SSD. For Cybersecurity, Computer Science or ERA courses: 16 GB RAM, 512 GB+ SSD and a faster CPU.", "es": "Mínimo general: Intel i5 (7.ª generación o más nueva) o equivalente de AMD, 8 GB de RAM, SSD de 512 GB. Para Cybersecurity, Computer Science o ERA: 16 GB de RAM, SSD de 512 GB o más y un procesador más rápido." }, "src": "Student Handbook" },
+        { "text": { "en": "Register it with IT when you arrive — only registered devices get on the network. Keep antivirus and system updates current. One computer for academics; others need staff approval.", "es": "Regístrala con IT al llegar: solo los equipos registrados entran a la red. Mantén el antivirus y las actualizaciones al día. Una computadora para lo académico; otras necesitan aprobación del personal." }, "src": "Student Handbook" },
+        { "text": { "en": "Back up your work on a flash drive. On TLC computers files are deleted daily, so save to Google Drive.", "es": "Respalda tu trabajo en una USB. En las computadoras del TLC los archivos se borran cada día, así que guarda en Google Drive." }, "src": "Student Handbook" },
+        { "text": { "en": "IT repairs are free (not for Apple products). If your computer is out for repair, a few TLC desktops are available during study hours.", "es": "Las reparaciones de IT son gratis (no para productos Apple). Si tu computadora está en reparación, hay algunas computadoras del TLC para usar en las horas de estudio." }, "src": "Student Handbook" }
+      ]
+    }
+  ]
+}

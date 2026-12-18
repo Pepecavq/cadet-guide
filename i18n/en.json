@@ -274,7 +274,7 @@
   "beacon.twoHonorText": "Beacon Notes gives the Corps of Cadets Honor Code: “A Cadet will not lie, cheat, or steal.” The Student Handbook also has an Honor Code for the whole school:",
   "footer.offline": "Saved on this device: works without internet.",
   "offline.bar": "You're offline. The guide still works with the copy saved on this device.",
-  "nav.planner": "Course planner",
+  "nav.planner": "Courses",
   "planner.label": "Plan your classes",
   "planner.lead": "Build your schedule like a game board: tap a square, pick a class, and watch your graduation requirements fill up.",
   "planner.disclaimer": "This is a student-made simulator. Your real schedule is set by the Academic Office, which also decides which credits from a previous school count. Diplomas also need a minimum cumulative GPA (2.0 College Prep, 3.0 honors); this page doesn't calculate GPA.",
@@ -461,5 +461,16 @@
   "home.count.hours": "hours",
   "home.count.min": "min",
   "home.count.now": "Happening now",
-  "home.count.aria": "{d} days, {h} hours and {m} minutes to go"
+  "home.count.aria": "{d} days, {h} hours and {m} minutes to go",
+  "nav.study": "Study",
+  "study.label": "Study hours, help & grades",
+  "study.lead": "Everything about studying at SJN in one place: when study hours are, where to get help, what your GPA unlocks and the rules for grades and exams.",
+  "study.gpaTitle": "Your GPA, your study hours",
+  "study.gpaLead": "Your GPA changes how study hours work for you (Monday–Thursday). Pick your range:",
+  "study.gpaPick": "Pick your GPA range",
+  "study.gpaHint": "Tap a GPA range to see its rules.",
+  "study.planTitle": "Plan your courses",
+  "study.planSub": "Course planner: build your four years",
+  "study.catTitle": "Course catalog",
+  "study.catSub": "Every course by category, with what it covers"
 }

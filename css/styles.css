@@ -141,6 +141,7 @@ main:focus { outline: none; }
 .theme-travel     { --bg: #e6edf5; --bg-alt: #d8e2ee; --heading: #14254a; --text: #14254a; --accent: #4a6d94; --label: #3f5f82; --card: #ffffff; --line: rgba(20,37,74,.18); --focus-c: #14254a; }
 .theme-packing    { --bg: #ece6d2; --bg-alt: #e2dac2; --heading: #3b3f2c; --text: #3b3f2c; --accent: #9b111e; --label: #9b111e; --card: #ffffff; --line: rgba(59,63,44,.2); --focus-c: #9b111e; }
 .theme-beacon     { --bg: #0f1b36; --bg-alt: #14254a; --heading: #e0a920; --text: #f4efe2; --accent: #f4efe2; --label: #e0a920; --card: #1a2a4f; --line: rgba(244,239,226,.18); --focus-c: #e0a920; }
+.theme-study      { --bg: #eef2ec; --bg-alt: #e2e9df; --heading: #14254a; --text: #14254a; --accent: #1d5a3a; --label: #1d5a3a; --card: #ffffff; --line: rgba(20,37,74,.18); --focus-c: #14254a; }
 .theme-planner    { --bg: #f4efe2; --bg-alt: #ebe4d1; --heading: #7d0e18; --text: #14254a; --accent: #9b111e; --label: #9b111e; --card: #ffffff; --line: rgba(20,37,74,.18); --focus-c: #14254a; }
 
 /* ---------- Sidebar ---------- */
@@ -2174,3 +2175,50 @@ h2 > .icon, h3 > .icon, h4 > .icon, .section-head .icon { display: none !importa
 @media (prefers-reduced-motion: reduce) { .hb-now:hover, .hb-count:hover { transform: none; } }
 
 .hb-tile strong { padding-right: 30px; }
+
+/* ---------- Study ---------- */
+.theme-study h3 { color: var(--heading); font-size: 1.6rem; margin: 0 0 8px; display: flex; gap: 8px; align-items: center; }
+.theme-study .ess-card summary:hover { background: rgba(29,90,58,.07); }
+.st-gpa {
+  background: #14254a; color: #fff; border-radius: var(--radius); padding: 22px 22px 16px;
+  margin: 0 0 22px; border-top: 4px solid #e0a920;
+}
+.theme-study .st-gpa h3 { color: #e0a920; }
+.st-gpa-lead { margin: 0 0 14px; }
+.st-gpa-btns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.st-gpa-btn {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  min-height: 64px; padding: 10px 14px; border-radius: 10px; cursor: pointer;
+  background: #1c3260; color: #fff; border: 2px solid rgba(255,255,255,.25); font: inherit; text-align: left;
+}
+.st-gpa-btn:hover { border-color: #e0a920; }
+.st-gpa-btn[aria-pressed="true"] { background: #e0a920; color: #14254a; border-color: #e0a920; }
+.st-gpa-btn:focus-visible { outline: 3px solid #e0a920; outline-offset: 3px; }
+.st-gpa-k { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.st-gpa-v { font-family: var(--font-head); font-size: 1.25rem; }
+.st-gpa-out { margin: 14px 0 8px; min-height: 2.5em; }
+.st-gpa-hint { margin: 0; color: #dfe6f3; font-style: italic; }
+.st-gpa-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 18px; }
+.st-gpa-list li { display: flex; gap: 8px; align-items: flex-start; }
+.st-gpa-list .icon { flex: none; width: 20px; height: 20px; color: #e0a920; margin-top: 2px; }
+.theme-study .st-gpa .src { color: #dfe6f3; }
+.st-lists { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.st-list { padding: 12px 14px; background: var(--bg); border-radius: 8px; border-left: 4px solid var(--accent); }
+.st-list ul { margin: 0; padding-left: 1.1em; }
+.st-list li { margin-bottom: 6px; }
+.st-plan { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; }
+.st-plan-btn {
+  display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 14px 18px;
+  background: #1d5a3a; color: #fff; border-radius: var(--radius); text-decoration: none;
+}
+.st-plan-btn:hover { background: #164a2f; }
+.st-plan-btn > .icon { flex: none; width: 30px; height: 30px; }
+.st-plan-btn > .icon:last-child { width: 22px; height: 22px; margin-left: auto; }
+.st-plan-btn > span { display: flex; flex-direction: column; gap: 2px; }
+.st-plan-btn strong { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .03em; font-size: 1.15rem; }
+.st-plan-btn:focus-visible { outline: 3px solid var(--focus-c); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .st-gpa-btns { grid-template-columns: 1fr 1fr; }
+  .st-gpa-list, .st-lists, .st-plan { grid-template-columns: 1fr; }
+  .st-gpa { padding: 18px 16px 14px; }
+}

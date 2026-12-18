@@ -244,6 +244,19 @@
           "src": "Student Handbook"
         },
         {
+          "id": "courses",
+          "text": {
+            "en": "Look at the course catalog and plan your classes for the next years in the Course planner.",
+            "es": "Revisa el catálogo de materias y planea tus clases de los próximos años en el planeador de Materias."
+          },
+          "src": "Academic Guide",
+          "link": {
+            "href": "#planner",
+            "en": "Courses",
+            "es": "Materias"
+          }
+        },
+        {
           "id": "aug25",
           "text": {
             "en": "Tuesday, Aug 25: 8:15 AM Opening Ceremony (outdoors) · 10:00 AM all-student orientation (Dining Hall) · 11:30 AM community picnic (Mouso) · 1:00 PM Residence Life meetings, then activities and sports.",
@@ -319,7 +332,12 @@
             "es": "Llega a tiempo a las horas de estudio, de lunes a jueves en la noche: silencio, sin llamadas, videojuegos ni regaderazos."
           },
           "src": "Student Handbook",
-          "mixed": "study-hours"
+          "mixed": "study-hours",
+          "link": {
+            "href": "#study",
+            "en": "Study guide",
+            "es": "Guía de estudio"
+          }
         },
         {
           "id": "sports",
@@ -336,6 +354,19 @@
             "es": "Revisa tus calificaciones en Veracross: se actualizan cada semana."
           },
           "src": "Student Handbook"
+        },
+        {
+          "id": "tutorials",
+          "text": {
+            "en": "Need help in a class? Use Period 1 tutorials (Mon, Tue, Thu, Fri) or peer tutoring after school (Mon, Tue, Thu).",
+            "es": "¿Te cuesta una materia? Usa las tutorías de Period 1 (lun, mar, jue, vie) o peer tutoring después de clases (lun, mar, jue)."
+          },
+          "src": "Student Handbook",
+          "link": {
+            "href": "#study/study-help",
+            "en": "Getting help",
+            "es": "Pedir ayuda"
+          }
         },
         {
           "id": "demerits",
