@@ -2231,3 +2231,5 @@ h2 > .icon, h3 > .icon, h4 > .icon, .section-head .icon { display: none !importa
 .bn-art .ins-svg { display: block; width: 64px; height: 106px; margin: 0 auto; }
 .bn-question .bn-art { margin: 0 0 10px; }
 .bn-question .bn-art .ins-svg { margin: 0; }
+.tl-month { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .05em; font-size: 1.15rem; color: var(--label); margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+.tl-month:first-of-type { margin-top: 8px; }

@@ -1,271 +1,689 @@
 {
- "events": [
-  {
-   "id": "leaders",
-   "start": "2026-08-19",
-   "title": {
-    "en": "Cadet Leaders arrive",
-    "es": "Llegan los Cadet Leaders"
-   },
-   "time": "12:00 pm",
-   "items": [
+  "events": [
     {
-     "en": "Up to 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO and First Captain) arrive no later than 12:00 pm. They were notified individually.",
-     "es": "Hasta 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO y First Captain) llegan a más tardar a las 12:00 pm. Se les avisó personalmente."
+      "id": "leaders",
+      "start": "2026-08-19",
+      "title": {
+        "en": "Cadet Leaders arrive",
+        "es": "Llegan los Cadet Leaders"
+      },
+      "time": "12:00 pm",
+      "items": [
+        {
+          "en": "Up to 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO and First Captain) arrive no later than 12:00 pm. They were notified individually.",
+          "es": "Hasta 15 cadet leaders (First Sergeants, Company Commanders, Battalion Staff, Battalion XO y First Captain) llegan a más tardar a las 12:00 pm. Se les avisó personalmente."
+        },
+        {
+          "en": "They set up in Scott Johnston and prepare briefings and rehearsals to receive the Corps.",
+          "es": "Se instalan en Scott Johnston y preparan briefings y ensayos para recibir al Corps."
+        },
+        {
+          "en": "The calendar lists Cadet Leadership on August 19–20.",
+          "es": "El calendario marca Cadet Leadership el 19 y 20 de agosto."
+        }
+      ],
+      "src": "Arrival Guide · Academic Calendar (as of 09.22.26)",
+      "tag": "leaders"
     },
     {
-     "en": "They set up in Scott Johnston and prepare briefings and rehearsals to receive the Corps.",
-     "es": "Se instalan en Scott Johnston y preparan briefings y ensayos para recibir al Corps."
-    }
-   ],
-   "src": "Arrival Guide",
-   "tag": "leaders"
-  },
-  {
-   "id": "arrival",
-   "start": "2026-08-21",
-   "title": {
-    "en": "Arrival day — all cadets",
-    "es": "Día de llegada: todos los cadetes"
-   },
-   "time": "1:00–3:00 pm",
-   "items": [
-    {
-     "en": "All new and returning cadets arrive between 1:00 and 3:00 pm.",
-     "es": "Todos los cadetes nuevos y de regreso llegan entre 1:00 y 3:00 pm."
+      "id": "arrival",
+      "start": "2026-08-21",
+      "title": {
+        "en": "Arrival day — all cadets",
+        "es": "Día de llegada: todos los cadetes"
+      },
+      "time": "1:00–3:00 pm",
+      "items": [
+        {
+          "en": "The calendar calls it Corps of Cadets Registration.",
+          "es": "El calendario lo llama Corps of Cadets Registration."
+        },
+        {
+          "en": "All new and returning cadets arrive between 1:00 and 3:00 pm.",
+          "es": "Todos los cadetes nuevos y de regreso llegan entre 1:00 y 3:00 pm."
+        },
+        {
+          "en": "Register at the processing stations (medical, academic, finance), move into your barracks room, get your initial uniform issue and welcome briefs.",
+          "es": "Registro en las estaciones (médica, académica, finanzas), mudanza a tu cuarto, primera entrega de uniformes y briefings de bienvenida."
+        },
+        {
+          "en": "Arriving after August 21? Your family should keep the Senior Army Instructor informed.",
+          "es": "¿Llegas después del 21 de agosto? Tu familia debe avisar al Senior Army Instructor."
+        }
+      ],
+      "src": "Arrival Guide · Academic Calendar (as of 09.22.26)",
+      "link": "new"
     },
     {
-     "en": "Register at the processing stations (medical, academic, finance), move into your barracks room, get your initial uniform issue and welcome briefs.",
-     "es": "Registro en las estaciones (médica, académica, finanzas), mudanza a tu cuarto, primera entrega de uniformes y briefings de bienvenida."
+      "id": "orientation",
+      "start": "2026-08-21",
+      "end": "2026-08-24",
+      "title": {
+        "en": "Cadet orientation",
+        "es": "Orientación de cadetes"
+      },
+      "items": [
+        {
+          "en": "Four days on expectations and standards: uniform wear, room inspection standard, customs and courtesies, close order drill, the Honor Code, physical fitness and team building.",
+          "es": "Cuatro días sobre expectativas y estándares: uso del uniforme, estándar de inspección del cuarto, costumbres y cortesías, close order drill, el Honor Code, ejercicio y trabajo en equipo."
+        },
+        {
+          "en": "Returning cadets serve as leaders and mentor new cadets.",
+          "es": "Los cadetes que regresan sirven como líderes y guían a los nuevos."
+        }
+      ],
+      "src": "Arrival Guide"
     },
     {
-     "en": "Arriving after August 21? Your family should keep the Senior Army Instructor informed.",
-     "es": "¿Llegas después del 21 de agosto? Tu familia debe avisar al Senior Army Instructor."
-    }
-   ],
-   "src": "Arrival Guide",
-   "link": "new"
-  },
-  {
-   "id": "orientation",
-   "start": "2026-08-21",
-   "end": "2026-08-24",
-   "title": {
-    "en": "Cadet orientation",
-    "es": "Orientación de cadetes"
-   },
-   "items": [
-    {
-     "en": "Four days on expectations and standards: uniform wear, room inspection standard, customs and courtesies, close order drill, the Honor Code, physical fitness and team building.",
-     "es": "Cuatro días sobre expectativas y estándares: uso del uniforme, estándar de inspección del cuarto, costumbres y cortesías, close order drill, el Honor Code, ejercicio y trabajo en equipo."
+      "id": "aug24",
+      "start": "2026-08-24",
+      "title": {
+        "en": "ISO closing & new student registration",
+        "es": "Cierre de ISO y registro de nuevos"
+      },
+      "items": [
+        {
+          "en": "8:30 am — International Student Orientation Week Closing Ceremony, Chapel.",
+          "es": "8:30 am: ceremonia de cierre de la International Student Orientation Week, en la Chapel."
+        },
+        {
+          "en": "10:00 am — New student registration.",
+          "es": "10:00 am: registro de estudiantes nuevos."
+        }
+      ],
+      "src": "Arrival Guide"
     },
     {
-     "en": "Returning cadets serve as leaders and mentor new cadets.",
-     "es": "Los cadetes que regresan sirven como líderes y guían a los nuevos."
-    }
-   ],
-   "src": "Arrival Guide"
-  },
-  {
-   "id": "aug24",
-   "start": "2026-08-24",
-   "title": {
-    "en": "ISO closing & new student registration",
-    "es": "Cierre de ISO y registro de nuevos"
-   },
-   "items": [
-    {
-     "en": "8:30 am — International Student Orientation Week Closing Ceremony, Chapel.",
-     "es": "8:30 am: ceremonia de cierre de la International Student Orientation Week, en la Chapel."
+      "id": "opening",
+      "start": "2026-08-25",
+      "title": {
+        "en": "Opening Ceremony",
+        "es": "Opening Ceremony"
+      },
+      "items": [
+        {
+          "en": "8:15 am — 26-27 Opening Ceremony (outdoor).",
+          "es": "8:15 am: Opening Ceremony 26-27 (al aire libre)."
+        },
+        {
+          "en": "10:00 am — All-student orientation, Dining Hall.",
+          "es": "10:00 am: orientación para todos, en el Dining Hall."
+        },
+        {
+          "en": "11:30 am — Community picnic, Mouso.",
+          "es": "11:30 am: picnic de la comunidad, en Mouso."
+        },
+        {
+          "en": "1:00 pm — Residence Life meetings (report to your dorm); activities and sports.",
+          "es": "1:00 pm: juntas de Residence Life (preséntate en tu dorm); actividades y deportes."
+        }
+      ],
+      "src": "Arrival Guide"
     },
     {
-     "en": "10:00 am — New student registration.",
-     "es": "10:00 am: registro de estudiantes nuevos."
-    }
-   ],
-   "src": "Arrival Guide"
-  },
-  {
-   "id": "opening",
-   "start": "2026-08-25",
-   "title": {
-    "en": "Opening Ceremony",
-    "es": "Opening Ceremony"
-   },
-   "items": [
-    {
-     "en": "8:15 am — 26-27 Opening Ceremony (outdoor).",
-     "es": "8:15 am: Opening Ceremony 26-27 (al aire libre)."
+      "id": "firstday",
+      "start": "2026-08-26",
+      "title": {
+        "en": "First day of school",
+        "es": "Primer día de clases"
+      },
+      "items": [
+        {
+          "en": "B-Schedule, Chapel, Academy Time.",
+          "es": "B-Schedule, Chapel, Academy Time."
+        }
+      ],
+      "src": "Arrival Guide",
+      "tag": "school",
+      "mixed": "first-day"
     },
     {
-     "en": "10:00 am — All-student orientation, Dining Hall.",
-     "es": "10:00 am: orientación para todos, en el Dining Hall."
+      "id": "laborday",
+      "start": "2026-09-07",
+      "title": {
+        "en": "Labor Day",
+        "es": "Labor Day"
+      },
+      "items": [
+        {
+          "en": "C-Schedule: half day of classes and a community event.",
+          "es": "C-Schedule: medio día de clases y evento de la comunidad."
+        },
+        {
+          "en": "12:15 pm — Cook-out on Guard Path. 2:00 pm — Club sign-up.",
+          "es": "12:15 pm: cook-out en Guard Path. 2:00 pm: inscripción a clubes."
+        }
+      ],
+      "src": "Arrival Guide · Academic Calendar (as of 09.22.26)"
     },
     {
-     "en": "11:30 am — Community picnic, Mouso.",
-     "es": "11:30 am: picnic de la comunidad, en Mouso."
+      "id": "studyoct",
+      "month": "2026-10",
+      "title": {
+        "en": "Study hours move to 7:00–9:00 pm",
+        "es": "Study hours pasan a 7:00–9:00 pm"
+      },
+      "items": [
+        {
+          "en": "Starting in October, Monday–Thursday.",
+          "es": "A partir de octubre, de lunes a jueves."
+        }
+      ],
+      "src": "Student Handbook",
+      "mixed": "study-hours"
     },
     {
-     "en": "1:00 pm — Residence Life meetings (report to your dorm); activities and sports.",
-     "es": "1:00 pm: juntas de Residence Life (preséntate en tu dorm); actividades y deportes."
-    }
-   ],
-   "src": "Arrival Guide"
-  },
-  {
-   "id": "firstday",
-   "start": "2026-08-26",
-   "title": {
-    "en": "First day of school",
-    "es": "Primer día de clases"
-   },
-   "items": [
-    {
-     "en": "B-Schedule, Chapel, Academy Time.",
-     "es": "B-Schedule, Chapel, Academy Time."
-    }
-   ],
-   "src": "Arrival Guide",
-   "tag": "school"
-  },
-  {
-   "id": "laborday",
-   "start": "2026-09-07",
-   "title": {
-    "en": "Labor Day",
-    "es": "Labor Day"
-   },
-   "items": [
-    {
-     "en": "C-Schedule: half day of classes and a community event.",
-     "es": "C-Schedule: medio día de clases y evento de la comunidad."
+      "id": "fallfam",
+      "start": "2026-10-02",
+      "end": "2026-10-05",
+      "title": {
+        "en": "Fall Families Weekend",
+        "es": "Fall Families Weekend"
+      },
+      "items": [
+        {
+          "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
+          "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
+        },
+        {
+          "en": "The calendar shows the weekend October 2–4, with no school Friday the 2nd and Monday the 5th.",
+          "es": "El calendario marca el fin de semana del 2 al 4 de octubre, sin clases el viernes 2 y el lunes 5."
+        }
+      ],
+      "src": "Arrival Guide · Academic Calendar (as of 09.22.26)",
+      "tag": "family"
     },
     {
-     "en": "12:15 pm — Cook-out on Guard Path. 2:00 pm — Club sign-up.",
-     "es": "12:15 pm: cook-out en Guard Path. 2:00 pm: inscripción a clubes."
-    }
-   ],
-   "src": "Arrival Guide"
-  },
-  {
-   "id": "studyoct",
-   "month": "2026-10",
-   "title": {
-    "en": "Study hours move to 7:00–9:00 pm",
-    "es": "Study hours pasan a 7:00–9:00 pm"
-   },
-   "items": [
+      "id": "springfam",
+      "start": "2027-04-23",
+      "end": "2027-04-26",
+      "title": {
+        "en": "Spring Families Weekend",
+        "es": "Spring Families Weekend"
+      },
+      "items": [
+        {
+          "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
+          "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
+        },
+        {
+          "en": "The calendar shows the weekend April 23–25, with no school Monday the 26th.",
+          "es": "El calendario marca el fin de semana del 23 al 25 de abril, sin clases el lunes 26."
+        }
+      ],
+      "src": "Arrival Guide · Academic Calendar (as of 09.22.26)",
+      "tag": "family"
+    },
     {
-     "en": "Starting in October, Monday–Thursday.",
-     "es": "A partir de octubre, de lunes a jueves."
-    }
-   ],
-   "src": "Student Handbook",
-   "mixed": "study-hours"
-  },
-  {
-   "id": "fallfam",
-   "start": "2026-10-02",
-   "end": "2026-10-05",
-   "title": {
-    "en": "Fall Families Weekend",
-    "es": "Fall Families Weekend"
-   },
-   "items": [
+      "id": "football",
+      "start": "2026-08-04",
+      "title": {
+        "en": "Football registration",
+        "es": "Registro de football"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
     {
-     "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
-     "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
-    }
-   ],
-   "src": "Arrival Guide",
-   "tag": "family"
-  },
-  {
-   "id": "springfam",
-   "start": "2027-04-23",
-   "end": "2027-04-26",
-   "title": {
-    "en": "Spring Families Weekend",
-    "es": "Spring Families Weekend"
-   },
-   "items": [
+      "id": "soccer",
+      "start": "2026-08-17",
+      "title": {
+        "en": "Soccer registration",
+        "es": "Registro de soccer"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
     {
-     "en": "Families are welcome on campus. Watch Reveille for the schedule and timeline of events.",
-     "es": "Las familias son bienvenidas en el campus. Revisa el Reveille para ver el horario y el programa de eventos."
+      "id": "iso",
+      "start": "2026-08-17",
+      "end": "2026-08-23",
+      "title": {
+        "en": "ISO — International Student Orientation",
+        "es": "ISO: orientación para estudiantes internacionales"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "endq1",
+      "start": "2026-10-16",
+      "title": {
+        "en": "End of 1st Quarter",
+        "es": "Fin del 1st Quarter"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "servacad",
+      "start": "2026-09-12",
+      "title": {
+        "en": "Service Academy Day",
+        "es": "Service Academy Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "golf",
+      "start": "2026-10-02",
+      "title": {
+        "en": "Golf Outing · Teacher Conferences",
+        "es": "Golf Outing · juntas con maestros"
+      },
+      "items": [
+        {
+          "en": "No school.",
+          "es": "No hay clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "homecoming",
+      "start": "2026-10-03",
+      "title": {
+        "en": "Homecoming football game",
+        "es": "Partido de football de Homecoming"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "oct5",
+      "start": "2026-10-05",
+      "title": {
+        "en": "No school",
+        "es": "No hay clases"
+      },
+      "items": [
+        {
+          "en": "No school.",
+          "es": "No hay clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "falldance",
+      "start": "2026-10-17",
+      "title": {
+        "en": "Fall Dance",
+        "es": "Fall Dance"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "fallact",
+      "start": "2026-10-20",
+      "title": {
+        "en": "Fall ACT Test",
+        "es": "Fall ACT Test"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "veterans",
+      "start": "2026-11-11",
+      "title": {
+        "en": "Veterans Day",
+        "es": "Veterans Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "tgdinner",
+      "start": "2026-11-17",
+      "title": {
+        "en": "Thanksgiving Dinner",
+        "es": "Cena de Thanksgiving"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "nov20",
+      "start": "2026-11-20",
+      "title": {
+        "en": "Half day of school",
+        "es": "Medio día de clases"
+      },
+      "items": [
+        {
+          "en": "Half day of classes.",
+          "es": "Medio día de clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "thanksgiving",
+      "start": "2026-11-21",
+      "end": "2026-11-29",
+      "title": {
+        "en": "Thanksgiving Break",
+        "es": "Thanksgiving Break"
+      },
+      "items": [
+        {
+          "en": "Break begins November 21; Thanksgiving Day is November 26. Classes resume Monday, November 30.",
+          "es": "Empieza el 21 de noviembre; Thanksgiving Day es el 26. Las clases vuelven el lunes 30 de noviembre."
+        },
+        {
+          "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
+          "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26) · Student Handbook"
+    },
+    {
+      "id": "endq2",
+      "start": "2026-12-11",
+      "title": {
+        "en": "End of 2nd Quarter",
+        "es": "Fin del 2nd Quarter"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "carols",
+      "start": "2026-12-13",
+      "title": {
+        "en": "Festival of Lessons & Carols (tentative)",
+        "es": "Festival of Lessons & Carols (por confirmar)"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "exams1",
+      "start": "2026-12-14",
+      "end": "2026-12-17",
+      "title": {
+        "en": "1st Semester Exams",
+        "es": "Exámenes del 1er semestre"
+      },
+      "items": [
+        {
+          "en": "You can't take exams early or late; missing one for an early departure without communication can mean a 0.",
+          "es": "No se pueden presentar antes ni después; faltar por irte antes sin avisar puede significar un 0."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26) · Student Handbook"
+    },
+    {
+      "id": "boarshead",
+      "start": "2026-12-14",
+      "title": {
+        "en": "Boar's Head",
+        "es": "Boar's Head"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "dec17",
+      "start": "2026-12-17",
+      "title": {
+        "en": "Half day of classes",
+        "es": "Medio día de clases"
+      },
+      "items": [
+        {
+          "en": "Half day of classes.",
+          "es": "Medio día de clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "winter",
+      "start": "2026-12-18",
+      "end": "2027-01-03",
+      "title": {
+        "en": "Holiday Break",
+        "es": "Holiday Break (vacaciones de invierno)"
+      },
+      "items": [
+        {
+          "en": "Break begins December 18 and ends January 3. Christmas Day is December 25.",
+          "es": "Empieza el 18 de diciembre y termina el 3 de enero. Navidad es el 25 de diciembre."
+        },
+        {
+          "en": "All students must leave campus.",
+          "es": "Todos los estudiantes deben salir del campus."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26) · Student Handbook"
+    },
+    {
+      "id": "sem2",
+      "start": "2027-01-04",
+      "title": {
+        "en": "Classes resume · Semester 2 begins",
+        "es": "Vuelven las clases · empieza el semestre 2"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "midterm",
+      "start": "2027-01-05",
+      "title": {
+        "en": "Midterm registration",
+        "es": "Midterm registration"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "midball",
+      "start": "2027-02-06",
+      "title": {
+        "en": "Midwinter Ball",
+        "es": "Midwinter Ball"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "mardigras",
+      "start": "2027-02-09",
+      "title": {
+        "en": "Mardi Gras Day",
+        "es": "Mardi Gras Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "midwinter",
+      "start": "2027-02-10",
+      "end": "2027-02-14",
+      "title": {
+        "en": "Mid Winter Break",
+        "es": "Mid Winter Break"
+      },
+      "items": [
+        {
+          "en": "No school.",
+          "es": "No hay clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "springact",
+      "start": "2027-03-02",
+      "title": {
+        "en": "Spring ACT Testing Day",
+        "es": "Spring ACT Testing Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "endq3",
+      "start": "2027-03-05",
+      "title": {
+        "en": "End of 3rd Quarter",
+        "es": "Fin del 3rd Quarter"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "mar19",
+      "start": "2027-03-19",
+      "title": {
+        "en": "Half day of classes",
+        "es": "Medio día de clases"
+      },
+      "items": [
+        {
+          "en": "Half day of classes.",
+          "es": "Medio día de clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "spring",
+      "start": "2027-03-20",
+      "end": "2027-04-04",
+      "title": {
+        "en": "Spring Break",
+        "es": "Spring Break"
+      },
+      "items": [
+        {
+          "en": "The calendar marks no school from March 20; Spring Break ends April 4 and classes resume Monday, April 5. Easter is March 28 and Easter Monday March 29.",
+          "es": "El calendario marca sin clases desde el 20 de marzo; Spring Break termina el 4 de abril y las clases vuelven el lunes 5 de abril. Pascua es el 28 de marzo y Easter Monday el 29."
+        },
+        {
+          "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
+          "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26) · Student Handbook"
+    },
+    {
+      "id": "excalibur",
+      "start": "2027-04-24",
+      "title": {
+        "en": "Excalibur",
+        "es": "Excalibur"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "apr26",
+      "start": "2027-04-26",
+      "title": {
+        "en": "No school",
+        "es": "No hay clases"
+      },
+      "items": [
+        {
+          "en": "No school.",
+          "es": "No hay clases."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "alumni",
+      "start": "2027-04-30",
+      "end": "2027-05-01",
+      "title": {
+        "en": "Alumni Weekend",
+        "es": "Alumni Weekend"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "prom",
+      "start": "2027-05-15",
+      "title": {
+        "en": "Prom",
+        "es": "Prom"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "examsSr",
+      "start": "2027-05-17",
+      "end": "2027-05-20",
+      "title": {
+        "en": "Final exams — seniors",
+        "es": "Exámenes finales: seniors"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "commencement",
+      "start": "2027-05-21",
+      "end": "2027-05-22",
+      "title": {
+        "en": "Commencement",
+        "es": "Commencement (graduación)"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "examsUc",
+      "start": "2027-05-24",
+      "end": "2027-05-27",
+      "title": {
+        "en": "Final exams — underclassmen",
+        "es": "Exámenes finales: underclassmen"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "awards",
+      "start": "2027-05-27",
+      "title": {
+        "en": "Underclassman Awards",
+        "es": "Underclassman Awards"
+      },
+      "items": [
+        {
+          "en": "After that: Summer Vacation. All students must leave campus.",
+          "es": "Después: vacaciones de verano. Todos los estudiantes deben salir del campus."
+        }
+      ],
+      "src": "Academic Calendar (as of 09.22.26) · Student Handbook"
+    },
+    {
+      "id": "memorial",
+      "start": "2027-05-31",
+      "title": {
+        "en": "Memorial Day",
+        "es": "Memorial Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
     }
-   ],
-   "src": "Arrival Guide",
-   "tag": "family"
+  ],
+  "tbd": [],
+  "breakRule": {
+    "text": {
+      "en": "For every major break (Thanksgiving, Christmas, Spring Break and the end of the year), families must submit departure and return travel details at least two weeks before the break starts.",
+      "es": "Para cada receso largo (Thanksgiving, Christmas, Spring Break y fin de año), las familias deben enviar los datos del viaje de ida y de regreso al menos dos semanas antes de que empiece el receso."
+    },
+    "src": "Transportation Details",
+    "mixed": "break-notice"
   }
- ],
- "tbd": [
-  {
-   "id": "thanksgiving",
-   "title": {
-    "en": "Thanksgiving break",
-    "es": "Thanksgiving break"
-   },
-   "note": {
-    "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
-    "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
-   },
-   "src": "Student Handbook"
-  },
-  {
-   "id": "winter",
-   "title": {
-    "en": "Winter Break / Christmas",
-    "es": "Winter Break / Christmas"
-   },
-   "note": {
-    "en": "All students must leave campus.",
-    "es": "Todos los estudiantes deben salir del campus."
-   },
-   "src": "Student Handbook"
-  },
-  {
-   "id": "exams",
-   "title": {
-    "en": "Semester exams",
-    "es": "Exámenes semestrales"
-   },
-   "note": {
-    "en": "Exams can't be taken early or late; missing one for an early departure without communication can mean a 0.",
-    "es": "No se pueden presentar antes ni después; faltar por irte antes sin avisar puede significar un 0."
-   },
-   "src": "Student Handbook"
-  },
-  {
-   "id": "spring",
-   "title": {
-    "en": "Spring Break",
-    "es": "Spring Break"
-   },
-   "note": {
-    "en": "International and out-of-state students may be able to stay on campus for a nominal fee.",
-    "es": "Los estudiantes internacionales y de otros estados pueden quedarse en el campus pagando una cuota."
-   },
-   "src": "Student Handbook"
-  },
-  {
-   "id": "end",
-   "title": {
-    "en": "End of the school year / Summer Vacation",
-    "es": "Fin del año escolar / vacaciones de verano"
-   },
-   "note": {
-    "en": "All students must leave campus for Summer Vacation.",
-    "es": "Todos los estudiantes deben salir del campus en las vacaciones de verano."
-   },
-   "src": "Student Handbook"
-  }
- ],
- "breakRule": {
-  "text": {
-   "en": "For every major break (Thanksgiving, Christmas, Spring Break and the end of the year), families must submit departure and return travel details at least two weeks before the break starts.",
-   "es": "Para cada receso largo (Thanksgiving, Christmas, Spring Break y fin de año), las familias deben enviar los datos del viaje de ida y de regreso al menos dos semanas antes de que empiece el receso."
-  },
-  "src": "Transportation Details",
-  "mixed": "break-notice"
- }
 }

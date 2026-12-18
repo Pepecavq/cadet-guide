@@ -58,17 +58,27 @@
         "</div></li>";
     };
 
+    // One list per month, so the long calendar is easy to scan.
+    const months = [];
+    events.forEach((e) => {
+      const s = startOf(e), key = s.getFullYear() + "-" + (s.getMonth() + 1);
+      let g = months[months.length - 1];
+      if (!g || g.key !== key) { g = { key, name: fmt(s, { month: "long", year: "numeric" }), list: [] }; months.push(g); }
+      g.list.push(e);
+    });
+
     const tbd = D.tbd.map((b) =>
       '<li class="tbd-card card" id="dates-' + b.id + '" data-search data-search-title="' + esc(L(b.title)) + '">' +
         "<h4>" + esc(L(b.title)) + '</h4><p class="tbd-check">' + icon("calendar-event") + esc(t("dates.check")) + "</p>" +
         "<p>" + esc(L(b.note)) + srcTag(b.src) + "</p></li>").join("");
 
     return '<div class="section-inner">' + sectionHead("dates", t("dates.label"), t("dates.lead")) + nextBlock +
-      '<h3 id="dates-timeline">' + esc(t("dates.timeline")) + '</h3><ol class="date-list">' + events.map(item).join("") + "</ol>" +
+      '<h3 id="dates-timeline">' + esc(t("dates.timeline")) + "</h3>" + months.map((g) =>
+        '<h4 class="tl-month" id="dates-m-' + g.key + '">' + esc(g.name) + '</h4><ol class="date-list">' + g.list.map(item).join("") + "</ol>").join("") +
     "</div>" +
     '<div class="band-alt"><div class="section-inner">' +
-      '<h3 id="dates-tbd">' + esc(t("dates.tbd")) + '</h3><p class="lead-sm">' + esc(t("dates.tbdLead")) + "</p>" +
-      '<ul class="tbd-grid">' + tbd + "</ul>" +
+      (tbd ? '<h3 id="dates-tbd">' + esc(t("dates.tbd")) + '</h3><p class="lead-sm">' + esc(t("dates.tbdLead")) + "</p>" +
+      '<ul class="tbd-grid">' + tbd + "</ul>" : "") +
       '<div class="card travel-rule" data-search><h4>' + icon("plane") + esc(t("dates.travelRule")) + "</h4><p>" + esc(L(D.breakRule.text)) + srcTag(D.breakRule.src) + "</p>" +
         mixedBox(mixed[D.breakRule.mixed], D.breakRule.mixed + "-dates") +
         '<a class="btn btn-small" href="#travel">' + icon("chevron-right") + esc(t("dates.goTravel")) + "</a></div>" +

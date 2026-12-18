@@ -357,5 +357,27 @@
         }
       }
     ]
+  },
+  "first-day": {
+    "topic": {
+      "en": "First day of school",
+      "es": "Primer día de clases"
+    },
+    "sources": [
+      {
+        "doc": "Arrival Guide",
+        "text": {
+          "en": "Tuesday, August 25: Opening Ceremony and orientation. Wednesday, August 26: first day of school (B-Schedule).",
+          "es": "Martes 25 de agosto: Opening Ceremony y orientación. Miércoles 26 de agosto: primer día de clases (B-Schedule)."
+        }
+      },
+      {
+        "doc": "Academic Calendar (as of 09.22.26)",
+        "text": {
+          "en": "August 25: First Day of School.",
+          "es": "25 de agosto: First Day of School."
+        }
+      }
+    ]
   }
 }
