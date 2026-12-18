@@ -2233,3 +2233,50 @@ h2 > .icon, h3 > .icon, h4 > .icon, .section-head .icon { display: none !importa
 .bn-question .bn-art .ins-svg { margin: 0; }
 .tl-month { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .05em; font-size: 1.15rem; color: var(--label); margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
 .tl-month:first-of-type { margin-top: 8px; }
+
+/* ---------- Countdown picker ---------- */
+.hb-count { cursor: default; }
+.hb-count:hover { transform: none; }
+.hb-count-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hb-count-edit {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35); font: inherit; font-weight: 700; cursor: pointer;
+}
+.hb-count-edit:hover { background: rgba(255,255,255,.24); }
+.hb-count-edit .icon { width: 18px; height: 18px; }
+.hb-count-edit:focus-visible, .hb-count-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.hb-count-link { color: inherit; text-decoration: none; display: block; border-radius: 12px; }
+.hb-count-link:hover .hb-count-ev { text-decoration: underline; }
+.cd-dialog { width: min(620px, calc(100vw - 16px)); max-height: min(88vh, 820px); margin: auto; padding: 0; border: 0; border-radius: 16px; background: var(--cream); color: var(--navy); box-shadow: 0 24px 70px rgba(0,0,0,.45); --focus: var(--navy); }
+.cd-dialog[open] { display: flex; flex-direction: column; }
+.cd-dialog::backdrop { background: rgba(8,14,30,.65); }
+.cd-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 16px 12px 20px; border-bottom: 1px solid rgba(20,37,74,.15); }
+.cd-head h2 { margin: 0; font-size: 1.5rem; display: flex; gap: 8px; align-items: center; color: var(--navy); }
+.cd-close { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: var(--navy); cursor: pointer; }
+.cd-close:hover { background: rgba(20,37,74,.08); }
+.cd-body { overflow: auto; padding: 16px 20px 20px; }
+.cd-h { display: flex; gap: 8px; align-items: center; font-size: 1.1rem; margin: 18px 0 10px; color: var(--maroon); font-family: var(--font-head); text-transform: uppercase; letter-spacing: .03em; }
+.cd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cd-opt { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; min-height: 56px; padding: 10px 14px; border-radius: 10px; background: #fff; color: var(--navy); border: 2px solid rgba(20,37,74,.18); font: inherit; text-align: left; cursor: pointer; }
+.cd-opt:hover { border-color: var(--maroon); }
+.cd-opt[aria-pressed="true"] { border-color: var(--maroon); background: var(--maroon); color: #fff; }
+.cd-opt-t { font-weight: 800; line-height: 1.2; }
+.cd-opt-d { font-size: .88rem; opacity: .85; }
+.cd-opt:focus-visible, .cd-close:focus-visible, .cd-custom input:focus-visible, .cd-all summary:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.cd-custom { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; align-items: end; }
+.cd-custom label { font-weight: 700; font-size: .92rem; grid-row: 1; }
+.cd-custom input { grid-row: 2; min-height: 44px; padding: 8px 10px; border: 2px solid rgba(20,37,74,.3); border-radius: 8px; font: inherit; background: #fff; color: var(--navy); width: 100%; }
+.cd-custom .cd-err { grid-column: 1 / -1; margin: 0; color: #9b111e; font-weight: 700; min-height: 0; }
+.cd-custom .cd-err:empty { display: none; }
+.cd-custom .btn { grid-column: 1 / -1; justify-self: start; }
+.cd-all { margin-top: 18px; }
+.cd-all summary { display: flex; gap: 8px; align-items: center; min-height: 44px; cursor: pointer; font-weight: 800; color: var(--maroon); }
+.cd-all .cd-grid { margin-top: 8px; }
+.cd-note { margin: 16px 0 0; font-size: .88rem; opacity: .8; }
+@media (max-width: 640px) {
+  .cd-dialog { width: 100vw; max-width: 100vw; max-height: 92vh; margin: auto 0 0; border-radius: 16px 16px 0 0; }
+  .cd-grid { grid-template-columns: 1fr; }
+  .cd-custom { grid-template-columns: 1fr; }
+  .cd-custom label, .cd-custom input { grid-row: auto; }
+}
+@media (prefers-reduced-motion: no-preference) { .cd-dialog[open] { animation: pl-up .22s ease-out; } }

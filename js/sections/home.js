@@ -36,12 +36,18 @@
         "</div>" +
         '<div class="hb-intro"><p>' + esc(t("home.intro")) + '</p><p class="hb-disc">' + esc(t("disclaimer")) + "</p></div>" +
         '<a class="hb-now" id="home-now" href="#schedule"><span class="hb-k">' + icon("clock") + esc(t("home.now.title")) + '</span><span class="hb-now-body"></span></a>' +
-        '<a class="hb-count" id="home-count" href="#dates"><span class="hb-k">' + icon("hourglass") + esc(t("home.count.title")) + '</span><span class="hb-count-body"></span></a>' +
+        '<div class="hb-count" id="home-count">' +
+          '<div class="hb-count-top"><span class="hb-k">' + icon("hourglass") + esc(t("home.count.title")) + "</span>" +
+            '<button type="button" class="hb-count-edit" id="home-count-edit" aria-haspopup="dialog">' + icon("pencil") + "<span>" + esc(t("home.count.change")) + "</span></button></div>" +
+          '<a class="hb-count-link" href="#dates"><span class="hb-count-body"></span></a>' +
+          '<span class="visually-hidden" id="home-count-live" aria-live="polite"></span>' +
+        "</div>" +
         quick.map((q) =>
           '<a class="hb-tile hb-' + q.v + '" href="' + q.href + '"><strong>' + esc(t(q.title)) + "</strong><span>" + esc(t(q.sub)) + "</span>" +
           icon("arrow-up-right", "hb-arrow") + "</a>").join("") +
         stats.map((s) => '<div class="hb-stat"><span class="hb-stat-n">' + s.n + "</span><span>" + esc(t(s.k)) + "</span></div>").join("") +
       "</div>" +
+      '<dialog class="cd-dialog" id="home-count-dlg" aria-labelledby="cd-title"></dialog>' +
       '<h2 class="hb-h2">' + esc(t("home.sectionsTitle")) + "</h2>" +
       '<ul class="hb-sections">' + tiles + "</ul>" +
     "</div>";
@@ -127,36 +133,132 @@
       (nx ? '<span class="hb-now-next">' + esc(t(nx.tomorrow ? "home.now.nextTomorrow" : "home.now.next", { x: nx.labels.map(L).join(" + "), t: nx.startTxt })) + "</span>" : "") +
       '<span class="hb-now-note">' + esc(t("home.now.note")) + "</span>";
   }
+  /* ---------- Countdown: the next date by default, or one the cadet picks (saved on this device) ---------- */
+  const COUNT_KEY = "home.count";
+  const RECOMMENDED = ["thanksgiving", "exams1", "winter", "sem2", "midwinter", "spring", "springfam", "prom", "examsSr", "commencement", "examsUc", "fallfam", "homecoming"];
+  const dayNum = (y, m, d) => Date.UTC(y, m - 1, d) / 86400000;
+  const num = (s) => { const [y, m, d] = s.split("-").map(Number); return dayNum(y, m, d); };
+  const todayNum = () => { const c = sjnClock(); return dayNum(c.y, c.mo, c.d); };
+  function fmtDay(n, opts) {
+    const loc = api.lang === "es" ? "es-MX" : "en-US";
+    const s = new Intl.DateTimeFormat(loc, Object.assign({ timeZone: "UTC" }, opts)).format(new Date(n * 86400000));
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  // Dated events that have not ended yet, soonest first
+  function upcoming() {
+    const today = todayNum();
+    return DATES.events.filter((e) => e.start).map((e) => ({ e, s: num(e.start), en: num(e.end || e.start) }))
+      .filter((x) => x.en >= today).sort((a, b) => a.s - b.s || a.en - b.en);
+  }
+  function readChoice() {
+    const c = api.store.get(COUNT_KEY, null);
+    if (!c || typeof c !== "object") return { type: "auto" };
+    if (c.type === "ev" && typeof c.id === "string") return c;
+    if (c.type === "custom" && /^\d{4}-\d{2}-\d{2}$/.test(c.date)) return { type: "custom", date: c.date, name: String(c.name || "").slice(0, 40) };
+    return { type: "auto" };
+  }
+  // What the card shows: {title, s, en, href, custom}
+  function target() {
+    const ch = readChoice(), list = upcoming();
+    if (ch.type === "ev") {
+      const x = list.find((y) => y.e.id === ch.id);
+      if (x) return { title: api.L(x.e.title), s: x.s, en: x.en, href: "#dates/" + x.e.id };
+    }
+    if (ch.type === "custom") {
+      const n = num(ch.date);
+      return { title: ch.name || api.t("home.count.myDay"), s: n, en: n, href: "#dates", custom: true };
+    }
+    const x = list[0];
+    return x ? { title: api.L(x.e.title), s: x.s, en: x.en, href: "#dates/" + x.e.id } : null;
+  }
   function paintCount(root) {
     const box = root.querySelector("#home-count .hb-count-body");
     if (!box || !DATES) return;
-    const { t, L, esc } = api, c = sjnClock();
-    const dayNum = (y, m, d) => Date.UTC(y, m - 1, d) / 86400000;
-    const today = dayNum(c.y, c.mo, c.d);
-    const num = (s) => { const [y, m, d] = s.split("-").map(Number); return dayNum(y, m, d); };
-    const ev = DATES.events.filter((e) => e.start).map((e) => ({ e, s: num(e.start), en: num(e.end || e.start) }))
-      .filter((x) => x.en >= today).sort((a, b) => a.s - b.s)[0];
-    const link = root.querySelector("#home-count");
-    if (!ev) { box.innerHTML = '<span class="hb-count-none">' + esc(t("dates.noNext")) + "</span>"; return; }
-    link.setAttribute("href", "#dates/" + ev.e.id);
-    const loc = api.lang === "es" ? "es-MX" : "en-US";
-    let when = new Intl.DateTimeFormat(loc, { timeZone: "UTC", weekday: "short", month: "long", day: "numeric", year: "numeric" }).format(new Date(ev.s * 86400000));
-    when = when.charAt(0).toUpperCase() + when.slice(1);
+    const { t, esc } = api, c = sjnClock(), today = todayNum();
+    const tg = target();
+    const link = root.querySelector("#home-count .hb-count-link");
+    if (!tg) { box.innerHTML = '<span class="hb-count-none">' + esc(t("dates.noNext")) + "</span>"; return; }
+    link.setAttribute("href", tg.href);
+    const when = fmtDay(tg.s, { weekday: "short", month: "long", day: "numeric", year: "numeric" });
     let body;
-    if (ev.s <= today) body = '<strong class="hb-count-now">' + esc(t("home.count.now")) + "</strong>";
+    if (tg.custom && tg.en < today) body = '<strong class="hb-count-now">' + esc(t("home.count.passed")) + "</strong>";
+    else if (tg.s <= today) body = '<strong class="hb-count-now">' + esc(t(tg.custom ? "home.count.today" : "home.count.now")) + "</strong>";
     else {
-      const mins = (ev.s - today) * 1440 - c.min; // until 12:00 AM SJN time on the first day
+      const mins = (tg.s - today) * 1440 - c.min; // until 12:00 AM SJN time on the first day
       const d = Math.floor(mins / 1440), h = Math.floor((mins % 1440) / 60), m = mins % 60;
       const unit = (n, k) => '<span class="hb-cu"><b>' + n + "</b><small>" + esc(t(k)) + "</small></span>";
       body = '<span class="hb-count-n" aria-label="' + esc(t("home.count.aria", { d, h, m })) + '">' + unit(d, "home.count.days") + unit(h, "home.count.hours") + unit(m, "home.count.min") + "</span>";
     }
-    box.innerHTML = '<span class="hb-count-ev">' + esc(L(ev.e.title)) + '</span><span class="hb-count-when">' + esc(when) + "</span>" + body;
+    box.innerHTML = '<span class="hb-count-ev">' + esc(tg.title) + '</span><span class="hb-count-when">' + esc(when) + "</span>" + body;
+  }
+
+  /* ---------- Countdown picker ---------- */
+  function pickerHtml() {
+    const { t, L, esc, icon } = api;
+    const ch = readChoice(), list = upcoming();
+    const sel = (on) => ' aria-pressed="' + on + '"';
+    const opt = (x) => '<button type="button" class="cd-opt" data-ev="' + x.e.id + '"' + sel(ch.type === "ev" && ch.id === x.e.id) + ">" +
+      '<span class="cd-opt-t">' + esc(L(x.e.title)) + '</span><span class="cd-opt-d">' + esc(fmtDay(x.s, { month: "short", day: "numeric", year: "numeric" })) + "</span></button>";
+    const rec = RECOMMENDED.map((id) => list.find((x) => x.e.id === id)).filter(Boolean).sort((a, b) => a.s - b.s);
+    const recIds = new Set(rec.map((x) => x.e.id));
+    const rest = list.filter((x) => !recIds.has(x.e.id));
+    const c = sjnClock();
+    const todayIso = c.y + "-" + String(c.mo).padStart(2, "0") + "-" + String(c.d).padStart(2, "0");
+    return '<div class="cd-head"><h2 id="cd-title">' + icon("hourglass") + esc(t("home.count.pickTitle")) + "</h2>" +
+        '<button type="button" class="cd-close" data-cd-close aria-label="' + esc(t("home.count.close")) + '">' + icon("x") + "</button></div>" +
+      '<div class="cd-body">' +
+        '<button type="button" class="cd-opt cd-auto" data-auto' + sel(ch.type === "auto") + '><span class="cd-opt-t">' + esc(t("home.count.auto")) + '</span><span class="cd-opt-d">' + esc(t("home.count.autoSub")) + "</span></button>" +
+        (rec.length ? '<h3 class="cd-h">' + icon("award") + esc(t("home.count.rec")) + '</h3><div class="cd-grid">' + rec.map(opt).join("") + "</div>" : "") +
+        '<h3 class="cd-h">' + icon("pencil") + esc(t("home.count.anyDay")) + "</h3>" +
+        '<form class="cd-custom" id="cd-custom" novalidate>' +
+          '<label for="cd-date">' + esc(t("home.count.dateLabel")) + '</label><input type="date" id="cd-date" min="' + todayIso + '" value="' + (ch.type === "custom" ? esc(ch.date) : "") + '" required>' +
+          '<label for="cd-name">' + esc(t("home.count.nameLabel")) + '</label><input type="text" id="cd-name" maxlength="40" autocomplete="off" placeholder="' + esc(t("home.count.namePh")) + '" value="' + (ch.type === "custom" ? esc(ch.name) : "") + '">' +
+          '<p class="cd-err" id="cd-err" role="alert"></p>' +
+          '<button type="submit" class="btn btn-solid">' + icon("check") + esc(t("home.count.useDay")) + "</button>" +
+        "</form>" +
+        (rest.length ? '<details class="cd-all"><summary>' + icon("calendar-event") + esc(t("home.count.all")) + " (" + rest.length + ")</summary>" +
+          '<div class="cd-grid">' + rest.map(opt).join("") + "</div></details>" : "") +
+        '<p class="cd-note">' + esc(t("home.count.saved")) + "</p>" +
+      "</div>";
+  }
+  function wirePicker(root) {
+    const dlg = root.querySelector("#home-count-dlg"), btn = root.querySelector("#home-count-edit");
+    if (!dlg || !btn || typeof dlg.showModal !== "function") { if (btn) btn.hidden = true; return; }
+    const done = (choice, msg) => {
+      api.store.set(COUNT_KEY, choice);
+      dlg.close();
+      paintCount(root);
+      btn.focus();
+      const live = root.querySelector("#home-count-live");
+      if (live) live.textContent = msg;
+    };
+    btn.addEventListener("click", () => { dlg.innerHTML = pickerHtml(); dlg.showModal(); const f = dlg.querySelector('[aria-pressed="true"]') || dlg.querySelector(".cd-opt"); if (f) f.focus(); });
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg) return dlg.close(); // click on the backdrop
+      const b = e.target.closest("button");
+      if (!b) return;
+      if ("cdClose" in b.dataset) return dlg.close();
+      if ("auto" in b.dataset) return done({ type: "auto" }, api.t("home.count.setAuto"));
+      if (b.dataset.ev) {
+        const ev = DATES.events.find((x) => x.id === b.dataset.ev);
+        return done({ type: "ev", id: b.dataset.ev }, api.t("home.count.set", { x: api.L(ev.title) }));
+      }
+    });
+    dlg.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const date = dlg.querySelector("#cd-date").value, name = dlg.querySelector("#cd-name").value.trim().slice(0, 40);
+      const c = sjnClock();
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { dlg.querySelector("#cd-err").textContent = api.t("home.count.errDate"); return dlg.querySelector("#cd-date").focus(); }
+      if (num(date) < dayNum(c.y, c.mo, c.d)) { dlg.querySelector("#cd-err").textContent = api.t("home.count.errPast"); return dlg.querySelector("#cd-date").focus(); }
+      done({ type: "custom", date, name }, api.t("home.count.set", { x: name || api.t("home.count.myDay") }));
+    });
   }
 
   renderers.home.after = async function (root) {
     try {
       [SCHED, DATES] = await Promise.all([api.loadJSON("data/schedule.json"), api.loadJSON("data/dates.json")]);
     } catch (e) { return; }
+    wirePicker(root);
     const tick = () => { if (document.hidden) return; paintNow(root); paintCount(root); };
     tick();
     clearInterval(timer);
