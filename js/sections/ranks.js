@@ -35,6 +35,8 @@
     return s + "</svg>";
   }
 
+  window.CG.insignia = insignia;
+
   renderers.ranks = async function () {
     const { t, L, esc, icon, sectionHead, srcTag, loadJSON } = api;
     const R = await loadJSON("data/ranks.json");

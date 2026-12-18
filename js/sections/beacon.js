@@ -1,5 +1,6 @@
-/* Beacon Notes — study trainer (flip cards, quiz per topic, exam mode, type-from-memory with
-   word-by-word check), long texts and a full searchable reference. Data: data/beacon.json.
+/* Beacon Notes (reading: long texts + full reference) and Study JROTC (trainer: flip cards, quiz per
+   topic, exam mode, type-from-memory with word-by-word check, plus rank insignia and leader phases
+   built from data/ranks.json). Data: data/beacon.json, data/ranks.json.
    Best scores live in localStorage (cg.beacon.best); nothing is sent anywhere. */
 (function () {
   "use strict";
@@ -28,20 +29,66 @@
   function multiline(text) { return api.esc(text).replace(/\n/g, "<br>"); }
 
   /* ---------- markup ---------- */
-  renderers.beacon = async function () {
-    const { t, L, esc, icon, sectionHead, srcTag, loadJSON, mixedBox } = api;
-    D = await loadJSON("data/beacon.json");
-    const mixed = await loadJSON("data/mixed.json");
+  async function loadData() {
+    if (D) return;
+    const [b, R] = await Promise.all([api.loadJSON("data/beacon.json"), api.loadJSON("data/ranks.json")]);
+    D = b;
+    D.topics = D.topics.concat(rankTopics(R));
+  }
+
+  /* Extra topics from the rank chart (Beacon Notes): insignia pictures and leader phases. */
+  function rankTopics(R) {
+    const tt = (k, v) => ({ en: api.t(k, v), es: api.t(k, v) });
+    const ins = R.officers.concat(R.enlisted).map((r) => ({
+      q: { en: "Which rank is this?", es: "¿Qué rango es este?" }, art: r.art, a: r.name, t: r.look.es, g: r.art.type, p: "p.5", lk: r.look
+    }));
+    const boards = R.boards.map((b) => ({
+      q: { en: "Which board is this?", es: "¿Qué hombrera es esta?" }, art: b.art, a: b.name + " (" + b.days + ")", t: b.look.es, g: "board", p: "p.5", lk: b.look
+    }));
+    const phases = R.phases.map((ph) => ({
+      q: { en: "Which leader phase is: " + ph.range + "?", es: "¿Qué fase de líder es: " + ph.range + "?" }, a: ph.name, g: "phase", p: "p.5"
+    }));
+    return [
+      { id: "insignia", icon: "military-rank", title: { en: "Rank insignia", es: "Insignias de rango" }, cards: ins },
+      { id: "phases", icon: "stairs-up", title: { en: "Leader phases & boards", es: "Fases de líder y hombreras" }, cards: phases.concat(boards) }
+    ];
+  }
+  const art = (c) => (c.art && window.CG.insignia ? '<span class="bn-art">' + window.CG.insignia(c.art) + "</span>" : "");
+
+  function trainerState() {
     S.mode = MODES.includes(api.store.get("beacon.mode")) ? api.store.get("beacon.mode") : "cards";
     S.topic = topicById(api.store.get("beacon.topic", "core")).id;
     S.typeId = D.texts.some((x) => x.id === api.store.get("beacon.type")) ? api.store.get("beacon.type") : "honor";
     if (!S.order.length || S.orderTopic !== S.topic) resetOrder(false);
-    const es = api.lang === "es";
+  }
 
+  /* ---------- Study JROTC section ---------- */
+  renderers.train = async function () {
+    const { t, esc, icon, sectionHead } = api;
+    await loadData();
+    trainerState();
     const tabs = MODES.map((m) =>
       '<button type="button" role="tab" class="bn-tab" id="bn-tab-' + m + '" data-mode="' + m + '" aria-controls="bn-stage" aria-selected="' + (m === S.mode) + '"' + (m === S.mode ? "" : ' tabindex="-1"') + ">" +
       icon({ cards: "cards", quiz: "list-check", exam: "award", type: "keyboard" }[m]) + "<span>" + esc(t("beacon.mode." + m)) + "</span></button>").join("");
 
+    return '<div class="section-inner">' + sectionHead("train", t("train.label"), t("train.lead")) +
+      '<p class="tr-why">' + icon("flag") + "<span>" + esc(t("train.why")) + api.srcTag("Arrival Guide") + "</span></p>" +
+      '<section class="bn-trainer" id="train-trainer" aria-labelledby="bn-trainer-h"><h3 id="bn-trainer-h" class="visually-hidden">' + esc(t("beacon.trainer")) + "</h3>" +
+        '<div class="bn-tabs" role="tablist" aria-label="' + esc(t("beacon.trainer")) + '">' + tabs + "</div>" +
+        '<div id="bn-stage" role="tabpanel" aria-labelledby="bn-tab-' + S.mode + '"></div>' +
+        '<p class="hint">' + esc(t("beacon.saved")) + "</p>" +
+      "</section>" +
+      '<div class="tr-links"><a class="btn" href="#beacon">' + icon("book") + esc(t("train.read")) + "</a>" +
+        '<a class="btn" href="#ranks">' + icon("military-rank") + esc(t("train.ranks")) + "</a></div>" +
+    "</div>";
+  };
+
+  /* ---------- Beacon Notes section (reading) ---------- */
+  renderers.beacon = async function () {
+    const { t, L, esc, icon, sectionHead, srcTag, loadJSON, mixedBox } = api;
+    await loadData();
+    const mixed = await loadJSON("data/mixed.json");
+    const es = api.lang === "es";
     const H = D.schoolHonor;
     const schoolHonor = '<aside class="card bn-school-honor" data-search data-search-title="Honor Code (Student Handbook)"><h4>' + icon("info-circle") + esc(t("beacon.twoHonor")) + "</h4>" +
       "<p>" + esc(t("beacon.twoHonorText")) + '</p><p class="bn-memo">\u201c' + esc(H.text) + '\u201d</p>' +
@@ -65,19 +112,15 @@
       '<div class="bn-long-foot">' + srcTag("Beacon Notes p.4") +
       '<button type="button" class="btn btn-small" data-practice="amici">' + icon("keyboard") + esc(t("beacon.practice")) + "</button></div></article>";
 
-    const reference = D.topics.map((tp) =>
+    const reference = D.topics.filter((tp) => !tp.cards[0].art && tp.id !== "phases").map((tp) =>
       '<details class="bn-ref card" id="beacon-ref-' + tp.id + '"><summary><span>' + icon(tp.icon) + esc(L(tp.title)) + ' <small>(' + tp.cards.length + ")</small></span>" + icon("chevron-right", "ess-chev") + "</summary>" +
       '<dl class="bn-ref-list">' + tp.cards.map((c) =>
         '<div data-search data-search-title="' + esc(L(c.q).slice(0, 90)) + '"><dt>' + esc(L(c.q)) + "</dt><dd>" + answer(c) + "</dd></div>").join("") + "</dl></details>").join("");
 
     return '<div class="section-inner">' + sectionHead("beacon", t("beacon.label"), t("beacon.lead")) +
       '<nav class="jump" aria-label="' + esc(t("beacon.jump")) + '"><span class="jump-label">' + esc(t("beacon.jump")) + "</span>" +
-        '<a href="#beacon/trainer">' + esc(t("beacon.trainer")) + '</a><a href="#beacon/texts">' + esc(t("beacon.longTexts")) + '</a><a href="#beacon/all">' + esc(t("beacon.all")) + "</a></nav>" +
-      '<section class="bn-trainer" id="beacon-trainer" aria-labelledby="bn-trainer-h"><h3 id="bn-trainer-h" class="visually-hidden">' + esc(t("beacon.trainer")) + "</h3>" +
-        '<div class="bn-tabs" role="tablist" aria-label="' + esc(t("beacon.trainer")) + '">' + tabs + "</div>" +
-        '<div id="bn-stage" role="tabpanel" aria-labelledby="bn-tab-' + S.mode + '"></div>' +
-        '<p class="hint">' + esc(t("beacon.saved")) + "</p>" +
-      "</section></div>" +
+        '<a href="#train">' + esc(t("beacon.toTrainer")) + '</a><a href="#beacon/texts">' + esc(t("beacon.longTexts")) + '</a><a href="#beacon/all">' + esc(t("beacon.all")) + "</a></nav>" +
+      "</div>" +
       '<div class="band-alt"><div class="section-inner"><h3 id="beacon-texts" class="bn-h">' + icon("book") + esc(t("beacon.longTexts")) + "</h3>" +
         '<p class="lead-sm">' + esc(t("beacon.longLead")) + "</p>" + schoolHonor + longTexts + amici + "</div></div>" +
       '<div class="section-inner"><h3 id="beacon-all" class="bn-h">' + icon("list-details") + esc(t("beacon.all")) + "</h3>" +
@@ -111,8 +154,8 @@
         '<p class="bn-count" aria-live="polite">' + esc(t("beacon.cardOf", { n: S.idx + 1, total: tp.cards.length })) + "</p>" +
         '<button type="button" class="bn-flip' + (S.flipped ? " is-flipped" : "") + '" id="bn-flip" aria-pressed="' + S.flipped + '">' +
           '<span class="bn-face bn-front"' + (S.flipped ? ' aria-hidden="true"' : "") + '><span class="bn-face-k">' + esc(t("beacon.question")) + "</span>" +
-            (c.letter ? '<span class="bn-big">' + esc(c.letter) + "</span>" : "") + '<span class="bn-q">' + esc(L(c.q)) + "</span>" +
-            '<span class="bn-hint">' + icon("rotate-2") + esc(t("beacon.tapFlip")) + "</span></span>" +
+            (c.letter ? '<span class="bn-big">' + esc(c.letter) + "</span>" : "") + art(c) + '<span class="bn-q">' + esc(L(c.q)) + "</span>" +
+            (c.lk ? '<span class="visually-hidden">' + esc(L(c.lk)) + "</span>" : "") + '<span class="bn-hint">' + icon("rotate-2") + esc(t("beacon.tapFlip")) + "</span></span>" +
           '<span class="bn-face bn-back"' + (S.flipped ? "" : ' aria-hidden="true"') + '><span class="bn-face-k">' + esc(t("beacon.answer")) + "</span>" + answer(c) +
             '<span class="bn-p">Beacon Notes ' + esc(c.p || "") + "</span></span>" +
         "</button>" +
@@ -168,7 +211,7 @@
         (Q.newBest ? '<p class="bn-newbest">' + icon("trophy") + esc(t("beacon.newBest")) + "</p>" : '<p>' + esc(t("beacon.best")) + ": " + (bests()[Q.key] || 0) + "%</p>") +
         '<div class="bn-ctrl"><button type="button" class="btn btn-solid" data-start>' + icon("refresh") + esc(t("beacon.again")) + "</button>" +
         (exam ? "" : '<button type="button" class="btn" data-gocards>' + icon("cards") + esc(t("beacon.review")) + "</button>") + "</div>" +
-        (Q.score < Q.qs.length ? '<p class="bn-missed-h">' + esc(t("beacon.missed")) + '</p>' : '') + '<ol class="bn-missed">' + Q.qs.filter((q) => q.chosen !== q.card).map((q) => "<li><span>" + esc(L(q.card.q)) + "</span>" + answer(q.card) + "</li>").join("") + "</ol></div>";
+        (Q.score < Q.qs.length ? '<p class="bn-missed-h">' + esc(t("beacon.missed")) + '</p>' : '') + '<ol class="bn-missed">' + Q.qs.filter((q) => q.chosen !== q.card).map((q) => "<li><span>" + (q.card.lk ? esc(L(q.card.lk)) : esc(L(q.card.q))) + "</span>" + answer(q.card) + "</li>").join("") + "</ol></div>";
     }
     const q = Q.qs[Q.i];
     const answered = q.chosen !== null;
@@ -176,7 +219,7 @@
     return (exam ? "" : topicChips()) + '<div class="bn-q-card card">' +
       '<div class="bn-q-top"><span>' + esc(t("beacon.qOf", { n: Q.i + 1, total: Q.qs.length })) + "</span>" + tpName + "<span>" + esc(t("beacon.points", { n: Q.score })) + "</span></div>" +
       '<div class="progress" aria-hidden="true"><span style="width:' + (Q.i / Q.qs.length) * 100 + '%"></span></div>' +
-      '<h4 class="bn-question" id="bn-question" tabindex="-1">' + (q.card.letter ? '<span class="bn-big">' + esc(q.card.letter) + "</span>" : "") + esc(L(q.card.q)) + "</h4>" +
+      '<h4 class="bn-question" id="bn-question" tabindex="-1">' + (q.card.letter ? '<span class="bn-big">' + esc(q.card.letter) + "</span>" : "") + (q.card.art ? art(q.card) + '<span class="visually-hidden">' + esc(L(q.card.lk)) + "</span>" : "") + esc(L(q.card.q)) + "</h4>" +
       '<div class="bn-options" role="group" aria-labelledby="bn-question">' + q.options.map((o, k) => {
         let st = "";
         if (answered) st = o === q.card ? " is-right" : (o === q.chosen ? " is-wrong" : " is-dim");
@@ -270,11 +313,27 @@
   }
 
   renderers.beacon.after = function (root) {
-    draw(root);
     openFromHash(root);
     if (root.dataset.wired) return;
     root.dataset.wired = "1";
     window.addEventListener("hashchange", () => openFromHash(root));
+    // "Practice" on a long text: open it in the typing mode of Study JROTC.
+    root.addEventListener("click", (e) => {
+      const el = e.target.closest("button[data-practice]");
+      if (!el) return;
+      S.typeId = el.dataset.practice; api.store.set("beacon.type", S.typeId); S.peek = false;
+      S.mode = "type"; api.store.set("beacon.mode", "type");
+      const tr = document.getElementById("train");
+      draw(tr);
+      location.hash = "#train";
+      setTimeout(() => { const ta = tr.querySelector("#bn-type-input"); if (ta) ta.focus(); }, 50);
+    });
+  };
+
+  renderers.train.after = function (root) {
+    draw(root);
+    if (root.dataset.wired) return;
+    root.dataset.wired = "1";
 
     root.addEventListener("click", (e) => {
       const el = e.target.closest("button");
@@ -307,13 +366,6 @@
         S.quiz.done = true;
         S.quiz.newBest = saveBest(S.quiz.key, Math.round((S.quiz.score / S.quiz.qs.length) * 100));
         return draw(root, "#bn-result");
-      }
-      if (el.dataset.practice) {
-        S.typeId = el.dataset.practice; api.store.set("beacon.type", S.typeId); S.peek = false;
-        setMode(root, "type");
-        root.querySelector("#beacon-trainer").scrollIntoView({ block: "start" });
-        const ta = root.querySelector("#bn-type-input"); if (ta) ta.focus({ preventScroll: true });
-        return;
       }
       if ("check" in el.dataset) return checkTyping(root);
       if ("peek" in el.dataset) {

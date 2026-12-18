@@ -1,4 +1,4 @@
-/* Study — everything about studying in one place (data/study.json) */
+/* Academics — everything about studying in one place (data/academics.json) */
 (function () {
   "use strict";
   const { renderers, api } = window.CG;
@@ -20,7 +20,7 @@
       c.steps.items.map((s) => "<li>" + esc(L(s)) + "</li>").join("") + "</ol>" + srcTag(c.steps.src) + "</div>" : "";
     const mx = (c.mixed || []).filter((k) => mixed[k]).map((k) => mixedBox(mixed[k], k)).join("");
     const link = c.link ? '<a class="check-link" href="' + c.link.href + '">' + esc(L(c.link)) + icon("chevron-right") + "</a>" : "";
-    return '<details class="ess-card" id="study-' + c.id + '" data-search data-search-title="' + esc(L(c.title) + " — " + L(c.big)) + '">' +
+    return '<details class="ess-card" id="academics-' + c.id + '" data-search data-search-title="' + esc(L(c.title) + " — " + L(c.big)) + '">' +
       "<summary>" + icon(c.icon, "ess-icon") +
         '<span class="ess-text"><span class="ess-title">' + esc(L(c.title)) + '</span><span class="ess-big">' + esc(L(c.big)) + "</span></span>" +
         icon("chevron-right", "ess-chev") +
@@ -29,9 +29,9 @@
     "</details>";
   }
 
-  renderers.study = async function () {
+  renderers.academics = async function () {
     const { t, esc, icon, sectionHead, srcTag, loadJSON } = api;
-    const [d, mixed] = await Promise.all([loadJSON("data/study.json"), loadJSON("data/mixed.json")]);
+    const [d, mixed] = await Promise.all([loadJSON("data/academics.json"), loadJSON("data/mixed.json")]);
     data = d;
     const es = api.lang === "es";
 
@@ -40,24 +40,24 @@
         '<span class="st-gpa-k">GPA</span><span class="st-gpa-v">' + esc(es ? tr.rangeEs : tr.range) + "</span></button>").join("");
 
     const gpa =
-      '<section class="st-gpa" id="study-gpa" aria-labelledby="study-gpa-title" data-search data-search-title="' + esc(t("study.gpaTitle")) + '">' +
-        '<h3 id="study-gpa-title">' + icon("award") + esc(t("study.gpaTitle")) + "</h3>" +
-        '<p class="st-gpa-lead">' + esc(t("study.gpaLead")) + "</p>" +
-        '<div class="st-gpa-btns" role="group" aria-label="' + esc(t("study.gpaPick")) + '">' + tiers + "</div>" +
-        '<div class="st-gpa-out" id="study-gpa-out" aria-live="polite"><p class="st-gpa-hint">' + esc(t("study.gpaHint")) + "</p></div>" +
+      '<section class="st-gpa" id="academics-gpa" aria-labelledby="academics-gpa-title" data-search data-search-title="' + esc(t("academics.gpaTitle")) + '">' +
+        '<h3 id="academics-gpa-title">' + icon("award") + esc(t("academics.gpaTitle")) + "</h3>" +
+        '<p class="st-gpa-lead">' + esc(t("academics.gpaLead")) + "</p>" +
+        '<div class="st-gpa-btns" role="group" aria-label="' + esc(t("academics.gpaPick")) + '">' + tiers + "</div>" +
+        '<div class="st-gpa-out" id="academics-gpa-out" aria-live="polite"><p class="st-gpa-hint">' + esc(t("academics.gpaHint")) + "</p></div>" +
         srcTag(d.gpa.src) +
       "</section>";
 
     const plan =
       '<div class="st-plan">' +
         '<a class="st-plan-btn" href="#planner">' + icon("calendar-stats") +
-          '<span><strong>' + esc(t("study.planTitle")) + "</strong><span>" + esc(t("study.planSub")) + "</span></span>" + icon("chevron-right") + "</a>" +
+          '<span><strong>' + esc(t("academics.planTitle")) + "</strong><span>" + esc(t("academics.planSub")) + "</span></span>" + icon("chevron-right") + "</a>" +
         '<a class="st-plan-btn" href="#planner/planner-catalog">' + icon("books") +
-          '<span><strong>' + esc(t("study.catTitle")) + "</strong><span>" + esc(t("study.catSub")) + "</span></span>" + icon("chevron-right") + "</a>" +
+          '<span><strong>' + esc(t("academics.catTitle")) + "</strong><span>" + esc(t("academics.catSub")) + "</span></span>" + icon("chevron-right") + "</a>" +
       "</div>";
 
     return '<div class="section-inner">' +
-      sectionHead("study", t("study.label"), t("study.lead")) +
+      sectionHead("academics", t("academics.label"), t("academics.lead")) +
       gpa +
       '<div class="ess-grid st-grid">' + d.cards.map((c) => card(c, mixed)).join("") + "</div>" +
       plan +
@@ -66,20 +66,20 @@
 
   // Opening a card via search or a deep link: expand it.
   function openFromHash() {
-    const m = location.hash.match(/^#study\/(.+)$/);
+    const m = location.hash.match(/^#academics\/(.+)$/);
     if (!m) return;
-    const el = document.getElementById(m[1]) || document.getElementById("study-" + m[1]);
+    const el = document.getElementById(m[1]) || document.getElementById("academics-" + m[1]);
     const d = el && (el.matches("details") ? el : el.closest("details"));
     if (d) d.open = true;
   }
 
-  renderers.study.after = function (root) {
+  renderers.academics.after = function (root) {
     openFromHash();
     if (!root.dataset.wired) {
       root.dataset.wired = "1";
       window.addEventListener("hashchange", openFromHash);
     }
-    const out = root.querySelector("#study-gpa-out");
+    const out = root.querySelector("#academics-gpa-out");
     root.querySelectorAll(".st-gpa-btn").forEach((b) => {
       b.addEventListener("click", () => {
         const on = b.getAttribute("aria-pressed") !== "true";
@@ -89,7 +89,7 @@
           const tier = data.gpa.tiers.find((x) => x.id === b.dataset.tier);
           out.innerHTML = tierBody(tier);
         } else {
-          out.innerHTML = '<p class="st-gpa-hint">' + api.esc(api.t("study.gpaHint")) + "</p>";
+          out.innerHTML = '<p class="st-gpa-hint">' + api.esc(api.t("academics.gpaHint")) + "</p>";
         }
       });
     });

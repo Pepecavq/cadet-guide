@@ -334,7 +334,7 @@
           "src": "Student Handbook",
           "mixed": "study-hours",
           "link": {
-            "href": "#study",
+            "href": "#academics",
             "en": "Study guide",
             "es": "Guía de estudio"
           }
@@ -363,7 +363,7 @@
           },
           "src": "Student Handbook",
           "link": {
-            "href": "#study/study-help",
+            "href": "#academics/academics-help",
             "en": "Getting help",
             "es": "Pedir ayuda"
           }
