@@ -14,9 +14,11 @@
     const s = parse(e.month + "-01"); return new Date(s.getFullYear(), s.getMonth() + 1, 0);
   }
 
+  let DD = null;
   renderers.dates = async function () {
     const { t, L, esc, icon, sectionHead, srcTag, mixedBox, loadJSON, lang } = api;
     const [D, mixed] = await Promise.all([loadJSON("data/dates.json"), loadJSON("data/mixed.json")]);
+    DD = D;
     const loc = lang === "es" ? "es-MX" : "en-US";
     const today = new Date(); today.setHours(0, 0, 0, 0);
 
@@ -73,6 +75,8 @@
         "<p>" + esc(L(b.note)) + srcTag(b.src) + "</p></li>").join("");
 
     return '<div class="section-inner">' + sectionHead("dates", t("dates.label"), t("dates.lead")) + nextBlock +
+      '<h3 id="dates-cal-h">' + icon("calendar-event") + " " + esc(t("dates.calTitle")) + '</h3><p class="lead-sm">' + esc(t("dates.calLead")) + "</p>" +
+      '<div id="dates-cal" class="dates-cal"></div>' + srcTag(D.noSchoolSrc) +
       '<h3 id="dates-timeline">' + esc(t("dates.timeline")) + "</h3>" + months.map((g) =>
         '<h4 class="tl-month" id="dates-m-' + g.key + '">' + esc(g.name) + '</h4><ol class="date-list">' + g.list.map(item).join("") + "</ol>").join("") +
     "</div>" +
@@ -83,5 +87,44 @@
         mixedBox(mixed[D.breakRule.mixed], D.breakRule.mixed + "-dates") +
         '<a class="btn btn-small" href="#travel">' + icon("chevron-right") + esc(t("dates.goTravel")) + "</a></div>" +
     "</div></div>";
+  };
+
+  /* Calendar: tap a day to see its events, jump to them, or follow one in the Home countdown. */
+  function dayInfo(day, evs, fmt) {
+    const { t, L, esc, icon } = api;
+    const off = (DD.noSchool || []).some((r) => r.from <= day && (r.to || r.from) >= day);
+    return '<p class="cal-day-h">' + esc(fmt(day, { weekday: "long", month: "long", day: "numeric", year: "numeric" })) +
+        (off ? ' <span class="tl-badge">' + esc(t("cal.noSchool")) + "</span>" : "") + "</p>" +
+      (evs.length ? '<ul class="cal-evs">' + evs.map((e) =>
+        '<li><a href="#dates/' + e.id + '" data-goto="' + e.id + '">' + esc(L(e.title)) + icon("chevron-right") + "</a>" +
+        '<button type="button" class="btn btn-small" data-follow="' + e.id + '">' + icon("hourglass") + esc(t("dates.follow")) + "</button></li>").join("") + "</ul>"
+        : '<p class="cal-none">' + esc(t("dates.calNone")) + "</p>") +
+      '<button type="button" class="btn btn-small" data-follow-day="' + day + '">' + icon("hourglass") + esc(t("dates.followDay")) + "</button>" +
+      '<p class="cal-done" aria-live="polite"></p>';
+  }
+  renderers.dates.after = function (root) {
+    const host = root.querySelector("#dates-cal");
+    if (!host || !window.CG.calendar || !DD) return;
+    const n = new Date(), today = n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+    window.CG.calendar(host, { events: DD.events, noSchool: DD.noSchool, today, idPrefix: "dates-cal", dayInfo, hint: api.t("dates.calHint") });
+    host.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-follow],[data-follow-day],[data-goto]");
+      if (!b) return;
+      if (b.dataset.goto) {
+        e.preventDefault();
+        const li = document.getElementById("dates-" + b.dataset.goto);
+        if (li) { history.replaceState(null, "", "#dates/" + b.dataset.goto); li.scrollIntoView({ block: "center" }); li.classList.add("is-flash"); setTimeout(() => li.classList.remove("is-flash"), 1600); }
+        return;
+      }
+      const msg = host.querySelector(".cal-done");
+      if (b.dataset.follow) {
+        const ev = DD.events.find((x) => x.id === b.dataset.follow);
+        api.store.set("home.count", { type: "ev", id: b.dataset.follow });
+        if (msg) msg.textContent = api.t("home.count.set", { x: api.L(ev.title) });
+      } else {
+        api.store.set("home.count", { type: "custom", date: b.dataset.followDay, name: "" });
+        if (msg) msg.textContent = api.t("home.count.set", { x: api.t("home.count.myDay") });
+      }
+    });
   };
 })();

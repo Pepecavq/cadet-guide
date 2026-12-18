@@ -202,24 +202,38 @@
     const rec = RECOMMENDED.map((id) => list.find((x) => x.e.id === id)).filter(Boolean).sort((a, b) => a.s - b.s);
     const recIds = new Set(rec.map((x) => x.e.id));
     const rest = list.filter((x) => !recIds.has(x.e.id));
-    const c = sjnClock();
-    const todayIso = c.y + "-" + String(c.mo).padStart(2, "0") + "-" + String(c.d).padStart(2, "0");
     return '<div class="cd-head"><h2 id="cd-title">' + icon("hourglass") + esc(t("home.count.pickTitle")) + "</h2>" +
         '<button type="button" class="cd-close" data-cd-close aria-label="' + esc(t("home.count.close")) + '">' + icon("x") + "</button></div>" +
       '<div class="cd-body">' +
         '<button type="button" class="cd-opt cd-auto" data-auto' + sel(ch.type === "auto") + '><span class="cd-opt-t">' + esc(t("home.count.auto")) + '</span><span class="cd-opt-d">' + esc(t("home.count.autoSub")) + "</span></button>" +
+        '<h3 class="cd-h">' + icon("calendar-event") + esc(t("home.count.anyDay")) + "</h3>" +
+        '<div id="cd-cal"></div>' +
         (rec.length ? '<h3 class="cd-h">' + icon("award") + esc(t("home.count.rec")) + '</h3><div class="cd-grid">' + rec.map(opt).join("") + "</div>" : "") +
-        '<h3 class="cd-h">' + icon("pencil") + esc(t("home.count.anyDay")) + "</h3>" +
-        '<form class="cd-custom" id="cd-custom" novalidate>' +
-          '<label for="cd-date">' + esc(t("home.count.dateLabel")) + '</label><input type="date" id="cd-date" min="' + todayIso + '" value="' + (ch.type === "custom" ? esc(ch.date) : "") + '" required>' +
-          '<label for="cd-name">' + esc(t("home.count.nameLabel")) + '</label><input type="text" id="cd-name" maxlength="40" autocomplete="off" placeholder="' + esc(t("home.count.namePh")) + '" value="' + (ch.type === "custom" ? esc(ch.name) : "") + '">' +
-          '<p class="cd-err" id="cd-err" role="alert"></p>' +
-          '<button type="submit" class="btn btn-solid">' + icon("check") + esc(t("home.count.useDay")) + "</button>" +
-        "</form>" +
         (rest.length ? '<details class="cd-all"><summary>' + icon("calendar-event") + esc(t("home.count.all")) + " (" + rest.length + ")</summary>" +
           '<div class="cd-grid">' + rest.map(opt).join("") + "</div></details>" : "") +
         '<p class="cd-note">' + esc(t("home.count.saved")) + "</p>" +
       "</div>";
+  }
+  const isoToday = () => { const c = sjnClock(); return c.y + "-" + String(c.mo).padStart(2, "0") + "-" + String(c.d).padStart(2, "0"); };
+  function dayInfo(day, evs, fmt) {
+    const { t, L, esc, icon } = api, ch = readChoice();
+    const list = evs.map((e) => '<button type="button" class="cd-opt" data-ev="' + e.id + '" aria-pressed="' + (ch.type === "ev" && ch.id === e.id) + '">' +
+      '<span class="cd-opt-t">' + esc(L(e.title)) + '</span><span class="cd-opt-d">' + esc(t("home.count.followEv")) + "</span></button>").join("");
+    return '<p class="cal-day-h">' + esc(fmt(day, { weekday: "long", month: "long", day: "numeric", year: "numeric" })) + "</p>" +
+      (list ? '<div class="cd-grid">' + list + "</div>" : "") +
+      '<form class="cd-custom" id="cd-custom" novalidate><input type="hidden" id="cd-date" value="' + day + '">' +
+        '<label for="cd-name">' + esc(t("home.count.nameLabel")) + '</label><input type="text" id="cd-name" maxlength="40" autocomplete="off" placeholder="' + esc(t("home.count.namePh")) + '" value="' + (ch.type === "custom" && ch.date === day ? esc(ch.name) : "") + '">' +
+        '<p class="cd-err" id="cd-err" role="alert"></p>' +
+        '<button type="submit" class="btn btn-solid">' + icon("check") + esc(t("home.count.useDay")) + "</button></form>";
+  }
+  function mountCal(dlg) {
+    const host = dlg.querySelector("#cd-cal");
+    if (!host || !window.CG.calendar) return;
+    const ch = readChoice();
+    window.CG.calendar(host, {
+      events: DATES.events, noSchool: DATES.noSchool, today: isoToday(), minDay: isoToday(), idPrefix: "cd-cal", maxYM: "2027-08",
+      selected: ch.type === "custom" ? ch.date : null, dayInfo, hint: api.t("home.count.calHint")
+    });
   }
   function wirePicker(root) {
     const dlg = root.querySelector("#home-count-dlg"), btn = root.querySelector("#home-count-edit");
@@ -232,7 +246,7 @@
       const live = root.querySelector("#home-count-live");
       if (live) live.textContent = msg;
     };
-    btn.addEventListener("click", () => { dlg.innerHTML = pickerHtml(); dlg.showModal(); const f = dlg.querySelector('[aria-pressed="true"]') || dlg.querySelector(".cd-opt"); if (f) f.focus(); });
+    btn.addEventListener("click", () => { dlg.innerHTML = pickerHtml(); mountCal(dlg); dlg.showModal(); const f = dlg.querySelector('[aria-pressed="true"]') || dlg.querySelector(".cd-opt"); if (f) f.focus(); });
     dlg.addEventListener("click", (e) => {
       if (e.target === dlg) return dlg.close(); // click on the backdrop
       const b = e.target.closest("button");

@@ -67,6 +67,7 @@
   </aside>
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
 
+  <div class="update-bar" id="update-bar" role="status" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-refresh"></use></svg> <span data-i18n="update.bar">There's a new version of the guide.</span> <button type="button" class="update-btn" id="update-btn" data-i18n="update.btn">Update now</button></div>
   <div class="offline-bar" id="offline-bar" role="status" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wifi-off"></use></svg> <span data-i18n="offline.bar">You're offline. The guide still works with the copy saved on this device.</span></div>
   <main id="main" tabindex="-1">
     <div id="sections"></div>
@@ -115,6 +116,7 @@
   </dialog>
 
   <script src="js/app.js"></script>
+  <script src="js/calendar.js"></script>
   <script src="js/sections/home.js"></script>
   <script src="js/sections/new.js"></script>
   <script src="js/sections/essentials.js"></script>
