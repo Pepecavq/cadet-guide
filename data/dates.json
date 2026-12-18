@@ -675,6 +675,108 @@
       },
       "items": [],
       "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "raider",
+      "start": "2026-07-31",
+      "end": "2026-08-08",
+      "title": {
+        "en": "Raider School",
+        "es": "Raider School"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "aviation",
+      "start": "2026-08-04",
+      "end": "2026-08-08",
+      "title": {
+        "en": "Aviation Camp",
+        "es": "Aviation Camp"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "tgday",
+      "start": "2026-11-26",
+      "title": {
+        "en": "Thanksgiving Day",
+        "es": "Thanksgiving Day"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "nov30",
+      "start": "2026-11-30",
+      "title": {
+        "en": "Classes resume after Thanksgiving",
+        "es": "Vuelven las clases después de Thanksgiving"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "christmas",
+      "start": "2026-12-25",
+      "title": {
+        "en": "Christmas Day",
+        "es": "Navidad"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "breakends",
+      "start": "2027-01-03",
+      "title": {
+        "en": "Holiday Break ends",
+        "es": "Termina el Holiday Break"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "easter",
+      "start": "2027-03-28",
+      "title": {
+        "en": "Easter",
+        "es": "Pascua (Easter)"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "eastermon",
+      "start": "2027-03-29",
+      "title": {
+        "en": "Easter Monday",
+        "es": "Easter Monday"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "springends",
+      "start": "2027-04-04",
+      "title": {
+        "en": "Spring Break ends",
+        "es": "Termina el Spring Break"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
+    },
+    {
+      "id": "apr5",
+      "start": "2027-04-05",
+      "title": {
+        "en": "Classes resume after Spring Break",
+        "es": "Vuelven las clases después de Spring Break"
+      },
+      "items": [],
+      "src": "Academic Calendar (as of 09.22.26)"
     }
   ],
   "tbd": [],

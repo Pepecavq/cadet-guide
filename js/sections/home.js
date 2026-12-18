@@ -135,7 +135,7 @@
   }
   /* ---------- Countdown: the next date by default, or one the cadet picks (saved on this device) ---------- */
   const COUNT_KEY = "home.count";
-  const RECOMMENDED = ["thanksgiving", "exams1", "winter", "sem2", "midwinter", "spring", "springfam", "prom", "examsSr", "commencement", "examsUc", "fallfam", "homecoming"];
+  const RECOMMENDED = ["fallfam", "homecoming", "thanksgiving", "nov30", "exams1", "winter", "christmas", "breakends", "sem2", "midterm", "midwinter", "spring", "springends", "apr5", "springfam", "prom", "examsSr", "commencement", "examsUc", "awards"];
   const dayNum = (y, m, d) => Date.UTC(y, m - 1, d) / 86400000;
   const num = (s) => { const [y, m, d] = s.split("-").map(Number); return dayNum(y, m, d); };
   const todayNum = () => { const c = sjnClock(); return dayNum(c.y, c.mo, c.d); };
