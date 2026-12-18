@@ -2339,3 +2339,8 @@ h2 > .icon, h3 > .icon, h4 > .icon, .section-head .icon { display: none !importa
 .tl-date.is-flash .tl-content { box-shadow: 0 0 0 3px #e0a920; transition: box-shadow .2s; }
 @media (max-width: 480px) { .cal { padding: 8px; } .cal-week, .cal-grid { gap: 2px; } }
 .cal-day-info .cd-custom { grid-template-columns: 1fr; }
+.cd-dialog.cd-fallback[open] { position: fixed; inset: 0; z-index: 100; margin: auto; height: fit-content; }
+.cd-dialog.cd-fallback { display: none; }
+.cd-dialog.cd-fallback[open] { display: flex; }
+body.cd-lock { overflow: hidden; }
+body.cd-lock::after { content: ""; position: fixed; inset: 0; background: rgba(8,14,30,.65); z-index: 99; }

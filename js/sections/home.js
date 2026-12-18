@@ -237,7 +237,14 @@
   }
   function wirePicker(root) {
     const dlg = root.querySelector("#home-count-dlg"), btn = root.querySelector("#home-count-edit");
-    if (!dlg || !btn || typeof dlg.showModal !== "function") { if (btn) btn.hidden = true; return; }
+    if (!dlg || !btn) return;
+    // Older browsers (e.g. old iPhones) have no <dialog>: show it as a plain overlay instead.
+    if (typeof dlg.showModal !== "function") {
+      dlg.classList.add("cd-fallback");
+      dlg.showModal = () => { dlg.setAttribute("open", ""); document.body.classList.add("cd-lock"); };
+      dlg.close = () => { dlg.removeAttribute("open"); document.body.classList.remove("cd-lock"); };
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && dlg.hasAttribute("open")) dlg.close(); });
+    }
     const done = (choice, msg) => {
       api.store.set(COUNT_KEY, choice);
       dlg.close();
